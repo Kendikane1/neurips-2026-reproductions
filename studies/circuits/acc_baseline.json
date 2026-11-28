@@ -1,0 +1,111 @@
+{
+  "scope": "Recount of archived ACC baseline graphs",
+  "repository": "https://github.com/gaabrielfranco/pinpointing-attention-causal-communication",
+  "revision": "2a33ff5a878d03cec5efa4986f9db706d397091b",
+  "cells": [
+    {
+      "model": "gemma-2-2b",
+      "task": "ioi",
+      "graphs": 206,
+      "nodes": {
+        "mean": 687.7961165048544,
+        "se": 11.82586119736214
+      },
+      "edges": {
+        "mean": 7086.344660194175,
+        "se": 200.18080866419317
+      }
+    },
+    {
+      "model": "gpt2-small",
+      "task": "ioi",
+      "graphs": 230,
+      "nodes": {
+        "mean": 204.5608695652174,
+        "se": 1.8650332741917897
+      },
+      "edges": {
+        "mean": 639.4478260869565,
+        "se": 9.097909379475128
+      }
+    },
+    {
+      "model": "pythia-160m",
+      "task": "ioi",
+      "graphs": 159,
+      "nodes": {
+        "mean": 123.40880503144655,
+        "se": 1.7873409075555537
+      },
+      "edges": {
+        "mean": 354.02515723270443,
+        "se": 7.678382841918957
+      }
+    },
+    {
+      "model": "gemma-2-2b",
+      "task": "gp",
+      "graphs": 94,
+      "nodes": {
+        "mean": 120.76595744680851,
+        "se": 20.408751591121447
+      },
+      "edges": {
+        "mean": 805.5425531914893,
+        "se": 158.5331480081153
+      }
+    },
+    {
+      "model": "gpt2-small",
+      "task": "gp",
+      "graphs": 100,
+      "nodes": {
+        "mean": 113.92,
+        "se": 3.102416132401625
+      },
+      "edges": {
+        "mean": 262.87,
+        "se": 9.691792372618153
+      }
+    },
+    {
+      "model": "pythia-160m",
+      "task": "gp",
+      "graphs": 99,
+      "nodes": {
+        "mean": 63,
+        "se": 2.8998254839833497
+      },
+      "edges": {
+        "mean": 132.14141414141415,
+        "se": 8.082712618275947
+      }
+    },
+    {
+      "model": "gpt2-small",
+      "task": "gt",
+      "graphs": 166,
+      "nodes": {
+        "mean": 175.70481927710844,
+        "se": 3.0150682559393114
+      },
+      "edges": {
+        "mean": 594.0783132530121,
+        "se": 11.890270461652628
+      }
+    },
+    {
+      "model": "pythia-160m",
+      "task": "gt",
+      "graphs": 39,
+      "nodes": {
+        "mean": 78.05128205128206,
+        "se": 4.426632184161896
+      },
+      "edges": {
+        "mean": 176.71794871794873,
+        "se": 12.944235672152802
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+GPT-2 Small IOI execution logs. Local paths are abbreviated.
+
+Initial CPU import
+------------------
+Traceback (most recent call last):
+  File "<SOURCES>/experiment/experiments/trace.py", line 35, in <module>
+    from transformer_lens import HookedTransformer
+  File "<ENV>/lib/python3.10/site-packages/transformer_lens/__init__.py", line 1, in <module>
+    from . import hook_points
+  File "<ENV>/lib/python3.10/site-packages/transformer_lens/hook_points.py", line 20, in <module>
+    from transformer_lens.utils import Slice, SliceInput
+  File "<ENV>/lib/python3.10/site-packages/transformer_lens/utils.py", line 25, in <module>
+    from datasets.arrow_dataset import Dataset
+  File "<ENV>/lib/python3.10/site-packages/datasets/__init__.py", line 22, in <module>
+    from .arrow_dataset import Dataset
+  File "<ENV>/lib/python3.10/site-packages/datasets/arrow_dataset.py", line 67, in <module>
+    from .arrow_writer import ArrowWriter, OptimizedTypedSequence
+  File "<ENV>/lib/python3.10/site-packages/datasets/arrow_writer.py", line 27, in <module>
+    from .features import Features, Image, Value
+  File "<ENV>/lib/python3.10/site-packages/datasets/features/__init__.py", line 18, in <module>
+    from .features import Array2D, Array3D, Array4D, Array5D, ClassLabel, Features, Sequence, Value
+  File "<ENV>/lib/python3.10/site-packages/datasets/features/features.py", line 634, in <module>
+    class _ArrayXDExtensionType(pa.PyExtensionType):
+AttributeError: module 'pyarrow' has no attribute 'PyExtensionType'. Did you mean: 'ExtensionType'?
+real 90.36
+user 11.05
+sys 4.81
+           150208512  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              151646  page reclaims
+                4017  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                5845  voluntary context switches
+              134732  involuntary context switches
+         38257322418  instructions retired
+         23263274444  cycles elapsed
+           224233920  peak memory footprint
+
+Paper tracer, CPU
+-----------------
+Loading gpt2-small...
+Loaded pretrained model gpt2-small into HookedTransformer
+Creating dataset for task 'ioi'...
+  256 prompts
+  batch_size=8, n_batches=32, processing batch(es): [0]
+Initializing Tracer (precomputing Omega SVD + pseudoinverses)...
+
+--- Batch 0/32: prompts 0-7 ---
+Running forward pass on 8 prompts...
+
+Tracing batch 0:   0%|          | 0/8 [00:00<?, ?it/s]
+Tracing batch 0:   0%|          | 0/8 [01:05<?, ?it/s]
+Traceback (most recent call last):
+  File "<SOURCES>/experiment/experiments/trace.py", line 540, in <module>
+    main()
+  File "<SOURCES>/experiment/experiments/trace.py", line 507, in main
+    graph = tracer.trace_from_cache(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/circuit.py", line 470, in trace_from_cache
+    self._trace_recursive(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/circuit.py", line 667, in _trace_recursive
+    self._trace_recursive(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/circuit.py", line 535, in _trace_recursive
+    svs_dest, edge_weights_dest, svs_src, edge_weights_src = trace_firing(
+  File "<ENV>/lib/python3.10/site-packages/jaxtyping/_decorator.py", line 549, in wrapped_fn
+    return wrapped_fn_impl(args, kwargs, bound, memos)
+  File "<ENV>/lib/python3.10/site-packages/jaxtyping/_decorator.py", line 473, in wrapped_fn_impl
+    out = fn(*args, **kwargs)
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/tracing.py", line 549, in trace_firing
+    return _trace_firing_inner(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/tracing.py", line 418, in _trace_firing_inner
+    assert torch.allclose(
+AssertionError
+real 169.24
+user 70.62
+sys 36.38
+           884146176  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1894790  page reclaims
+               40606  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               57675  voluntary context switches
+             1293106  involuntary context switches
+        331520743190  instructions retired
+        145646635195  cycles elapsed
+          3065078272  peak memory footprint
+
+Paper tracer, Apple MPS
+-----------------------
+Loading gpt2-small...
+Loaded pretrained model gpt2-small into HookedTransformer
+Creating dataset for task 'ioi'...
+  256 prompts
+  batch_size=8, n_batches=32, processing batch(es): [0]
+Initializing Tracer (precomputing Omega SVD + pseudoinverses)...
+<ENV>/lib/python3.10/site-packages/accpp_tracer/decomposition.py:56: UserWarning: The operator 'aten::linalg_svd' is not currently supported on the MPS backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at <PYTORCH_SOURCE>/pytorch/aten/src/ATen/mps/MPSFallback.mm:14.)
+  U, S, VT = torch.linalg.svd(omega)
+
+--- Batch 0/32: prompts 0-7 ---
+Running forward pass on 8 prompts...
+
+Tracing batch 0:   0%|          | 0/8 [00:00<?, ?it/s]
+Tracing batch 0:   0%|          | 0/8 [02:59<?, ?it/s]
+firing {'layer': 1, 'ah_idx': 9, 'src_token': 0, 'dest_token': 2, 'prompt_id': 0}
+dest cached: [2.227564573287964, -0.44401228427886963, -2.146951913833618] reconstructed: [-2.7737131118774414, -6.765727519989014, -5.313914775848389] max abs error: 6.321715354919434
+src cached: [2.227564573287964, -0.44401228427886963, -2.146951913833618] reconstructed: [-2.7737112045288086, -6.765727519989014, -5.31390905380249] max abs error: 6.321715354919434
+Traceback (most recent call last):
+  File "<DIAGNOSTIC>/circuits-debug-trace.py", line 9, in <module>
+    runpy.run_path(str(script), run_name="__main__")
+  File "<PYTHON>/lib/python3.10/runpy.py", line 289, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "<PYTHON>/lib/python3.10/runpy.py", line 96, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "<PYTHON>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "<SOURCES>/experiment/experiments/trace.py", line 540, in <module>
+    main()
+  File "<SOURCES>/experiment/experiments/trace.py", line 507, in main
+    graph = tracer.trace_from_cache(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/circuit.py", line 470, in trace_from_cache
+    self._trace_recursive(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/circuit.py", line 667, in _trace_recursive
+    self._trace_recursive(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/circuit.py", line 535, in _trace_recursive
+    svs_dest, edge_weights_dest, svs_src, edge_weights_src = trace_firing(
+  File "<ENV>/lib/python3.10/site-packages/jaxtyping/_decorator.py", line 549, in wrapped_fn
+    return wrapped_fn_impl(args, kwargs, bound, memos)
+  File "<ENV>/lib/python3.10/site-packages/jaxtyping/_decorator.py", line 473, in wrapped_fn_impl
+    out = fn(*args, **kwargs)
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/tracing.py", line 549, in trace_firing
+    return _trace_firing_inner(
+  File "<ENV>/lib/python3.10/site-packages/accpp_tracer/tracing.py", line 418, in _trace_firing_inner
+    assert torch.allclose(
+AssertionError
+time: command terminated abnormally
+real 309.25
+user 20.49
+sys 50.11
+           961069056  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              734659  page reclaims
+               67118  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              341711  voluntary context switches
+              789979  involuntary context switches
+        236901395292  instructions retired
+        124792118590  cycles elapsed
+          4184758976  peak memory footprint
+
+Checked standalone tracer, CPU
+------------------------------
+Loading gpt2-small...
+Loaded pretrained model gpt2-small into HookedTransformer
+Creating dataset for task 'ioi'...
+  256 prompts
+  batch_size=8, n_batches=32, processing batch(es): [0]
+Initializing Tracer (precomputing Omega SVD + pseudoinverses)...
+<SOURCES>/accpp/src/accpp_tracer/decomposition.py:152: UserWarning: SVD verification failed for layer 1 head 9 (reconstruction error 1.73e-01); recomputing with a fallback backend.
+  warnings.warn(
+
+--- Batch 0/32: prompts 0-7 ---
+Running forward pass on 8 prompts...
+
+Tracing batch 0:   0%|          | 0/8 [00:00<?, ?it/s]  Prompt 0: 85 nodes, 182 edges
+
+Tracing batch 0:  12%|█▎        | 1/8 [00:09<01:04,  9.19s/it]  Prompt 1: 56 nodes, 103 edges
+
+Tracing batch 0:  25%|██▌       | 2/8 [00:15<00:44,  7.39s/it]  Prompt 2: 78 nodes, 145 edges
+
+Tracing batch 0:  38%|███▊      | 3/8 [00:21<00:33,  6.64s/it]  Prompt 3: 79 nodes, 132 edges
+
+Tracing batch 0:  50%|█████     | 4/8 [00:26<00:25,  6.35s/it]  Prompt 4: 83 nodes, 146 edges
+
+Tracing batch 0:  62%|██████▎   | 5/8 [00:33<00:18,  6.28s/it]  Prompt 5: 78 nodes, 144 edges
+
+Tracing batch 0:  75%|███████▌  | 6/8 [00:47<00:17,  8.94s/it]  Prompt 6: 91 nodes, 199 edges
+
+Tracing batch 0:  88%|████████▊ | 7/8 [01:01<00:10, 10.57s/it]  Prompt 7: 85 nodes, 152 edges
+
+Tracing batch 0: 100%|██████████| 8/8 [01:26<00:00, 15.30s/it]
+Tracing batch 0: 100%|██████████| 8/8 [01:26<00:00, 10.82s/it]
+
+Done. Graphs saved to <RUN>/accpp-v030/
+real 170.16
+user 113.48
+sys 42.07
+           781352960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1939963  page reclaims
+               41012  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               54252  voluntary context switches
+             2201698  involuntary context switches
+        528570590794  instructions retired
+        218203772252  cycles elapsed
+          2582077312  peak memory footprint
+
+Paper tracer with checked SVD, CPU, prompt zero
+-----------------------------------------------
+Loading gpt2-small...
+Loaded pretrained model gpt2-small into HookedTransformer
+Creating dataset for task 'ioi'...
+  256 prompts
+  batch_size=1, n_batches=256, processing batch(es): [0]
+Initializing Tracer (precomputing Omega SVD + pseudoinverses)...
+<SOURCES>/accpp/src/accpp_tracer/decomposition.py:152: UserWarning: SVD verification failed for layer 1 head 9 (reconstruction error 1.73e-01); recomputing with a fallback backend.
+  warnings.warn(
+
+--- Batch 0/256: prompts 0-0 ---
+Running forward pass on 1 prompts...
+
+Tracing batch 0:   0%|          | 0/1 [00:00<?, ?it/s]  Prompt 0: 85 nodes, 182 edges
+
+Tracing batch 0: 100%|██████████| 1/1 [00:58<00:00, 58.04s/it]
+Tracing batch 0: 100%|██████████| 1/1 [00:58<00:00, 58.05s/it]
+
+Done. Graphs saved to <RUN>/accpp-checked-original/
+real 93.14
+user 67.02
+sys 24.96
+           841367552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1251721  page reclaims
+               43498  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               29980  voluntary context switches
+             1140529  involuntary context switches
+        339514706009  instructions retired
+        127381130165  cycles elapsed
+          2338643264  peak memory footprint
