@@ -1,0 +1,39 @@
+{
+  "scope": "CPU input validation for the reduced pilot",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "model_revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+  "author_revision": "1a7cf31d09ff69ac2c3c4c5e9da48d70aabd7996",
+  "wiki_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "model_shards": {
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4976698672,
+      "sha256": "d8cf9c4d0dd972e1a2131bfe656235ee98221679711a3beef6d46dadf0f20b5c"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4999802720,
+      "sha256": "8d4782b4a69ef03845159ce1a15e272aadaaf134dc138d68f616098e8531729c"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4915916176,
+      "sha256": "3acdd690e65c24f42a24581b8467af98bd3ca357444580f8012aacd2bd607921"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1168138808,
+      "sha256": "67e9ad31c8c32abf3a55ee7fc7217b3ecb35fd3c74d98a5bd233e0e4d6964f46"
+    }
+  },
+  "calibration": {
+    "seed": 0,
+    "calibration_sequences": 8,
+    "expanded_sequences": 64,
+    "sequence_length": 512,
+    "calibration_sha256": "d87d99d1327b2831e041a6147c5cc444719204568c7cbfc19120774ae1efb4ee",
+    "test_token_count": 289077
+  },
+  "versions": {
+    "torch": "2.4.0",
+    "datasets": "3.2.0",
+    "transformers": "4.45.0"
+  },
+  "execution": "GPU pilot pending"
+}

@@ -1,0 +1,40 @@
+{
+  "interval": "95% percentile bootstrap of fixed OOF predictions by harmful prompt",
+  "seed": 42,
+  "draws": 1000,
+  "unique_groups": 2498,
+  "metrics": [
+    "AUROC",
+    "balanced_accuracy"
+  ],
+  "arms": {
+    "activation": {
+      "point": [
+        0.947833381267376,
+        0.8751246285111687
+      ],
+      "lower": [
+        0.9359197343283686,
+        0.851695012412989
+      ],
+      "upper": [
+        0.957652596525498,
+        0.895590077020796
+      ]
+    },
+    "token": {
+      "point": [
+        0.5020048413383185,
+        0.4998274374460742
+      ],
+      "lower": [
+        0.45933892904526297,
+        0.463256994335048
+      ],
+      "upper": [
+        0.546948297500546,
+        0.5390176104882286
+      ]
+    }
+  }
+}

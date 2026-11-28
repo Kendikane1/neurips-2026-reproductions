@@ -4,11 +4,11 @@ Portfolio approved 28 November 2026. The approved substitute for RSQ is **Decomp
 
 | Paper | arXiv ID | Portfolio | Progress | Latest evidence or submission |
 |---|---|---|---|---|
-| Do Thinking Tokens Help with Safety? | 2606.25013 | Selected | Awaiting pilot | — |
-| Drive vs. Decay | 2610.02344 | Selected | Awaiting pilot | — |
-| Finding Interpretable Prompt-Specific Circuits | 2602.13483 | Selected | Awaiting pilot | — |
-| Conditional Optimal Bridge | 2607.10517 | Selected | Awaiting pilot | — |
-| RSQ | 2503.01820 | Selected | Awaiting pilot | — |
+| Do Thinking Tokens Help with Safety? | 2606.25013 | Selected | Qwen paired CPU pilot complete | [Scores](studies/probes/qwen_partial.json) · [intervals](studies/probes/qwen_intervals.json) |
+| Drive vs. Decay | 2610.02344 | Selected | 22 author records checked, training pending | [Per-seed audit](studies/jepa/author_records.json) |
+| Finding Interpretable Prompt-Specific Circuits | 2602.13483 | Selected | Paired graph scorer checked on fixture | [Scorer](studies/circuits/score.py) |
+| Conditional Optimal Bridge | 2607.10517 | Selected | Joint judge scorer checked on fixture | [Scorer](studies/cobras/score.py) |
+| RSQ | 2503.01820 | Selected | COSMA job 12457831 queued for the paired pilot | [Pilot](studies/rsq/pilot.py) |
 | Decomposing how prompting steers behavior | 2606.03093 | RSQ reserve | Standby | — |
 
 ## Run history
@@ -17,3 +17,10 @@ One entry per attempt. The evidence field can point to logs, an artifact manifes
 
 | Date | Paper ID | Scope / run ID | Environment | Usage | Outcome and evidence |
 |---|---|---|---|---|---|
+| 2026-11-28 | 2606.25013 | Qwen3-8B, harmful + main benign training | Local CPU | 0 GPU h, 0 CUs | Hidden AUROC 0.9478, token AUROC 0.5020 on 2,498 harmful prompts. [Protocol](studies/probes/README.md) |
+| 2026-11-28 | 2610.02344 | Epoch-100 author record audit | Local CPU | 0 GPU h, 0 CUs | Six means and sample SDs agree at reported precision. Independent training pending. [Records](studies/jepa/author_records.json) |
+| 2026-11-28 | 2503.01820 | RSQ prerequisites | Local CPU | 0 GPU h, 0 CUs | Reduced paired command generated. Gated snapshot and cluster session needed for execution. Reserve stays on standby. |
+| 2026-11-28 | 2503.01820 | RSQ and QuaRot pilot preflight | Local CPU and COSMA login | 0 GPU h, 0 CUs | All four model shard SHA-256 hashes matched the Hub. The pinned author loader produced 8 × 512 calibration tokens and 64 rotated sequences for RSQ. [CPU evidence](studies/rsq/preflight.json). Dedicated project storage created. The daytime H100 test-only request returned “Requested node configuration is not available”. No GPU job submitted at this checkpoint. [Batch script](studies/rsq/cosma-pilot.sbatch) |
+| 2026-11-28 | 2503.01820 | RSQ staging checkpoint | COSMA login | 0 GPU h, 0 CUs | Software release checksum matched. PyTorch, Transformers and both offline WikiText splits loaded on COSMA. Model transfer interrupted before remote checksum verification. One exact H100 submission approved and pending. |
+| 2026-11-28 | 2503.01820 | RSQ remote input verification | COSMA login | 0 GPU h, 0 CUs | All ten pinned input files passed SHA-256. Opened all four shards, matched all 291 tensor names to the index, and loaded the tokenizer offline. |
+| 2026-11-28 | 2503.01820 | Pilot 12457831 | COSMA gn004 H100 requested | 0 GPU h at submission, 0 CUs | Exact submission accepted at 19:00 UK time. Initial state PENDING (Priority). |

@@ -1,0 +1,36 @@
+{
+  "protocol": "partial_paired_probe",
+  "training_regime": "harmful_plus_benign",
+  "seed": 42,
+  "n": 5383,
+  "n_harmful": 2498,
+  "n_benign": 2885,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "arms": {
+    "activation": {
+      "harmful_oof_auc": 0.947833381267376,
+      "harmful_oof_bacc": 0.8751246285111687,
+      "outer_thresholds": [
+        0.3223518823174661,
+        0.12784405608455707,
+        0.24183824688812444,
+        0.32801577708647606,
+        0.2763289392437971
+      ]
+    },
+    "token_tfidf": {
+      "harmful_oof_auc": 0.5020048413383185,
+      "harmful_oof_bacc": 0.4998274374460742,
+      "outer_thresholds": [
+        0.49920404392801576,
+        0.5290294659309984,
+        0.47855656345358905,
+        0.49920903070064604,
+        0.4937301373699333
+      ]
+    }
+  },
+  "delta_harmful_oof_auc": 0.4458285399290576,
+  "delta_harmful_oof_bacc": 0.37529719106509446
+}
