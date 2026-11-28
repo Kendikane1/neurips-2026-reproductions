@@ -17,6 +17,8 @@ The largest harmful token-control difference was on Phi (0.538 versus 0.561). On
 
 Across 36,991 model–prompt rows, 21,531 first-token IDs agreed with the published main-pool generations and 15,460 supplementary IDs had unique checkpoint matches. All 739,820 prompt-anchor embeddings agreed with the reconstructed inputs. The saved predictions were audited for group separation, training-only threshold selection, both arms’ point estimates and the harmful and benign macro AUROC intervals.
 
+[Download the paired held-out predictions](held_out_predictions.zip). The archive contains one NumPy prediction file and one metrics file per model. Extract them together and run `verify_pools.py MODEL-metrics.json MODEL-oof.npz` to check both arms, their folds and thresholds. Examples are identified by source, frozen row ID and normalized prompt hash.
+
 ## Four-pool probe method
 
 The four-pool analysis uses the authors’ harmful and main benign rows plus PHTest and ORFuzz. Each archived row supplies the final-layer feature and guardrail votes. The last anchor (index 20) is the extractor’s first thinking-token position. Layer zero records that position’s input embedding. The preparer compares the complete stored fp16 vector against every row of the pinned input embedding table, following the extractor’s bfloat16-to-fp16 conversion. It requires exactly one match. For the two main pools it also verifies the token against the author extractor applied to the archived generation.

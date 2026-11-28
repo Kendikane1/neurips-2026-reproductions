@@ -1,0 +1,362 @@
+{
+  "gemma-2-2b/ioi": {
+    "candidates": 256,
+    "archived": 206,
+    "retraced": 206,
+    "paired": 206,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 687.7961165048544,
+        "se": 11.82586119736214
+      },
+      "edges": {
+        "mean": 7086.344660194175,
+        "se": 200.18080866419317
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 86.72815533980582,
+        "se": 3.1278419299101614
+      },
+      "edges": {
+        "mean": 215.51941747572815,
+        "se": 11.450695739683507
+      }
+    },
+    "size_ratios": {
+      "nodes": 7.9304824806895775,
+      "edges": 32.88030722796586
+    },
+    "published_accpp": [
+      87,
+      3,
+      215,
+      11
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "evidence": "gemma-2-2b_ioi_profile.json",
+    "evidence_sha256": "41d89b5472409d95581b788dc5d4cc337461d30b3c18ae1cb375a306b3c44fb9"
+  },
+  "gpt2-small/ioi": {
+    "candidates": 256,
+    "archived": 230,
+    "retraced": 230,
+    "paired": 230,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 204.5608695652174,
+        "se": 1.8650332741917897
+      },
+      "edges": {
+        "mean": 639.4478260869565,
+        "se": 9.097909379475128
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 85.00434782608696,
+        "se": 1.3736169539612821
+      },
+      "edges": {
+        "mean": 153.73043478260868,
+        "se": 3.1652700721888
+      }
+    },
+    "size_ratios": {
+      "nodes": 2.4064753721037286,
+      "edges": 4.159539566717575
+    },
+    "published_accpp": [
+      85,
+      1,
+      154,
+      3
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "gpt2_ioi_profile.json",
+    "evidence_sha256": "6e819519165a8a52df1fc7b860f5550ee176925736a32a43977bfd8e1e419911"
+  },
+  "pythia-160m/ioi": {
+    "candidates": 256,
+    "archived": 159,
+    "retraced": 159,
+    "paired": 159,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 123.40880503144655,
+        "se": 1.7873409075555537
+      },
+      "edges": {
+        "mean": 354.02515723270443,
+        "se": 7.678382841918957
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 75.79874213836477,
+        "se": 1.3245905909363667
+      },
+      "edges": {
+        "mean": 146.9748427672956,
+        "se": 3.8072012609538644
+      }
+    },
+    "size_ratios": {
+      "nodes": 1.6281115167607039,
+      "edges": 2.408746630151055
+    },
+    "published_accpp": [
+      76,
+      1,
+      147,
+      4
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "pythia-160m_ioi_profile.json",
+    "evidence_sha256": "2e24fcc5b1984b6a1b70e723d86d78c65b6ca7c747652868a6f46424384bbad4"
+  },
+  "gemma-2-2b/gp": {
+    "candidates": 100,
+    "archived": 94,
+    "retraced": 94,
+    "paired": 94,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 120.76595744680851,
+        "se": 20.408751591121447
+      },
+      "edges": {
+        "mean": 805.5425531914893,
+        "se": 158.5331480081153
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 7.585106382978723,
+        "se": 0.42118721161891487
+      },
+      "edges": {
+        "mean": 7.23404255319149,
+        "se": 0.5433454947629779
+      }
+    },
+    "size_ratios": {
+      "nodes": 15.921458625525949,
+      "edges": 111.35441176470587
+    },
+    "published_accpp": [
+      8,
+      0,
+      7,
+      1
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "gemma-2-2b_gp_profile.json",
+    "evidence_sha256": "7efe8a3df37b0555ff18e8668fa4224fd7597cb606d7ceb6baa95a441e974dff"
+  },
+  "gpt2-small/gp": {
+    "candidates": 100,
+    "archived": 100,
+    "retraced": 100,
+    "paired": 100,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 113.92,
+        "se": 3.102416132401625
+      },
+      "edges": {
+        "mean": 262.87,
+        "se": 9.691792372618151
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 27.04,
+        "se": 0.9401181958787003
+      },
+      "edges": {
+        "mean": 27.87,
+        "se": 1.0430777109645815
+      }
+    },
+    "size_ratios": {
+      "nodes": 4.21301775147929,
+      "edges": 9.43200574094008
+    },
+    "published_accpp": [
+      27,
+      1,
+      28,
+      1
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "gpt2-small_gp_profile.json",
+    "evidence_sha256": "56051ae102bc605921f3eb155a2db0de9b2f962cdfdcf79bf622763421fb13f0"
+  },
+  "pythia-160m/gp": {
+    "candidates": 100,
+    "archived": 99,
+    "retraced": 99,
+    "paired": 99,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 63,
+        "se": 2.8998254839833497
+      },
+      "edges": {
+        "mean": 132.14141414141415,
+        "se": 8.082712618275947
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 33.121212121212125,
+        "se": 2.0077808205557734
+      },
+      "edges": {
+        "mean": 51.86868686868687,
+        "se": 4.0485266735030985
+      }
+    },
+    "size_ratios": {
+      "nodes": 1.902104300091491,
+      "edges": 2.54761441090555
+    },
+    "published_accpp": [
+      33,
+      2,
+      52,
+      4
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "pythia-160m_gp_profile.json",
+    "evidence_sha256": "071ce903b542f90c508ec70bf1b02c5ac54869a2055c9994920ab3034b8014a9"
+  },
+  "gpt2-small/gt": {
+    "candidates": 256,
+    "archived": 166,
+    "retraced": 166,
+    "paired": 166,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 175.70481927710844,
+        "se": 3.0150682559393114
+      },
+      "edges": {
+        "mean": 594.0783132530121,
+        "se": 11.89027046165263
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 45.1566265060241,
+        "se": 0.7859185985057896
+      },
+      "edges": {
+        "mean": 81.1867469879518,
+        "se": 1.901549212215095
+      }
+    },
+    "size_ratios": {
+      "nodes": 3.891008537886873,
+      "edges": 7.317429695035988
+    },
+    "published_accpp": [
+      45,
+      1,
+      81,
+      2
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "gpt2-small_gt_profile.json",
+    "evidence_sha256": "b57f8be8a601629961cfe2f363fab864d4d5a1902ea483f898f2fec28e61e567"
+  },
+  "pythia-160m/gt": {
+    "candidates": 256,
+    "archived": 39,
+    "retraced": 39,
+    "paired": 39,
+    "matching_ids": true,
+    "acc": {
+      "nodes": {
+        "mean": 78.05128205128206,
+        "se": 4.426632184161896
+      },
+      "edges": {
+        "mean": 176.71794871794873,
+        "se": 12.944235672152802
+      }
+    },
+    "accpp": {
+      "nodes": {
+        "mean": 42.717948717948715,
+        "se": 4.721379964497833
+      },
+      "edges": {
+        "mean": 88.07692307692308,
+        "se": 12.199996936759014
+      }
+    },
+    "size_ratios": {
+      "nodes": 1.8271308523409366,
+      "edges": 2.006404657933042
+    },
+    "published_accpp": [
+      43,
+      5,
+      88,
+      12
+    ],
+    "matches_printed_accpp": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": "pythia-160m_gt_profile.json",
+    "evidence_sha256": "569616558271ef1847a1241bb9e9ddbf279e3d8543e681c23842a1f359b9540a"
+  }
+}

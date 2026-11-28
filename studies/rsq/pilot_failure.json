@@ -1,0 +1,16 @@
+{
+  "job": 12457831,
+  "elapsed_seconds": 43,
+  "device": "NVIDIA H100 NVL",
+  "exit_code": "1:0",
+  "stage": "CUDA extension build",
+  "failed_wheels": [
+    "fast_hadamard_transform",
+    "quiptools_cuda"
+  ],
+  "compiler_error": "nvcc fatal   : Unknown option '-fPIC'",
+  "raw_build_log_sha256": "b8cd8293b632b0e81e629e647b57afe33597e10db94583708b5f1cb87cb38cd2",
+  "quantization_arms_completed": 0,
+  "perplexity": null,
+  "accuracy": null
+}

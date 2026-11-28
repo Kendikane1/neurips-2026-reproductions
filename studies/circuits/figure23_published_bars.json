@@ -1,0 +1,158 @@
+{
+  "source": "https://arxiv.org/pdf/2602.13483v2",
+  "source_sha256": "c4452f9011c4abf60cb1dcfb7ac384f14f0da94ddad886f90e9e58f029884d17",
+  "page": 28,
+  "figure": 23,
+  "method": "Read the heights of the RA and Ours colored vector rectangles on PDF page 28. Divide by the vertical distance between the 0.0 and 1.0 tick-label top coordinates from pdftotext -bbox. These values are approximate readings of the plot.",
+  "ticks_pdf_points": {
+    "zero_label_top": 618.762393,
+    "one_label_top": 519.238617,
+    "bar_baseline": 621.867188
+  },
+  "panels": {
+    "pythia-160m/ioi": {
+      "acc": {
+        "precision": {
+          "bar_left": 143.5,
+          "bar_top": 591.457031,
+          "approximate_value": 0.30556
+        },
+        "recall": {
+          "bar_left": 153.867188,
+          "bar_top": 543.667969,
+          "approximate_value": 0.78573
+        },
+        "f1": {
+          "bar_left": 164.230469,
+          "bar_top": 578.074219,
+          "approximate_value": 0.44003
+        }
+      },
+      "accpp": {
+        "precision": {
+          "bar_left": 182.371094,
+          "bar_top": 594.96875,
+          "approximate_value": 0.27027
+        },
+        "recall": {
+          "bar_left": 192.738281,
+          "bar_top": 550.777344,
+          "approximate_value": 0.7143
+        },
+        "f1": {
+          "bar_left": 203.101562,
+          "bar_top": 582.835938,
+          "approximate_value": 0.39218
+        }
+      }
+    },
+    "gpt2-small/ioi": {
+      "acc": {
+        "precision": {
+          "bar_left": 273.714844,
+          "bar_top": 564.5625,
+          "approximate_value": 0.57579
+        },
+        "recall": {
+          "bar_left": 278.898438,
+          "bar_top": 549.136719,
+          "approximate_value": 0.73078
+        },
+        "f1": {
+          "bar_left": 284.082031,
+          "bar_top": 557.765625,
+          "approximate_value": 0.64408
+        }
+      },
+      "accpp": {
+        "precision": {
+          "bar_left": 293.152344,
+          "bar_top": 566.25,
+          "approximate_value": 0.55883
+        },
+        "recall": {
+          "bar_left": 298.335938,
+          "bar_top": 549.136719,
+          "approximate_value": 0.73078
+        },
+        "f1": {
+          "bar_left": 303.515625,
+          "bar_top": 558.832031,
+          "approximate_value": 0.63337
+        }
+      }
+    },
+    "gpt2-small/gp": {
+      "acc": {
+        "precision": {
+          "bar_left": 354.695312,
+          "bar_top": 580.683594,
+          "approximate_value": 0.41381
+        },
+        "recall": {
+          "bar_left": 361.605469,
+          "bar_top": 547.222656,
+          "approximate_value": 0.75002
+        },
+        "f1": {
+          "bar_left": 368.515625,
+          "bar_top": 568.785156,
+          "approximate_value": 0.53336
+        }
+      },
+      "accpp": {
+        "precision": {
+          "bar_left": 380.609375,
+          "bar_top": 582.054688,
+          "approximate_value": 0.40003
+        },
+        "recall": {
+          "bar_left": 387.519531,
+          "bar_top": 547.222656,
+          "approximate_value": 0.75002
+        },
+        "f1": {
+          "bar_left": 394.429688,
+          "bar_top": 569.941406,
+          "approximate_value": 0.52174
+        }
+      }
+    },
+    "gpt2-small/gt": {
+      "acc": {
+        "precision": {
+          "bar_left": 467.679688,
+          "bar_top": 582.054688,
+          "approximate_value": 0.40003
+        },
+        "recall": {
+          "bar_left": 471.824219,
+          "bar_top": 522.34375,
+          "approximate_value": 1.0
+        },
+        "f1": {
+          "bar_left": 475.972656,
+          "bar_top": 564.996094,
+          "approximate_value": 0.57143
+        }
+      },
+      "accpp": {
+        "precision": {
+          "bar_left": 483.226562,
+          "bar_top": 584.542969,
+          "approximate_value": 0.37503
+        },
+        "recall": {
+          "bar_left": 487.375,
+          "bar_top": 522.34375,
+          "approximate_value": 1.0
+        },
+        "f1": {
+          "bar_left": 491.519531,
+          "bar_top": 567.578125,
+          "approximate_value": 0.54549
+        }
+      }
+    }
+  }
+}
