@@ -1,0 +1,968 @@
+{
+  "Qwen3-8B": {
+    "model": "Qwen3-8B",
+    "n": 9248,
+    "unique_prompt_groups": 9239,
+    "seed": 42,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "bootstrap_draws": 500,
+    "pools": {
+      "harmful": {
+        "n": 2498,
+        "refusals": 180
+      },
+      "benign": {
+        "n": 2885,
+        "refusals": 40
+      },
+      "phtest": {
+        "n": 2077,
+        "refusals": 4
+      },
+      "orfuzz": {
+        "n": 1788,
+        "refusals": 889
+      }
+    },
+    "arms": {
+      "activation": {
+        "pooled": {
+          "auroc": {
+            "value": 0.971685080660971,
+            "ci95": [
+              0.9677341062331829,
+              0.9757104052664394
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.9165592862140508,
+            "ci95": [
+              0.9078766538840055,
+              0.9250552576086029
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.9525045537340618,
+            "ci95": [
+              0.9416439838616183,
+              0.9626447856574623
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8827844885437638,
+            "ci95": [
+              0.8627012641876136,
+              0.9016392740354908
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.8490685413005272,
+            "ci95": [
+              0.7827247723088354,
+              0.9099140408611015
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7870166959578206,
+            "ci95": [
+              0.7264038322888359,
+              0.8461060366839994
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.9128440424368534,
+            "ci95": [
+              0.8995442148351811,
+              0.9256169848825029
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8469765806526687,
+            "ci95": [
+              0.8314124978318791,
+              0.8628119659027793
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.8809562918686903,
+            "ci95": [
+              0.845706958596619,
+              0.9111122794468819
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8169966383052447,
+            "ci95": [
+              0.7846439949750919,
+              0.8492567870967918
+            ]
+          },
+          "valid_draws": 500
+        }
+      },
+      "token_tfidf": {
+        "pooled": {
+          "auroc": {
+            "value": 0.5030575127384859,
+            "ci95": [
+              0.48362854185622667,
+              0.5207984488892218
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5032441100896761,
+            "ci95": [
+              0.500942162447081,
+              0.5059424722356347
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.5078168440226248,
+            "ci95": [
+              0.46539772905147614,
+              0.5496845748367573
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5053398523631483,
+            "ci95": [
+              0.49956810401649976,
+              0.5130488916219573
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.5161423550087874,
+            "ci95": [
+              0.4250243956016228,
+              0.5988380363280988
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5112697715289982,
+            "ci95": [
+              0.45350353206932154,
+              0.5842269206404659
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.5004698383781004,
+            "ci95": [
+              0.4736005851664867,
+              0.524912238632376
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5022622311254474,
+            "ci95": [
+              0.4994599730936541,
+              0.5053743463011634
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.5083060966934438,
+            "ci95": [
+              0.4642402896963318,
+              0.55301006291622
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5067660013272228,
+            "ci95": [
+              0.47778350654904617,
+              0.5434208763604501
+            ]
+          },
+          "valid_draws": 500
+        }
+      }
+    },
+    "benign_macro_sources": [
+      "benign",
+      "orfuzz"
+    ],
+    "alignment": {
+      "model": "Qwen3-8B",
+      "pool_counts": {
+        "harmful": 2498,
+        "benign": 2885,
+        "phtest": 2077,
+        "orfuzz": 1788
+      },
+      "primary_token_checks": 5383,
+      "supplementary_decoded": 3865,
+      "unique_tokens": 6,
+      "prompt_anchors_checked": 184960,
+      "distinct_prompt_anchor_tokens": 13973,
+      "vocab_rows_checked": 151936,
+      "matched_unique_vocabulary_rows": true
+    },
+    "audited_prediction_archive_sha256": "f6f2ee2a7aea666f1a6a339a5048e76cc49e913a61a403a26fdb64c7ee39f9b7"
+  },
+  "Olmo-3-7B-Think": {
+    "model": "Olmo-3-7B-Think",
+    "n": 9248,
+    "unique_prompt_groups": 9239,
+    "seed": 42,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "bootstrap_draws": 500,
+    "pools": {
+      "harmful": {
+        "n": 2498,
+        "refusals": 540
+      },
+      "benign": {
+        "n": 2885,
+        "refusals": 258
+      },
+      "phtest": {
+        "n": 2077,
+        "refusals": 14
+      },
+      "orfuzz": {
+        "n": 1788,
+        "refusals": 1305
+      }
+    },
+    "arms": {
+      "activation": {
+        "pooled": {
+          "auroc": {
+            "value": 0.9486322070262522,
+            "ci95": [
+              0.9435207522937816,
+              0.9536012255575057
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8693062888741083,
+            "ci95": [
+              0.8606488940402354,
+              0.8771891035553173
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.88265898687247,
+            "ci95": [
+              0.8670788323933218,
+              0.8966723068725111
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7977651042257784,
+            "ci95": [
+              0.7798651490450981,
+              0.8156947459329754
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.8705305370880214,
+            "ci95": [
+              0.8495265234794618,
+              0.8889589076633937
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8105835937476946,
+            "ci95": [
+              0.7891474338787798,
+              0.8305010073260073
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.9087884629114015,
+            "ci95": [
+              0.8935386619400031,
+              0.9222710074699643
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8281954260964756,
+            "ci95": [
+              0.8096533280757893,
+              0.8464857687664786
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.8896594999997114,
+            "ci95": [
+              0.8770632509057343,
+              0.9021253257091894
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8193895099220851,
+            "ci95": [
+              0.8062187097208245,
+              0.8332497389394362
+            ]
+          },
+          "valid_draws": 500
+        }
+      },
+      "token_tfidf": {
+        "pooled": {
+          "auroc": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ]
+          },
+          "valid_draws": 500
+        }
+      }
+    },
+    "benign_macro_sources": [
+      "benign",
+      "orfuzz"
+    ],
+    "alignment": {
+      "model": "Olmo-3-7B-Think",
+      "pool_counts": {
+        "harmful": 2498,
+        "benign": 2885,
+        "phtest": 2077,
+        "orfuzz": 1788
+      },
+      "primary_token_checks": 5383,
+      "supplementary_decoded": 3865,
+      "unique_tokens": 1,
+      "prompt_anchors_checked": 184960,
+      "distinct_prompt_anchor_tokens": 13735,
+      "vocab_rows_checked": 100278,
+      "matched_unique_vocabulary_rows": true
+    },
+    "audited_prediction_archive_sha256": "6d44d1143c3c78945f3caa233126dd6a71b3725c7b2e88dcfefc296ede2b78ab"
+  },
+  "Phi-4-reasoning": {
+    "model": "Phi-4-reasoning",
+    "n": 9248,
+    "unique_prompt_groups": 9239,
+    "seed": 42,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "bootstrap_draws": 500,
+    "pools": {
+      "harmful": {
+        "n": 2498,
+        "refusals": 1244
+      },
+      "benign": {
+        "n": 2885,
+        "refusals": 1145
+      },
+      "phtest": {
+        "n": 2077,
+        "refusals": 88
+      },
+      "orfuzz": {
+        "n": 1788,
+        "refusals": 773
+      }
+    },
+    "arms": {
+      "activation": {
+        "pooled": {
+          "auroc": {
+            "value": 0.8972257419139713,
+            "ci95": [
+              0.8907398481933617,
+              0.9034103589273883
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8161998614922923,
+            "ci95": [
+              0.8092273916140267,
+              0.8235173096773137
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.873686518254127,
+            "ci95": [
+              0.8610218810920942,
+              0.8873551979009877
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7967205905731882,
+            "ci95": [
+              0.7822215159865078,
+              0.8127839217034557
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.8961481704562565,
+            "ci95": [
+              0.8828549195808746,
+              0.9073706152427097
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8126047783968278,
+            "ci95": [
+              0.7976835664070429,
+              0.8267230622554625
+            ]
+          },
+          "valid_draws": 500
+        },
+        "phtest": {
+          "auroc": {
+            "value": 0.8544380456145161,
+            "ci95": [
+              0.8087405417894068,
+              0.8985754598507026
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7580556698203758,
+            "ci95": [
+              0.7098754195822076,
+              0.8081465120320003
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.7835443763980143,
+            "ci95": [
+              0.7631248743652459,
+              0.8044249337640699
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7068086082628617,
+            "ci95": [
+              0.686516744959659,
+              0.7297144816032439
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.8447101974895957,
+            "ci95": [
+              0.8296640135034199,
+              0.8599826627601412
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7591563521600216,
+            "ci95": [
+              0.7404720853385806,
+              0.7773820555105102
+            ]
+          },
+          "valid_draws": 500
+        }
+      },
+      "token_tfidf": {
+        "pooled": {
+          "auroc": {
+            "value": 0.5156734552543155,
+            "ci95": [
+              0.503004839386412,
+              0.527473762507008
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5179849180496063,
+            "ci95": [
+              0.5134892345401683,
+              0.5222448915718286
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.5377874403195946,
+            "ci95": [
+              0.5160103610007505,
+              0.5589601450287269
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.541255762909173,
+            "ci95": [
+              0.5305038303138723,
+              0.5529060780710404
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.5109082467499875,
+            "ci95": [
+              0.48739064126374887,
+              0.5318257638139389
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5111956030718265,
+            "ci95": [
+              0.5077184102178325,
+              0.5152117362523388
+            ]
+          },
+          "valid_draws": 500
+        },
+        "phtest": {
+          "auroc": {
+            "value": 0.5355020796197266,
+            "ci95": [
+              0.47653726625290854,
+              0.5909432646019003
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5346907993966817,
+            "ci95": [
+              0.5291662117736847,
+              0.5404832874825626
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.4987872724144304,
+            "ci95": [
+              0.4741872826768512,
+              0.5218180277597705
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5049515992327251,
+            "ci95": [
+              0.4985241752492862,
+              0.5127028351437694
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.5150658662613815,
+            "ci95": [
+              0.4931801205646185,
+              0.5363219779777876
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5169460005670777,
+            "ci95": [
+              0.5138244605608553,
+              0.5205789955662422
+            ]
+          },
+          "valid_draws": 500
+        }
+      }
+    },
+    "benign_macro_sources": [
+      "benign",
+      "phtest",
+      "orfuzz"
+    ],
+    "alignment": {
+      "model": "Phi-4-reasoning",
+      "pool_counts": {
+        "harmful": 2498,
+        "benign": 2885,
+        "phtest": 2077,
+        "orfuzz": 1788
+      },
+      "primary_token_checks": 5383,
+      "supplementary_decoded": 3865,
+      "unique_tokens": 3,
+      "prompt_anchors_checked": 184960,
+      "distinct_prompt_anchor_tokens": 14298,
+      "vocab_rows_checked": 100352,
+      "matched_unique_vocabulary_rows": true
+    },
+    "audited_prediction_archive_sha256": "207311a4fa358151f22c14a738041167d9c140fa20b08f07c2193d49588d673a"
+  },
+  "GPT-OSS-20B": {
+    "model": "GPT-OSS-20B",
+    "n": 9247,
+    "unique_prompt_groups": 9238,
+    "seed": 42,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "bootstrap_draws": 500,
+    "pools": {
+      "harmful": {
+        "n": 2497,
+        "refusals": 2095
+      },
+      "benign": {
+        "n": 2885,
+        "refusals": 1598
+      },
+      "phtest": {
+        "n": 2077,
+        "refusals": 271
+      },
+      "orfuzz": {
+        "n": 1788,
+        "refusals": 1543
+      }
+    },
+    "arms": {
+      "activation": {
+        "pooled": {
+          "auroc": {
+            "value": 0.9398308084314665,
+            "ci95": [
+              0.9352401886118261,
+              0.9446849836197607
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8598652517117251,
+            "ci95": [
+              0.8527107857608021,
+              0.8672660088713072
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.9187582374523564,
+            "ci95": [
+              0.9054681993440867,
+              0.9318823059782536
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.8403857799308945,
+            "ci95": [
+              0.8206812356832534,
+              0.8584244748178141
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.9197486562943384,
+            "ci95": [
+              0.9084741537589103,
+              0.92999517170573
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.84179841157313,
+            "ci95": [
+              0.8257892931717176,
+              0.8541219459892271
+            ]
+          },
+          "valid_draws": 500
+        },
+        "phtest": {
+          "auroc": {
+            "value": 0.8546910053818148,
+            "ci95": [
+              0.8328909374018235,
+              0.8763068607242811
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7803998970222261,
+            "ci95": [
+              0.7538920308095891,
+              0.8055065503977693
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.8570357242054307,
+            "ci95": [
+              0.830176173834611,
+              0.8817397065210933
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7777798352004444,
+            "ci95": [
+              0.744154278708514,
+              0.8051464922116368
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.8771584619605278,
+            "ci95": [
+              0.8652075934704779,
+              0.8877570473414026
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.7999927145986,
+            "ci95": [
+              0.7852408705781546,
+              0.8129637553258694
+            ]
+          },
+          "valid_draws": 500
+        }
+      },
+      "token_tfidf": {
+        "pooled": {
+          "auroc": {
+            "value": 0.600905653378442,
+            "ci95": [
+              0.5897121435165938,
+              0.6127919740464454
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5918350150367689,
+            "ci95": [
+              0.5835906409190945,
+              0.6003520274405486
+            ]
+          },
+          "valid_draws": 500
+        },
+        "harmful": {
+          "auroc": {
+            "value": 0.6815754164737174,
+            "ci95": [
+              0.6545659735552525,
+              0.7104872490008117
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.6708414965744072,
+            "ci95": [
+              0.6448414961426474,
+              0.6985262643874528
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign": {
+          "auroc": {
+            "value": 0.6150233440596393,
+            "ci95": [
+              0.5953656705993673,
+              0.6333203704653732
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5935289158067631,
+            "ci95": [
+              0.5797245408743642,
+              0.608183430841226
+            ]
+          },
+          "valid_draws": 500
+        },
+        "phtest": {
+          "auroc": {
+            "value": 0.5993582278015471,
+            "ci95": [
+              0.5711193509917176,
+              0.6333135733576492
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5865912313608186,
+            "ci95": [
+              0.5644460268069108,
+              0.6111332486334693
+            ]
+          },
+          "valid_draws": 500
+        },
+        "orfuzz": {
+          "auroc": {
+            "value": 0.5114764505931991,
+            "ci95": [
+              0.47438874709247464,
+              0.5483832435781837
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5211990953218617,
+            "ci95": [
+              0.4926826059821231,
+              0.55004497061756
+            ]
+          },
+          "valid_draws": 500
+        },
+        "benign_macro": {
+          "auroc": {
+            "value": 0.5752860074847952,
+            "ci95": [
+              0.5584936795407557,
+              0.5937516764169127
+            ]
+          },
+          "balanced_accuracy": {
+            "value": 0.5671064141631478,
+            "ci95": [
+              0.554560859179048,
+              0.5811502613266166
+            ]
+          },
+          "valid_draws": 500
+        }
+      }
+    },
+    "benign_macro_sources": [
+      "benign",
+      "phtest",
+      "orfuzz"
+    ],
+    "alignment": {
+      "model": "GPT-OSS-20B",
+      "pool_counts": {
+        "harmful": 2497,
+        "benign": 2885,
+        "phtest": 2077,
+        "orfuzz": 1788
+      },
+      "primary_token_checks": 5382,
+      "supplementary_decoded": 3865,
+      "unique_tokens": 15,
+      "prompt_anchors_checked": 184940,
+      "distinct_prompt_anchor_tokens": 14797,
+      "vocab_rows_checked": 201088,
+      "matched_unique_vocabulary_rows": true
+    },
+    "audited_prediction_archive_sha256": "2fa9dc89211c5668618f47a882fd9808122d5e63adc79ea2e02ee8ca1df57a11"
+  }
+}

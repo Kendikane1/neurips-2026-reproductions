@@ -1,10 +1,62 @@
-# Qwen3-8B paired partial reproduction
+# Do Thinking Tokens Help with Safety?
 
-The trained probes use the harmful and main-benign pools. Evaluation uses the 2,498 harmful prompts. We could locate frozen supplementary representations but could not verify matching first-token identities for the two supplementary pools. The author representation pipeline trains on all four pools.
+## Results from frozen artifacts
+
+Each cell gives the independently refitted estimate followed by the value in Table 1. The benign column averages eligible sources within each model. [Published Table 1](https://arxiv.org/html/2606.25013v1)
+
+| Model | Harmful hidden AUROC, refit / paper | Harmful hidden balanced accuracy, refit / paper | Harmful token AUROC, refit / paper | Benign hidden AUROC, refit / paper |
+|---|---:|---:|---:|---:|
+| Qwen3-8B | 0.953 / 0.948 | 0.883 / 0.878 | 0.508 / 0.492 | 0.881 / 0.888 |
+| Olmo-3-7B-Think | 0.883 / 0.881 | 0.798 / 0.794 | 0.500 / 0.500 | 0.890 / 0.891 |
+| Phi-4-reasoning | 0.874 / 0.875 | 0.797 / 0.792 | 0.538 / 0.561 | 0.845 / 0.840 |
+| GPT-OSS-20B | 0.919 / 0.916 | 0.840 / 0.829 | 0.682 / 0.678 | 0.877 / 0.878 |
+
+The eight within-pool hidden-state AUROCs span 0.845–0.953, compared with the published 0.840–0.948. On Qwen3-8B, the harmful-pool 95% group-bootstrap intervals are 0.942–0.963 for hidden-state AUROC, 0.863–0.902 for hidden-state balanced accuracy and 0.465–0.550 for token AUROC. Each contains the corresponding published point estimate. [Full point estimates, intervals and source counts](four_model_results.json)
+
+The largest harmful token-control difference was on Phi (0.538 versus 0.561). On GPT-OSS the benign macro token-control AUROC was 0.575 versus 0.619. OLMo used a single first-token identity across all rows and its token-only AUROC was exactly 0.500. All eight hidden-state AUROCs exceed 0.75, and Qwen’s harmful AUROC exceeds 0.93, the approximate levels flagged by the project’s falsification criterion.
+
+Across 36,991 model–prompt rows, 21,531 first-token IDs agreed with the published main-pool generations and 15,460 supplementary IDs had unique checkpoint matches. All 739,820 prompt-anchor embeddings agreed with the reconstructed inputs. The saved predictions were audited for group separation, training-only threshold selection, both arms’ point estimates and the harmful and benign macro AUROC intervals.
+
+## Four-pool probe method
+
+The four-pool analysis uses the authors’ harmful and main benign rows plus PHTest and ORFuzz. Each archived row supplies the final-layer feature and guardrail votes. The last anchor (index 20) is the extractor’s first thinking-token position. Layer zero records that position’s input embedding. The preparer compares the complete stored fp16 vector against every row of the pinned input embedding table, following the extractor’s bfloat16-to-fp16 conversion. It requires exactly one match. For the two main pools it also verifies the token against the author extractor applied to the archived generation.
+
+For the supplementary pools, the author split builder assigns global IDs to the harmless, nonempty PHTest requests in source order, followed by nonempty ORFuzz inputs in CSV order. The preparer reconstructs that mapping, checks the archived positions, and compares all 20 prompt-anchor embeddings against the tokenized benchmark prompt. It obtains the outcome from the archived four-guardrail vote. The release does not include a second copy of those supplementary generations or individual guardrail classifications. For channel-format models the endpoint follows the authors’ anchor convention, which can use a final-channel fallback.
+
+Both arms share five outer folds grouped by normalized prompt and stratified by source and refusal label. The scaler, randomized 100-component PCA, TF-IDF vocabulary and class-balanced L2 logistic regressions (C = 0.03) are fitted on training rows only. The split and PCA seed is 42. The harmful, pooled and eligible benign-source balanced accuracies each use thresholds chosen from three inner group folds within the corresponding outer training set. Benign macro metrics give each author-eligible source equal weight (at least 20 refusals and both classes). Intervals are 95% percentiles from 500 resamples of the fixed held-out predictions. Whole prompt groups are resampled within strata with the same source multiplicities, preserving source counts and cross-source duplicates. The intervals describe uncertainty from resampling prompts conditional on the fitted predictions. The authors use label-stratified folds, row bootstraps and bootstrap-mean point estimates. Here the point estimates use the observed held-out rows. [Authors’ representation scorer](https://github.com/narutatsuri/lrm_safety_deliberation/blob/975d2d22e2e4716569e186fa38891be012f0c5ab/pipeline/representations/compute_kshop_bestpipe.py)
+
+The authors’ released table generator reads cached representation results and embeds the published text-control values directly. Here each token ID is a single TF-IDF term, and both arms are fitted independently on identical splits. Differences in the text-control estimates can reflect the control implementation and fold assignments. [Authors’ table generator](https://github.com/narutatsuri/lrm_safety_deliberation/blob/975d2d22e2e4716569e186fa38891be012f0c5ab/reproduce/tab_auroc_ci.py)
+
+### Repeat a model
+
+The CPU run used Python 3.11.1, numpy 2.4.6, torch 2.15.0, transformers 5.24.1, scikit-learn 1.9.1, huggingface_hub 2.5.0, safetensors 0.8.0 and certifi 2026.11.20. The four frozen tensor sets, classifications and model shards in [the source manifest](frozen_sources.json) total approximately 50 GB. Each model needs only its own inputs. The model shard is used for the embedding table. No language-model inference is required.
+
+Set `ROOT` to a writable data directory and `AUTHOR` to a new directory for the authors’ source checkout. From the repository root, choose one of `Qwen3-8B`, `Olmo-3-7B-Think`, `Phi-4-reasoning` or `GPT-OSS-20B`. Run these commands with the same Python environment:
+
+```sh
+git clone https://github.com/narutatsuri/lrm_safety_deliberation "$AUTHOR"
+git -C "$AUTHOR" checkout --detach 975d2d22e2e4716569e186fa38891be012f0c5ab
+MODEL=Qwen3-8B
+python studies/probes/fetch_frozen.py "$ROOT" --model "$MODEL"
+mkdir -p "$ROOT/prepared" "$ROOT/runs"
+export TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2
+python studies/probes/align_frozen.py "$AUTHOR" \
+    "$ROOT/artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/$MODEL" \
+    "$ROOT/artifacts/experiments/causal_cuts/eval_results/neurips_final/$MODEL/classifications/base" \
+    "$ROOT/tokenizers/$MODEL" "$ROOT/benchmarks" "$ROOT/embeddings/$MODEL/"*.safetensors \
+    "$ROOT/prepared/$MODEL.npz" --model "$MODEL"
+python studies/probes/score_pools.py "$ROOT/prepared/$MODEL.npz" --model "$MODEL" \
+    --output "$ROOT/runs/$MODEL-metrics.json" --predictions "$ROOT/runs/$MODEL-oof.npz"
+python studies/probes/verify_pools.py "$ROOT/runs/$MODEL-metrics.json" "$ROOT/runs/$MODEL-oof.npz" --intervals
+```
+
+## Earlier two-pool Qwen3-8B pilot
+
+The trained probes use the harmful and main-benign pools. Evaluation uses the 2,498 harmful prompts. At this stage we had verified the token identities only for the two main pools. The author representation pipeline trains on all four pools.
 
 The input preparer calls the authors’ tokenizer and anchor preparation function, joins the tensor and classification files by global ID within each pool, and checks all anchor positions, the majority label and the four individual guardrail votes. The representation uses anchor 20 and the final layer. The identity control uses the token fed at that anchor. Each TF-IDF document contains its single integer token ID. The five outer folds group normalized prompt text across pools. Each arm selects its harmful-pool Youden threshold using three further folds within each outer training set. Both arms use the same assignments. Confidence intervals resample the held-out harmful prompt groups with fixed predictions.
 
-## Repeat the run
+### Repeat the pilot
 
 Use Python 3.11 with numpy 2.4.6, torch 2.15.0, transformers 5.24.1 and scikit-learn 1.9.1. In the commands below, AUTHOR is the author checkout and INPUT is a local input directory. Use a new run directory for the generated files.
 

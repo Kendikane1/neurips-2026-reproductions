@@ -4,7 +4,7 @@ Portfolio approved 28 November 2026. The approved substitute for RSQ is **Decomp
 
 | Paper | arXiv ID | Portfolio | Progress | Latest evidence or submission |
 |---|---|---|---|---|
-| Do Thinking Tokens Help with Safety? | 2606.25013 | Selected | Qwen paired CPU pilot complete | [Scores](studies/probes/qwen_partial.json) · [intervals](studies/probes/qwen_intervals.json) |
+| Do Thinking Tokens Help with Safety? | 2606.25013 | Selected | All four frozen-artifact probe refits verified | [Results and protocol](studies/probes/README.md) · [all metrics](studies/probes/four_model_results.json) |
 | Drive vs. Decay | 2610.02344 | Selected | 22 author records checked, training pending | [Per-seed audit](studies/jepa/author_records.json) |
 | Finding Interpretable Prompt-Specific Circuits | 2602.13483 | Selected | Paired graph scorer checked on fixture | [Scorer](studies/circuits/score.py) |
 | Conditional Optimal Bridge | 2607.10517 | Selected | Joint judge scorer checked on fixture | [Scorer](studies/cobras/score.py) |
@@ -24,3 +24,4 @@ One entry per attempt. The evidence field can point to logs, an artifact manifes
 | 2026-11-28 | 2503.01820 | RSQ staging checkpoint | COSMA login | 0 GPU h, 0 CUs | Software release checksum matched. PyTorch, Transformers and both offline WikiText splits loaded on COSMA. Model transfer interrupted before remote checksum verification. One exact H100 submission approved and pending. |
 | 2026-11-28 | 2503.01820 | RSQ remote input verification | COSMA login | 0 GPU h, 0 CUs | All ten pinned input files passed SHA-256. Opened all four shards, matched all 291 tensor names to the index, and loaded the tokenizer offline. |
 | 2026-11-28 | 2503.01820 | Pilot 12457831 | COSMA gn004 H100 requested | 0 GPU h at submission, 0 CUs | Exact submission accepted at 19:00 UK time. Initial state PENDING (Priority). |
+| 2026-11-28 | 2606.25013 | First-token probes, four models, four source pools | Local CPU | 0 GPU h, 0 CUs | Refit both arms on prompt-grouped folds. Qwen harmful hidden AUROC 0.953, balanced accuracy 0.883, token AUROC 0.508. Across models, within-pool hidden AUROC 0.845–0.953. [Metrics and alignment checks](studies/probes/four_model_results.json) |
