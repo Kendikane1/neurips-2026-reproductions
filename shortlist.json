@@ -16,22 +16,6 @@
     "author_code": "https://github.com/arshandalili/cobras/tree/dc8bc11559a65e66ae99099152061cfbd47b10b0"
   },
   {
-    "arxiv_id": "2606.03093",
-    "title": "Decomposing how prompting steers behavior",
-    "portfolio_status": "RSQ reserve",
-    "paper_url": "https://arxiv.org/abs/2606.03093v1",
-    "space_url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers",
-    "space_checked": "2026-11-28",
-    "claim": "In Figure 3, mean translation explains most prompt-induced hidden-state change for the selected Llama/Qwen text and vision-language models. More expressive maps add smaller, layer-dependent increments; exact plotted values are approximate and pooled over prompt pairs.",
-    "task": "Reproduce held-out incremental R² profiles for one declared Llama/Qwen model and the paper prompt pairs, then expand to the image models. Keep translation dominance separate from behavioral recovery and report prompt-pair SD bands.",
-    "evidence": "Figure 3 (middle and bottom rows), page 6; per-dataset breakdowns in Figures 32-37 (Appendix G)",
-    "metric": "Cross-validated incremental explained variance Delta R^2 of each tier over the previous tier (higher = that tier accounts for more of the prompt-induced change); lines are model means across prompt pairs and datasets, shaded bands are ±1 SD across prompt pairs (not seeds). Values are read off the plot and are approximate.",
-    "comparison": "Translation tier vs. rigid + uniform scaling, rigid + axis-wise scaling, affine and nonlinear tiers, within the same model, layer and prompt pairs",
-    "falsification_criterion": "For Llama-3-8B-Instruct or Qwen3-8B, the translation Delta R^2 drops below ~0.5 at some layers, or any higher tier's Delta R^2 comes within one SD of the translation Delta R^2 at a substantial range of layers.",
-    "catalogue_record": "https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/resolve/8187c351d8201824c2e606d9fb8e299b4709a98c/site/p/2606.03093.json",
-    "author_code": null
-  },
-  {
     "arxiv_id": "2606.25013",
     "title": "Do Thinking Tokens Help with Safety?",
     "portfolio_status": "Selected",

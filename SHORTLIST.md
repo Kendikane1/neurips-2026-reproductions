@@ -18,22 +18,6 @@ Repeat ungated TruthfulQA steering with fixed judges and report truth, informati
 
 Table 1, page 8
 
-## Decomposing how prompting steers behavior
-
-RSQ reserve · [Paper 2606.03093](https://arxiv.org/abs/2606.03093v1) · [Catalogue record](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/resolve/8187c351d8201824c2e606d9fb8e299b4709a98c/site/p/2606.03093.json)
-
-**Claim**
-
-In Figure 3, mean translation explains most prompt-induced hidden-state change for the selected Llama/Qwen text and vision-language models. More expressive maps add smaller, layer-dependent increments; exact plotted values are approximate and pooled over prompt pairs.
-
-**Task**
-
-Reproduce held-out incremental R² profiles for one declared Llama/Qwen model and the paper prompt pairs, then expand to the image models. Keep translation dominance separate from behavioral recovery and report prompt-pair SD bands.
-
-**Evidence**
-
-Figure 3 (middle and bottom rows), page 6; per-dataset breakdowns in Figures 32-37 (Appendix G)
-
 ## Do Thinking Tokens Help with Safety?
 
 Selected · [Paper 2606.25013](https://arxiv.org/abs/2606.25013v1) · [Catalogue record](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/resolve/8187c351d8201824c2e606d9fb8e299b4709a98c/site/p/2606.25013.json) · [Author code](https://github.com/narutatsuri/lrm_safety_deliberation/tree/975d2d22e2e4716569e186fa38891be012f0c5ab)
