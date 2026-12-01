@@ -1,5 +1,7 @@
 # Do Thinking Tokens Help with Safety?
 
+[Read the explainer](EXPLAINER.md) for the matched Qwen predictions, what happened when the first token was “Okay”, and the limits of a causal interpretation.
+
 ## Results from frozen artifacts
 
 Each cell gives the independently refitted estimate followed by the value in Table 1. The benign column averages eligible sources within each model. [Published Table 1](https://arxiv.org/html/2606.25013v1)

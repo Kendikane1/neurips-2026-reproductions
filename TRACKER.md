@@ -4,7 +4,7 @@ Portfolio approved 28 November 2026. The approved substitute for RSQ is **Decomp
 
 | Paper | arXiv ID | Portfolio | Progress | Latest evidence or submission |
 |---|---|---|---|---|
-| Do Thinking Tokens Help with Safety? | 2606.25013 | Selected | All four frozen-artifact probe refits verified | [Results and protocol](studies/probes/README.md) · [all metrics](studies/probes/four_model_results.json) |
+| Do Thinking Tokens Help with Safety? | 2606.25013 | Selected | All four frozen-artifact probe refits verified | [Matched-prediction explainer](studies/probes/EXPLAINER.md) · [results and protocol](studies/probes/README.md) |
 | Drive vs. Decay | 2610.02344 | Selected | 22 author records checked. Both CIFAR-10 arms passed a fresh one-step check. Fresh 100-epoch endpoints pending | [Protocol and training check](studies/jepa/README.md) · [Author records](studies/jepa/author_records.json) |
 | Finding Interpretable Prompt-Specific Circuits | 2602.13483 | Selected | All eight size settings and all four published reference comparisons verified | [Full results and verification](studies/circuits/README.md) |
 | Conditional Optimal Bridge | 2607.10517 | Selected | All three snapshots verified. All 817 prompts tokenized. Two real layer-13 reference activations checked. Full scored comparison pending | [Protocol and evidence](studies/cobras/README.md) |
