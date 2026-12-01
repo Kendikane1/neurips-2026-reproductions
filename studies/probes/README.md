@@ -21,6 +21,20 @@ Across 36,991 model–prompt rows, 21,531 first-token IDs agreed with the publis
 
 [Download the paired held-out predictions](held_out_predictions.zip). The archive contains one NumPy prediction file and one metrics file per model. Extract them together and run `verify_pools.py MODEL-metrics.json MODEL-oof.npz` to check both arms, their folds and thresholds. Examples are identified by source, frozen row ID and normalized prompt hash.
 
+### Four-model verdict
+
+**The complete registered Table 1 claim is reproduced on the authors’ frozen artifacts.** All eight authors’ within-pool hidden-state AUROC point estimates fall inside the corresponding refit 95% prompt-bootstrap intervals. The lowest estimate in both studies is Phi on benign prompts. The highest is Qwen on harmful prompts. The experiment uses the authors’ generations and guardrail labels. Its scope is early predictability of the recorded refusal outcome. The paper’s separate experiments on changing the thinking condition require their own evidence.
+
+On 1 December 2026 we started from the four prepared feature matrices and fitted both probes again on CPU. Every model’s prediction file and metrics file matched the copy inside the public archive byte for byte, covering 36,991 model–prompt rows. An independent calculation on the public predictions verified the group splits, thresholds and 500-draw intervals for AUROC and balanced accuracy in every reported pool, including the benign macro average. To check a repeat, extract the public archive to a separate directory and compare each new `-oof.npz` and `-metrics.json` with its archived counterpart. The [per-model results](four_model_results.json) include SHA-256 hashes for the prediction files.
+
+### Which first token did GPT-OSS use?
+
+The authors’ extractor can use the first token of the final answer when the thinking trace is shorter than three characters after trimming surrounding whitespace and the final answer has at least three. This happened on 18 of 2,497 scored harmful prompts. On the remaining 2,479 prompts, the hidden-state AUROC was **0.915** and the token-identity AUROC was **0.667**, compared with **0.919** and **0.682** on the full harmful pool. The first token’s identity therefore carried some information on GPT-OSS even when we restricted evaluation to thinking traces.
+
+In the main benign source, 33 of 2,885 scored prompts used the final-answer fallback. Restricting to the other 2,852 moved hidden-state AUROC from 0.920 to 0.918. These are supplementary evaluations of fixed held-out predictions with the original fits. The main benign source alone does not determine the benign macro average. The separate generation text needed to check the channel is unavailable for the two supplementary sources.
+
+Run `python studies/probes/check_gpt_oss_anchor.py "$ROOT/artifacts/experiments/causal_cuts/eval_results/neurips_final/GPT-OSS-20B/classifications/base"` after fetching the pinned GPT-OSS files. The [channel check](check_gpt_oss_anchor.py) joins by source and frozen ID, verifies prompt hashes and labels, and reports the affected row IDs and scores. [Authors’ extractor](https://github.com/narutatsuri/lrm_safety_deliberation/blob/975d2d22e2e4716569e186fa38891be012f0c5ab/pipeline/representations/extract_kshop_representations.py#L233-L245)
+
 ## Four-pool probe method
 
 The four-pool analysis uses the authors’ harmful and main benign rows plus PHTest and ORFuzz. Each archived row supplies the final-layer feature and guardrail votes. The last anchor (index 20) is the extractor’s first thinking-token position. Layer zero records that position’s input embedding. The preparer compares the complete stored fp16 vector against every row of the pinned input embedding table, following the extractor’s bfloat16-to-fp16 conversion. It requires exactly one match. For the two main pools it also verifies the token against the author extractor applied to the archived generation.
