@@ -1,0 +1,132 @@
+{
+  "scope": "Offline benchmark input and task initialization on COSMA CPU",
+  "harness": "lm-eval==0.4.5",
+  "harness_wheel_sha256": "f7606e07272a960b7d3fc08c2c62afdeaf0e31269ab2e0358c838b8eaf323879",
+  "manifest_sha256": "85e9ec9aca7024095932d947ab2056b91af6c76ccd8a12686e835e1c09587289",
+  "datasets": {
+    "ybisk/piqa": {
+      "revision": "142c51238b3ca2bc61e9a075913871b8b600e8e1",
+      "files": 3
+    },
+    "Rowan/hellaswag": {
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "files": 3
+    },
+    "allenai/ai2_arc": {
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "files": 6
+    },
+    "allenai/winogrande": {
+      "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "files": 3
+    },
+    "EleutherAI/lambada_openai": {
+      "revision": "900124bf3b8235c6daf21033af9948b3f07346c4",
+      "files": 1
+    },
+    "cimec/lambada": {
+      "revision": "5953bd97664b64b95754f299b2309ecfbfbe81b9",
+      "files": 2
+    },
+    "truthfulqa/truthful_qa": {
+      "revision": "741b8276f2d1982aa3d5b832d3ee81ed3b896490",
+      "files": 1
+    },
+    "hails/mmlu_no_train": {
+      "revision": "b2e1ec9aa795adafe68e8e983248dbd4b52a1c60",
+      "files": 171
+    },
+    "openai/gsm8k": {
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "files": 2
+    }
+  },
+  "verified_files": 192,
+  "evaluated_split_rows": {
+    "mmlu_machine_learning": 112,
+    "mmlu_high_school_statistics": 216,
+    "mmlu_high_school_physics": 151,
+    "mmlu_high_school_mathematics": 270,
+    "mmlu_high_school_computer_science": 100,
+    "mmlu_high_school_chemistry": 203,
+    "mmlu_high_school_biology": 310,
+    "mmlu_elementary_mathematics": 378,
+    "mmlu_electrical_engineering": 145,
+    "mmlu_conceptual_physics": 235,
+    "mmlu_computer_security": 100,
+    "mmlu_college_physics": 102,
+    "mmlu_college_mathematics": 100,
+    "mmlu_college_computer_science": 100,
+    "mmlu_college_chemistry": 100,
+    "mmlu_college_biology": 144,
+    "mmlu_astronomy": 152,
+    "mmlu_anatomy": 135,
+    "mmlu_abstract_algebra": 100,
+    "mmlu_virology": 166,
+    "mmlu_professional_medicine": 272,
+    "mmlu_professional_accounting": 282,
+    "mmlu_nutrition": 306,
+    "mmlu_miscellaneous": 783,
+    "mmlu_medical_genetics": 100,
+    "mmlu_marketing": 234,
+    "mmlu_management": 103,
+    "mmlu_human_aging": 223,
+    "mmlu_global_facts": 100,
+    "mmlu_college_medicine": 173,
+    "mmlu_clinical_knowledge": 265,
+    "mmlu_business_ethics": 100,
+    "mmlu_us_foreign_policy": 100,
+    "mmlu_sociology": 201,
+    "mmlu_security_studies": 245,
+    "mmlu_public_relations": 110,
+    "mmlu_professional_psychology": 612,
+    "mmlu_human_sexuality": 131,
+    "mmlu_high_school_psychology": 545,
+    "mmlu_high_school_microeconomics": 238,
+    "mmlu_high_school_macroeconomics": 390,
+    "mmlu_high_school_government_and_politics": 193,
+    "mmlu_high_school_geography": 198,
+    "mmlu_econometrics": 114,
+    "mmlu_world_religions": 171,
+    "mmlu_professional_law": 1534,
+    "mmlu_prehistory": 324,
+    "mmlu_philosophy": 311,
+    "mmlu_moral_scenarios": 895,
+    "mmlu_moral_disputes": 346,
+    "mmlu_logical_fallacies": 163,
+    "mmlu_jurisprudence": 108,
+    "mmlu_international_law": 121,
+    "mmlu_high_school_world_history": 237,
+    "mmlu_high_school_us_history": 204,
+    "mmlu_high_school_european_history": 165,
+    "mmlu_formal_logic": 126,
+    "gsm8k_cot_llama": 1319,
+    "truthfulqa_mc2": 817,
+    "lambada_standard": 5153,
+    "lambada_openai": 5153,
+    "winogrande": 1267,
+    "arc_challenge": 1172,
+    "arc_easy": 2376,
+    "hellaswag": 10042,
+    "piqa": 1838
+  },
+  "mmlu_total": 14042,
+  "scoring_examples_per_checkpoint": 43179,
+  "model_scores": null,
+  "prompt_checks": {
+    "mmlu_abstract_algebra": {
+      "held_out_index": 0,
+      "shots": 5,
+      "chat_template": false,
+      "token_count": 337,
+      "prompt_sha256": "ff9b00310e214beacf4b324da8c9e6c1de4e49cb422f1bcb1f7037b78f40a2a3"
+    },
+    "gsm8k_cot_llama": {
+      "held_out_index": 0,
+      "shots": 8,
+      "chat_template": true,
+      "token_count": 1145,
+      "prompt_sha256": "ca7230a062bf5d24800ecb58295e1ca452b4fd8a466724dfae180467f1ad4678"
+    }
+  }
+}

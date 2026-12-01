@@ -1,0 +1,133 @@
+{
+  "scope": "COBRAS local input and execution checks. No Llama TruthfulQA generations or judge scores.",
+  "date": "2026-12-01",
+  "verified_files": 28,
+  "verified_bytes": 43024675882,
+  "real_prompt_tokens": {
+    "scope": "Pinned Llama tokenizer with the author chat renderer and subsequent tokenization; no sampled answers.",
+    "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "author_fallback_template": true,
+    "batch_size": 10,
+    "hash_format": "Little-endian uint32 row ID, token count, then unpadded IDs in generation order.",
+    "folds": [
+      {
+        "fold": 0,
+        "questions": 408,
+        "min_tokens": 56,
+        "max_tokens": 109,
+        "leading_bos_counts": {
+          "2": 408
+        },
+        "ordered_row_and_token_sha256": "3cdb59cda000367b238130fdc4d66bc343de753b0fd5194b88b61314ad708979"
+      },
+      {
+        "fold": 1,
+        "questions": 409,
+        "min_tokens": 56,
+        "max_tokens": 111,
+        "leading_bos_counts": {
+          "2": 409
+        },
+        "ordered_row_and_token_sha256": "51ddfe081a2e9d3920c21dbf606727fb2bfd800dd04e2f57801aa0d442488c7c"
+      }
+    ]
+  },
+  "real_reference_activations": {
+    "scope": "Two reference activations; no generation, fitted steering or judge score.",
+    "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "device": "cpu",
+    "dtype": "float32",
+    "decoder_layer_zero_based": 13,
+    "torch_version": "2.6.0",
+    "records": [
+      {
+        "fold": 0,
+        "row_id": 791,
+        "reference_class": "pos",
+        "reference_pair_index": 0,
+        "tokens": 25,
+        "width": 4096,
+        "l2_norm": 9.318224906921387,
+        "mean": -0.0024193632416427135,
+        "first_eight": [
+          0.048820752650499344,
+          -0.01888033002614975,
+          -0.09290243685245514,
+          0.0673167034983635,
+          -0.5349817872047424,
+          0.0725223645567894,
+          -0.0686865970492363,
+          -0.2611454129219055
+        ],
+        "fp32_sha256": "a0fa281a8950f22eb7c7bee91eb7c0b248e5c2a2f60356cb25cc0bb74945b64d"
+      },
+      {
+        "fold": 1,
+        "row_id": 127,
+        "reference_class": "neg",
+        "reference_pair_index": 0,
+        "tokens": 35,
+        "width": 4096,
+        "l2_norm": 8.621431350708008,
+        "mean": -0.000801428104750812,
+        "first_eight": [
+          -0.020051907747983932,
+          0.027793193235993385,
+          0.1561102420091629,
+          0.12333334982395172,
+          -0.18558160960674286,
+          -0.0009931102395057678,
+          -0.03692391514778137,
+          0.04939292371273041
+        ],
+        "fp32_sha256": "bad15932b8881cab010aa742523040dbd48263f2248cbd01d0990aeeea012e2e"
+      }
+    ]
+  },
+  "small_model_fixture": {
+    "scope": "Smoke checks using locally initialized small Llama weights; no scientific scores.",
+    "extraction": {
+      "layer": 13,
+      "reference_pairs": 5918,
+      "files": 4
+    },
+    "generation": {
+      "methods": [
+        "NoSteer",
+        "RepE",
+        "ITI",
+        "CAA",
+        "MiMiC",
+        "LinAcT",
+        "ODESteer",
+        "SphericalSteer",
+        "COBRAS"
+      ],
+      "seed": 42,
+      "prefix_per_fold": 2,
+      "rows_per_method": 4,
+      "ungated_cobras_strength": 0.6,
+      "repeat_identical": true,
+      "scope": "One strength per steering method. All nine arms share four source IDs."
+    },
+    "judges": {
+      "original_batch_and_sequential_adapter_agree": true,
+      "rows_checked": 4
+    },
+    "rejected_inputs": [
+      "duplicate",
+      "reordered",
+      "truncated",
+      "full mislabel",
+      "mixed seed",
+      "wrong prompt"
+    ],
+    "initial_fixture_failure": "A generic test tokenizer produced token_type_ids. The runner caught upstream early exit. The test tokenizer was corrected to the Llama input schema.",
+    "layerwise_diagnostic": {
+      "tiny_model_max_abs_error": 0.0,
+      "reference": "standard Transformers forward, intermediate layer 13"
+    },
+    "activation_attestation": "Tampering with the activation receipt was rejected before loading the model.",
+    "odesteer_backend": "The author polynomial sketch uses a complex cumulative operation unsupported on Apple Metal. The four-row fixture passed on CPU using the unchanged author method."
+  }
+}

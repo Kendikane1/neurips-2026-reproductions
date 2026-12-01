@@ -1,0 +1,36 @@
+{
+  "torchvision": "0.19.0",
+  "datasets": {
+    "cifar10": {
+      "archive": "cifar-10-python.tar.gz",
+      "torchvision_md5": "c58f30108f718f92721af3b95e74349a",
+      "archive_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "verified_member_files": 7,
+      "images": {
+        "train": 50000,
+        "test": 10000
+      }
+    },
+    "cifar100": {
+      "archive": "cifar-100-python.tar.gz",
+      "torchvision_md5": "eb9058c3a382ffc7106e4002c42a8d85",
+      "archive_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "verified_member_files": 3,
+      "images": {
+        "train": 50000,
+        "test": 10000
+      }
+    },
+    "stl10": {
+      "archive": "stl10_binary.tar.gz",
+      "torchvision_md5": "91f7769df0f17e558f3565bffb0c7dfb",
+      "archive_sha256": "f31fd99273a1acb8609c8db427cebb1de3f71de77758cdc0e22956e1289b9866",
+      "verified_member_files": 7,
+      "images": {
+        "train": 5000,
+        "unlabeled": 100000,
+        "test": 8000
+      }
+    }
+  }
+}

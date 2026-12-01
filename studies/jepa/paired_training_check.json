@@ -1,0 +1,49 @@
+{
+  "scope": "Fresh one-step execution check. Full CIFAR-10 data pool, four matched examples per arm, CPU FP32, seed 0. Initialization diagnostics omitted. No endpoint accuracy.",
+  "archive_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+  "torchvision_archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "runs": {
+    "standard": {
+      "arm": "standard",
+      "scope": "one four-image CPU FP32 optimizer step",
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "torch": "2.4.0",
+      "seed": 0,
+      "initial_patch_embed_sha256": "76acab799f4d9838c16dac74412bb44306b2588656c02ccf2f678f03d62a4ca1",
+      "train_images": 50000,
+      "batch_sha256": "f347a703bb6e7994266cf5b856a9f45d3f0b4825ea327dacfc86b5611882892f",
+      "mask_sha256": [
+        "e41f7d72caeafb09e8aeddce781181a62c9e318a0998e1096c95c42db1452b51",
+        "838bf4c5c1d70abea1c5ece769719a6c980ef98fee464747e33cab18b87aa660",
+        "4bedee04c947815e78f9ebdeb46c1395a5893f5961f619c957aaa496ded852f3",
+        "2389660dc0decbe2df765301b44da10ae9834e361748021379ba4ac41e71c3ca",
+        "fd6375269fd1753e2c94981a399cb7d87851889660d655d3bde2432011d26ae0"
+      ],
+      "loss": 0.496576726436615,
+      "learning_rate": 0.00020020512820512822,
+      "weight_decay": 0.04000000058400027,
+      "updated_patch_embed_sha256": "c6052fb68ce29bc937379bdb28c6a3d90e8cc3f62bca1492a95e79346afdcba0"
+    },
+    "residualpred": {
+      "arm": "residualpred",
+      "scope": "one four-image CPU FP32 optimizer step",
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "torch": "2.4.0",
+      "seed": 0,
+      "initial_patch_embed_sha256": "76acab799f4d9838c16dac74412bb44306b2588656c02ccf2f678f03d62a4ca1",
+      "train_images": 50000,
+      "batch_sha256": "f347a703bb6e7994266cf5b856a9f45d3f0b4825ea327dacfc86b5611882892f",
+      "mask_sha256": [
+        "e41f7d72caeafb09e8aeddce781181a62c9e318a0998e1096c95c42db1452b51",
+        "838bf4c5c1d70abea1c5ece769719a6c980ef98fee464747e33cab18b87aa660",
+        "4bedee04c947815e78f9ebdeb46c1395a5893f5961f619c957aaa496ded852f3",
+        "2389660dc0decbe2df765301b44da10ae9834e361748021379ba4ac41e71c3ca",
+        "fd6375269fd1753e2c94981a399cb7d87851889660d655d3bde2432011d26ae0"
+      ],
+      "loss": 0.5022332668304443,
+      "learning_rate": 0.00020020512820512822,
+      "weight_decay": 0.04000000058400027,
+      "updated_patch_embed_sha256": "5a091a9d92438e0c840ebbb2d3b4a92eba2eb013bded175049faaa4ba808a89c"
+    }
+  }
+}

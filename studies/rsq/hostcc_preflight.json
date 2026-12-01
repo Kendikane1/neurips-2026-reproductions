@@ -1,0 +1,29 @@
+{
+  "scope": "Build and CPU-side preflight for one reduced paired pilot",
+  "previous_job": 12457831,
+  "toolkit": "CUDA 12.5",
+  "host_compiler": "GCC 11.5.0",
+  "python": "3.12.4",
+  "torch": "2.4.0+cu121",
+  "host_compiler_flag": "-ccbin /usr/bin/gcc",
+  "cuda_translation_units": 3,
+  "verified_sm90_binaries": [
+    "fast_hadamard_transform_cuda",
+    "quiptools_cuda"
+  ],
+  "wheel_sha256": {
+    "fast_hadamard_transform-1.0.4.post1-cp312-cp312-linux_x86_64.whl": "36e24d12472541567110d1d1de6561f5576a0a1befc3ea5a03dbf30fe1fe9ace",
+    "quiptools_cuda-0.0.0-cp312-cp312-linux_x86_64.whl": "07278651c180fb8911610fc4c68ff852e0d2a2665ee7558923ca7cb467a517aa"
+  },
+  "wheel_manifest_sha256": "3f954b4c1df6ae841d49cdd2c6f9892c8d835a0686b33abc19bb6cb74f693277",
+  "batch_script_sha256": "f62de39634e46c16804d1bfe37bb36470015fe916ed4a00ec24acd22482472a1",
+  "build_log_sha256": "a58eee7731a6c9ffb021ca13d53ae5c821359d67f247e7db852675bed9339688",
+  "checks": [
+    "Both wheels built from pinned sources and installed offline in an isolated target",
+    "Both extensions imported on the COSMA login node and contain sm_90 cubins",
+    "Author entry point parsed --help with both extensions installed",
+    "All ten staged model files passed SHA-256 and both WikiText fingerprints matched",
+    "Slurm test-only accepted on gn004"
+  ],
+  "gpu_execution": "awaiting approval"
+}

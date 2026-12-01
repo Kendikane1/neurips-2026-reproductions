@@ -1,0 +1,24 @@
+{
+  "job": 12459760,
+  "slurm_state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed_seconds": 784,
+  "scope": "seed 0, 8 calibration sequences of 512 tokens, 3-bit quantizer execution",
+  "gpu_probe": "NVIDIA H100 NVL",
+  "arms": {
+    "quarot": {
+      "layers": 32,
+      "three_bit_projections": 224,
+      "wall_seconds": 432.9907190420199,
+      "log_sha256": "6985160a0329d7af38c2547220a95d2d419337c4e87bb62b65bb3cd947112942"
+    },
+    "rsq": {
+      "layers": 32,
+      "three_bit_projections": 224,
+      "wall_seconds": 338.53954454598716,
+      "log_sha256": "e39b48deddf4d4e890c396dcaa51b4ddfed974bf9a6b9faa8fd31c99503ae87d"
+    }
+  },
+  "perplexity": null,
+  "accuracy": null
+}

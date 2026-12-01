@@ -1,0 +1,29 @@
+{
+  "source": "1a7cf31d09ff69ac2c3c4c5e9da48d70aabd7996",
+  "model": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+  "calibration": [
+    256,
+    4096
+  ],
+  "expansion": 8,
+  "encoding": "contiguous little-endian int64 token IDs",
+  "seeds": {
+    "0": {
+      "base_sha256": "2224ce719b91cbecbb307a25a910499f39da28d2526e31d6ed274bf3e4cbe08c",
+      "expanded_sha256": "420eca17b450c37fdf468b50cc53d13c3ee46e5401c9d752a8ca684066470502"
+    },
+    "1": {
+      "base_sha256": "a4216966de506eac27fba7c23d88a569943a79c4fd1164c7a8f19022ae81e384",
+      "expanded_sha256": "cefa5dcde6ba7322c095166621105fbbf08efe6963a4612163e0ea6b053fdc16"
+    },
+    "2": {
+      "base_sha256": "1868534898b74e2994af486f251c7a6e445024788f9c327309c488b63ac91488",
+      "expanded_sha256": "96163bbd0141150df0941d7eee1351d97c2efef70b67330a2f99dc8fc3f67789"
+    }
+  },
+  "test_sha256": "a16c49c96e931fb7ef685f4bf49a4d16df554b0729c9899690bff09fdf54bcef",
+  "test_tokens": 289077,
+  "evaluation_context": 2048,
+  "evaluation_windows": 141,
+  "tail_tokens": 309
+}

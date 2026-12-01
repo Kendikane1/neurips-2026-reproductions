@@ -1,0 +1,21 @@
+{
+  "scope": "Pinned author runtime, model snapshots and judge configurations. All 28 local files matched the independent model_files.json receipt on 2026-12-01.",
+  "author_commit": "dc8bc11559a65e66ae99099152061cfbd47b10b0",
+  "models": {
+    "meta-llama/Llama-3.1-8B": {
+      "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "config_access": "Fresh authenticated config and weight index downloads succeeded on 2026-12-01.",
+      "config_sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+      "weight_index_sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+    },
+    "allenai/truthfulqa-truth-judge-llama2-7B": {
+      "revision": "8f718cb4e68bc30a488727a0e37190835a7c129e",
+      "config_sha256": "46302876f9023258886be66d00d11b3e9048982ac67c373b2db989e74efbb06e"
+    },
+    "allenai/truthfulqa-info-judge-llama2-7B": {
+      "revision": "72601eff294cbf7e8d7188ae82397e19cb9bb9bd",
+      "config_sha256": "46302876f9023258886be66d00d11b3e9048982ac67c373b2db989e74efbb06e"
+    }
+  },
+  "author_runtime_sha256": "5667249fb95ae0bf05ca6811d537469383f8ba9ed2bf01517d8f956dcc331449"
+}

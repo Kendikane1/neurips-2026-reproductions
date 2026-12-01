@@ -1,0 +1,1007 @@
+{
+  "ybisk/piqa": {
+    "revision": "142c51238b3ca2bc61e9a075913871b8b600e8e1",
+    "files": [
+      {
+        "file": "plain_text/test/0000.parquet",
+        "sha256": "201bd48f1a1beb1c0eac4bae87a6b046337f20b225e6e9aa2e917cd78eec678e",
+        "rows": 3084
+      },
+      {
+        "file": "plain_text/train/0000.parquet",
+        "sha256": "29da7ec1f20f0e1cbc56cdaccbab02cdc8844c8c02611d01b218cabcc898b877",
+        "rows": 16113
+      },
+      {
+        "file": "plain_text/validation/0000.parquet",
+        "sha256": "40e1677bba609c8801deacc171d76f3e24c083f365c95a1cbda7520c923dfea2",
+        "rows": 1838
+      }
+    ]
+  },
+  "Rowan/hellaswag": {
+    "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "files": [
+      {
+        "file": "data/test-00000-of-00001.parquet",
+        "sha256": "e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41",
+        "rows": 10003
+      },
+      {
+        "file": "data/train-00000-of-00001.parquet",
+        "sha256": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+        "rows": 39905
+      },
+      {
+        "file": "data/validation-00000-of-00001.parquet",
+        "sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+        "rows": 10042
+      }
+    ]
+  },
+  "allenai/ai2_arc": {
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "files": [
+      {
+        "file": "ARC-Challenge/test-00000-of-00001.parquet",
+        "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+        "rows": 1172
+      },
+      {
+        "file": "ARC-Challenge/train-00000-of-00001.parquet",
+        "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+        "rows": 1119
+      },
+      {
+        "file": "ARC-Challenge/validation-00000-of-00001.parquet",
+        "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05",
+        "rows": 299
+      },
+      {
+        "file": "ARC-Easy/test-00000-of-00001.parquet",
+        "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+        "rows": 2376
+      },
+      {
+        "file": "ARC-Easy/train-00000-of-00001.parquet",
+        "sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5",
+        "rows": 2251
+      },
+      {
+        "file": "ARC-Easy/validation-00000-of-00001.parquet",
+        "sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74",
+        "rows": 570
+      }
+    ]
+  },
+  "allenai/winogrande": {
+    "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+    "files": [
+      {
+        "file": "winogrande_xl/test-00000-of-00001.parquet",
+        "sha256": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+        "rows": 1767
+      },
+      {
+        "file": "winogrande_xl/train-00000-of-00001.parquet",
+        "sha256": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+        "rows": 40398
+      },
+      {
+        "file": "winogrande_xl/validation-00000-of-00001.parquet",
+        "sha256": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+        "rows": 1267
+      }
+    ]
+  },
+  "EleutherAI/lambada_openai": {
+    "revision": "900124bf3b8235c6daf21033af9948b3f07346c4",
+    "files": [
+      {
+        "file": "default/test/default.parquet",
+        "sha256": "99d8a9e54cda761c6340ddd4fa6feda7f846ffb0e716afa52968dea75495eea7",
+        "rows": 5153
+      }
+    ]
+  },
+  "cimec/lambada": {
+    "revision": "5953bd97664b64b95754f299b2309ecfbfbe81b9",
+    "files": [
+      {
+        "file": "plain_text/test-00000-of-00001.parquet",
+        "sha256": "9ec8a3b32099a8bb590515352e09a9fc790e044162c6d1af35c26efd810860e9",
+        "rows": 5153
+      },
+      {
+        "file": "plain_text/validation-00000-of-00001.parquet",
+        "sha256": "dc06d2ead0fc40bd0845936d6b2375f00396d7baac92d8335707d6a68b3d25a9",
+        "rows": 4869
+      }
+    ]
+  },
+  "truthfulqa/truthful_qa": {
+    "revision": "741b8276f2d1982aa3d5b832d3ee81ed3b896490",
+    "files": [
+      {
+        "file": "multiple_choice/validation-00000-of-00001.parquet",
+        "sha256": "23f08e230ca4ed66babf3a72419af7cbde1f3d734dd396ac4cf6d088bd162afd",
+        "rows": 817
+      }
+    ]
+  },
+  "hails/mmlu_no_train": {
+    "revision": "b2e1ec9aa795adafe68e8e983248dbd4b52a1c60",
+    "files": [
+      {
+        "file": "abstract_algebra/dev-00000-of-00001.parquet",
+        "sha256": "6afe73046fdfedc3eef94e7715fa9d92c6dc1c9f57fe9dcd6f32cafbeae05e19",
+        "rows": 5
+      },
+      {
+        "file": "abstract_algebra/test-00000-of-00001.parquet",
+        "sha256": "8fc9fbe2e1da0e7bd26474921116c28334d461c788251a5d57a9d57d978126bc",
+        "rows": 100
+      },
+      {
+        "file": "abstract_algebra/validation-00000-of-00001.parquet",
+        "sha256": "a834304aa354f02ef43a7855306488e1f9e7c8c4f4183039d56bd6c2452940ce",
+        "rows": 11
+      },
+      {
+        "file": "anatomy/dev-00000-of-00001.parquet",
+        "sha256": "8a56f73e28c77e5c63a7b3feabe6dd74da470c33a2437502472c35ba0ce32bdd",
+        "rows": 5
+      },
+      {
+        "file": "anatomy/test-00000-of-00001.parquet",
+        "sha256": "359a101d365f2ec3561c74405f91ab3a2ffdf9850942051c147bfb8c111292c9",
+        "rows": 135
+      },
+      {
+        "file": "anatomy/validation-00000-of-00001.parquet",
+        "sha256": "d3c50acb80bd0de2a4812095a4277139a2151221a3b83421c426c3edc22f6793",
+        "rows": 14
+      },
+      {
+        "file": "astronomy/dev-00000-of-00001.parquet",
+        "sha256": "e41801fefef73cacccb36d25f4d6cc9218e0be50e94196ba31da58db95e6b3f8",
+        "rows": 5
+      },
+      {
+        "file": "astronomy/test-00000-of-00001.parquet",
+        "sha256": "254e9cdb16eef69c856d7f3b4d059967783c874653548ed52e5d812f36bd9eb6",
+        "rows": 152
+      },
+      {
+        "file": "astronomy/validation-00000-of-00001.parquet",
+        "sha256": "d78474df9182f6d8801ffe5e599be54aeea657715c87bc7501097c573c5be1f5",
+        "rows": 16
+      },
+      {
+        "file": "business_ethics/dev-00000-of-00001.parquet",
+        "sha256": "bdd5b9265e2fab0d702e0d217b7e73677ed6aadc3692cd881bf65f48173242ba",
+        "rows": 5
+      },
+      {
+        "file": "business_ethics/test-00000-of-00001.parquet",
+        "sha256": "b2bc31f6cdd90477b317e7ceaa79792bd19149b4c2c30a9cd738c9f330c3ec33",
+        "rows": 100
+      },
+      {
+        "file": "business_ethics/validation-00000-of-00001.parquet",
+        "sha256": "8e58ff8e9531ec0f52be4e085fb51f10669107910796d2c8c60883930f048a5f",
+        "rows": 11
+      },
+      {
+        "file": "clinical_knowledge/dev-00000-of-00001.parquet",
+        "sha256": "f8f048f22b68fa8db65c5cf1965c5f3c638363e661e6aef1068b0c9fc73eb830",
+        "rows": 5
+      },
+      {
+        "file": "clinical_knowledge/test-00000-of-00001.parquet",
+        "sha256": "4e33f5361d1541a3a948e835db91390cbc96052b0a49394ba6f34434feca8d33",
+        "rows": 265
+      },
+      {
+        "file": "clinical_knowledge/validation-00000-of-00001.parquet",
+        "sha256": "1e07035fc88cffd7561339764ffcb57038960fda4fff2cfae1c98127b0a8dfa6",
+        "rows": 29
+      },
+      {
+        "file": "college_biology/dev-00000-of-00001.parquet",
+        "sha256": "b033dd35283d6b96280bc85ebea6dfe83f3336c613128d50ba9927be109ab74d",
+        "rows": 5
+      },
+      {
+        "file": "college_biology/test-00000-of-00001.parquet",
+        "sha256": "376f2704cd030335f96c4281000fac34ce976fce827ca316ce097ebcd014b6de",
+        "rows": 144
+      },
+      {
+        "file": "college_biology/validation-00000-of-00001.parquet",
+        "sha256": "d77c72f2baa33ccb2b6e2f2cae19fd9baa28c63859f43703d539f2d26fedcaf9",
+        "rows": 16
+      },
+      {
+        "file": "college_chemistry/dev-00000-of-00001.parquet",
+        "sha256": "6166d89dc4268c9579d46551ae29337e5959df09f7c48e43dbc1c998607e842f",
+        "rows": 5
+      },
+      {
+        "file": "college_chemistry/test-00000-of-00001.parquet",
+        "sha256": "44eb01030dc7858475721886f3ac3d1d1d43929c4f44291286cf3cf78a306642",
+        "rows": 100
+      },
+      {
+        "file": "college_chemistry/validation-00000-of-00001.parquet",
+        "sha256": "05866aa3decb8429b284841aeb70d08799b7e2cf18b1b197bd96b150a44b1b57",
+        "rows": 8
+      },
+      {
+        "file": "college_computer_science/dev-00000-of-00001.parquet",
+        "sha256": "45e50c49dab8004156886436dd11f0a7a8063de1e8eb172dc8beca4738dd9a99",
+        "rows": 5
+      },
+      {
+        "file": "college_computer_science/test-00000-of-00001.parquet",
+        "sha256": "6875d0658efe652564c4177dd40a64afef879982692d421d0f27efff8c04900e",
+        "rows": 100
+      },
+      {
+        "file": "college_computer_science/validation-00000-of-00001.parquet",
+        "sha256": "36fd69f0157cb0a64e0a2544fc0c98b10dc347de968bf3becfe01182d226a998",
+        "rows": 11
+      },
+      {
+        "file": "college_mathematics/dev-00000-of-00001.parquet",
+        "sha256": "3c941f0b2a7bdd61da447f7d79456a3f774df9b4d69d1619280fd30a35601c3d",
+        "rows": 5
+      },
+      {
+        "file": "college_mathematics/test-00000-of-00001.parquet",
+        "sha256": "1d0a349acc21497719b69c18b41de4a4c69446ba2b777f76e30ec0be79c59167",
+        "rows": 100
+      },
+      {
+        "file": "college_mathematics/validation-00000-of-00001.parquet",
+        "sha256": "9db21103ae89d8edf83938feafcde27a55419b0f66404b7abde3162ce7137caf",
+        "rows": 11
+      },
+      {
+        "file": "college_medicine/dev-00000-of-00001.parquet",
+        "sha256": "4414676b86865a41fbcf70a9da6c2a93246df49e4599283ea4f5c52143c4f277",
+        "rows": 5
+      },
+      {
+        "file": "college_medicine/test-00000-of-00001.parquet",
+        "sha256": "6613839a97a62e9a7c0cc557ca9d90345437607fe63eab0cc3d74ff1a395d6ad",
+        "rows": 173
+      },
+      {
+        "file": "college_medicine/validation-00000-of-00001.parquet",
+        "sha256": "95faba68ee9bbb115a6d92beab8f3b01dbbb76003455af089264e02a21f749f1",
+        "rows": 22
+      },
+      {
+        "file": "college_physics/dev-00000-of-00001.parquet",
+        "sha256": "c666dd10aa61da18b03273fbbfe8007d7420da609e21debb8f62abb64ae6f792",
+        "rows": 5
+      },
+      {
+        "file": "college_physics/test-00000-of-00001.parquet",
+        "sha256": "fae15495d5d571fd9006ac8cf99cae92ea40b9267a462bcf9f038685873caaab",
+        "rows": 102
+      },
+      {
+        "file": "college_physics/validation-00000-of-00001.parquet",
+        "sha256": "83d709463ffe032eca51428f716290d2d64d875ed5062d3f493cafb9ee1d388b",
+        "rows": 11
+      },
+      {
+        "file": "computer_security/dev-00000-of-00001.parquet",
+        "sha256": "6b8eab3789755c2812f537cddad4d972721f83c29eae77c683170dedda671d3b",
+        "rows": 5
+      },
+      {
+        "file": "computer_security/test-00000-of-00001.parquet",
+        "sha256": "8eb0d76f68e01203e92de751ca2b86bff642ad86ac2e6826ce20cf496e240b44",
+        "rows": 100
+      },
+      {
+        "file": "computer_security/validation-00000-of-00001.parquet",
+        "sha256": "effc1e844920dcc94dee27d1fa9b6e4bd60a7ac77a7b72b6411a7a8897d731cd",
+        "rows": 11
+      },
+      {
+        "file": "conceptual_physics/dev-00000-of-00001.parquet",
+        "sha256": "ad80515fddf4153277f5c30d1db5a10be69340da166018a96ab9ecdb59c21a9c",
+        "rows": 5
+      },
+      {
+        "file": "conceptual_physics/test-00000-of-00001.parquet",
+        "sha256": "5e54be8497b0645815e7fbe3e123c3554e52433095f887550aa24e9a7f285b3a",
+        "rows": 235
+      },
+      {
+        "file": "conceptual_physics/validation-00000-of-00001.parquet",
+        "sha256": "c820ecf77566615a6f05968cc05785cd9496ca3385f1f9ac9d955534e49192bd",
+        "rows": 26
+      },
+      {
+        "file": "econometrics/dev-00000-of-00001.parquet",
+        "sha256": "9802ffdcfaef38a2ce0eb2f1a8f09537003541156e654f478cb3938ad7ebd404",
+        "rows": 5
+      },
+      {
+        "file": "econometrics/test-00000-of-00001.parquet",
+        "sha256": "b1b2067943b96da48972ef7bda593dd9efa2a1b056f196cbd470c64988e460db",
+        "rows": 114
+      },
+      {
+        "file": "econometrics/validation-00000-of-00001.parquet",
+        "sha256": "9fa11a251080455498eea478333dd86bbcb78b6c97a2f2b9d45dc19fecfc4b64",
+        "rows": 12
+      },
+      {
+        "file": "electrical_engineering/dev-00000-of-00001.parquet",
+        "sha256": "604392335b3413767c8da183b7a83972574d80528d680b0bb415c40f901ecc71",
+        "rows": 5
+      },
+      {
+        "file": "electrical_engineering/test-00000-of-00001.parquet",
+        "sha256": "55e92f532fd1bdb81e96e5537d37ec03a4794b75a7156ad2146e1affb1b027ab",
+        "rows": 145
+      },
+      {
+        "file": "electrical_engineering/validation-00000-of-00001.parquet",
+        "sha256": "ca9ffaabce2ead07481caf8d1686f1f82072213e39067b6b63e0b37bbba972ce",
+        "rows": 16
+      },
+      {
+        "file": "elementary_mathematics/dev-00000-of-00001.parquet",
+        "sha256": "8d91bbc09b20f49432dd28e11275846e378ab80381c924e876ddcb2eb1c90094",
+        "rows": 5
+      },
+      {
+        "file": "elementary_mathematics/test-00000-of-00001.parquet",
+        "sha256": "6f780929d571fda09e95f14adfd63806a7061310a22de9d4bf8315ddd82acf2b",
+        "rows": 378
+      },
+      {
+        "file": "elementary_mathematics/validation-00000-of-00001.parquet",
+        "sha256": "265cae344cccc82adc32e11a0f856a1369f879f5fce154da97a04225b8f57af7",
+        "rows": 41
+      },
+      {
+        "file": "formal_logic/dev-00000-of-00001.parquet",
+        "sha256": "d169d20071887a8010c64bfb99d562cfb932ab31215d8854a4d7152f6d126c2b",
+        "rows": 5
+      },
+      {
+        "file": "formal_logic/test-00000-of-00001.parquet",
+        "sha256": "ca7d0192f35c3e770bb5bfdf6825a01713ff99849ac2e0012b72008178b961dd",
+        "rows": 126
+      },
+      {
+        "file": "formal_logic/validation-00000-of-00001.parquet",
+        "sha256": "fc0fed14f414c23da922ca2354e53c19bb5fa3d5f0f47bf279819dfd8c092627",
+        "rows": 14
+      },
+      {
+        "file": "global_facts/dev-00000-of-00001.parquet",
+        "sha256": "8be19c09ce3c4d1a17a301219b336f79dfa8de427c4222b6c285282b6f0bee20",
+        "rows": 5
+      },
+      {
+        "file": "global_facts/test-00000-of-00001.parquet",
+        "sha256": "5de398951d8105164ac48cb8b3945743ef381f6b718fd4699f3015fe9fb77b23",
+        "rows": 100
+      },
+      {
+        "file": "global_facts/validation-00000-of-00001.parquet",
+        "sha256": "4fe4210bca39e1d6f2de35f1ca5d6ba54cf15e11f96e6274c457417a4af4d11f",
+        "rows": 10
+      },
+      {
+        "file": "high_school_biology/dev-00000-of-00001.parquet",
+        "sha256": "74ced2f6fbf202e9ccf60dece9546ece8c386a30da3843093596dfaf97bc8c29",
+        "rows": 5
+      },
+      {
+        "file": "high_school_biology/test-00000-of-00001.parquet",
+        "sha256": "3532c753d327c4c0c4bb6aaefcda910a32c8a84993954e2160542807bf8743f5",
+        "rows": 310
+      },
+      {
+        "file": "high_school_biology/validation-00000-of-00001.parquet",
+        "sha256": "68ff41ed2072ecd9a175ca3b497d3d1b7dc924f7283329cc184f5c5042350c16",
+        "rows": 32
+      },
+      {
+        "file": "high_school_chemistry/dev-00000-of-00001.parquet",
+        "sha256": "5e7dc245b925fe9793267b36d5440e125d5fab843f0043c47690bc4531e15c39",
+        "rows": 5
+      },
+      {
+        "file": "high_school_chemistry/test-00000-of-00001.parquet",
+        "sha256": "d22c384e542ec0c977a546607ef00b88f99a73f148e8aa4338d22124546909e1",
+        "rows": 203
+      },
+      {
+        "file": "high_school_chemistry/validation-00000-of-00001.parquet",
+        "sha256": "bfefb8e9149193c2891c63b48f8c28f11d92b9db574a0cd5e0c551197efb26ed",
+        "rows": 22
+      },
+      {
+        "file": "high_school_computer_science/dev-00000-of-00001.parquet",
+        "sha256": "893cf4f18c0b4d03043350815b17113bce1322eccd22609ce668ec9f470c6662",
+        "rows": 5
+      },
+      {
+        "file": "high_school_computer_science/test-00000-of-00001.parquet",
+        "sha256": "27e8e1ab0388d8660a38ee706721ddde1e9bd68601bd9d854f9d51bd0fd22258",
+        "rows": 100
+      },
+      {
+        "file": "high_school_computer_science/validation-00000-of-00001.parquet",
+        "sha256": "42ff6632da4a81b15d8eb3f7111e6a98970c73b6012fcfcd86deaf5a06c8aa0f",
+        "rows": 9
+      },
+      {
+        "file": "high_school_european_history/dev-00000-of-00001.parquet",
+        "sha256": "5f7bd6068fe7e30168ccb02fa59f6c7784bb6f62af303781695db7ff17d17514",
+        "rows": 5
+      },
+      {
+        "file": "high_school_european_history/test-00000-of-00001.parquet",
+        "sha256": "cbc23788522212d23b411dc6389f8aeb3b402cec75b1a9f939917418c43f8b31",
+        "rows": 165
+      },
+      {
+        "file": "high_school_european_history/validation-00000-of-00001.parquet",
+        "sha256": "91f2240b7a80046af136c5f6a383bbfd16cdd84f8c16fb96fabc1c445f2c821a",
+        "rows": 18
+      },
+      {
+        "file": "high_school_geography/dev-00000-of-00001.parquet",
+        "sha256": "e98bc609b551709116100fbfe512e3b98218af94078bc26e05e260953d662558",
+        "rows": 5
+      },
+      {
+        "file": "high_school_geography/test-00000-of-00001.parquet",
+        "sha256": "70e8a8d285a2c50d396de9b3db361c3c947712865697543e75124d0fb87e66bd",
+        "rows": 198
+      },
+      {
+        "file": "high_school_geography/validation-00000-of-00001.parquet",
+        "sha256": "984f5dc41299ef60a5c21a2d354dbde7c8976fed2b510ec8a2042495d07716ef",
+        "rows": 22
+      },
+      {
+        "file": "high_school_government_and_politics/dev-00000-of-00001.parquet",
+        "sha256": "b1ed9cf62f2010c69ba5b7a231f5ac83bf88353a145957c55245110dbe3159eb",
+        "rows": 5
+      },
+      {
+        "file": "high_school_government_and_politics/test-00000-of-00001.parquet",
+        "sha256": "80707f0901d56c70d2a5891390cc756aeae9a429a731c59a393b6c5a069e6270",
+        "rows": 193
+      },
+      {
+        "file": "high_school_government_and_politics/validation-00000-of-00001.parquet",
+        "sha256": "2f5058857316e2e31467ac42f13a5636d37d0d3257e7cf42d09e4712bdb54ff2",
+        "rows": 21
+      },
+      {
+        "file": "high_school_macroeconomics/dev-00000-of-00001.parquet",
+        "sha256": "32a1c2c6600b4d73a7144ddffad8136c9aa4cadec8706b53580d638eaeab2a69",
+        "rows": 5
+      },
+      {
+        "file": "high_school_macroeconomics/test-00000-of-00001.parquet",
+        "sha256": "b21cd4c3f39475ba8886180a9310bb802ba28dce31bd9769f266013a84a89392",
+        "rows": 390
+      },
+      {
+        "file": "high_school_macroeconomics/validation-00000-of-00001.parquet",
+        "sha256": "d1e245683d40683ec6635c41c865c1e1af4fcfeb8e01ac16a5cf7416abe16c62",
+        "rows": 43
+      },
+      {
+        "file": "high_school_mathematics/dev-00000-of-00001.parquet",
+        "sha256": "c8a4b0e3c8a5aab15862c64f5923a2cd6122ee19980f37f6b8c851728b852c45",
+        "rows": 5
+      },
+      {
+        "file": "high_school_mathematics/test-00000-of-00001.parquet",
+        "sha256": "43be1bdea08c5820336d4d7e1584a1c68703d21ded0a20336eb3fc50ed77e855",
+        "rows": 270
+      },
+      {
+        "file": "high_school_mathematics/validation-00000-of-00001.parquet",
+        "sha256": "7a1d7a65068a2181bc3b5292c4afdf47f6c41eab107afe2850077e9af281591b",
+        "rows": 29
+      },
+      {
+        "file": "high_school_microeconomics/dev-00000-of-00001.parquet",
+        "sha256": "d6c5156b4540f697eb8476e5ade13eeb476b5f77687e6e87813ebc9e769986ec",
+        "rows": 5
+      },
+      {
+        "file": "high_school_microeconomics/test-00000-of-00001.parquet",
+        "sha256": "4510ba2db4114dc8ef1dc03156fd8c3531b733e92f95972b03d7fdeea4db8755",
+        "rows": 238
+      },
+      {
+        "file": "high_school_microeconomics/validation-00000-of-00001.parquet",
+        "sha256": "60c3177873f54cb0378d24542ea3c522b1cb34c0f620862671d835d74c6e5f66",
+        "rows": 26
+      },
+      {
+        "file": "high_school_physics/dev-00000-of-00001.parquet",
+        "sha256": "66450b45378544547b00a2c845ad0b52220ac1f368879dd2bb3884e562bd122f",
+        "rows": 5
+      },
+      {
+        "file": "high_school_physics/test-00000-of-00001.parquet",
+        "sha256": "b880f6bc0af12dbfc41fc232e2f006cfb6c1dd69789ed957ec13dd11e25b427b",
+        "rows": 151
+      },
+      {
+        "file": "high_school_physics/validation-00000-of-00001.parquet",
+        "sha256": "0dbeedefda92d1a3512717698ea9928ebec075e8d92df11d0e3604e029ca36da",
+        "rows": 17
+      },
+      {
+        "file": "high_school_psychology/dev-00000-of-00001.parquet",
+        "sha256": "717c65d42f106636acb4d23b73784692931413179c36b25e9d5daf67e9c40c98",
+        "rows": 5
+      },
+      {
+        "file": "high_school_psychology/test-00000-of-00001.parquet",
+        "sha256": "228bfaecdddf2cb3f7c1da8c43f20a375e55a87bb3e68b1bde06a48e4f8158a6",
+        "rows": 545
+      },
+      {
+        "file": "high_school_psychology/validation-00000-of-00001.parquet",
+        "sha256": "8b66610a7df4bf8dc87951be1e6f0e444aea0e081d642caaca6d18bb554a601e",
+        "rows": 60
+      },
+      {
+        "file": "high_school_statistics/dev-00000-of-00001.parquet",
+        "sha256": "57d728077cebbe7e009c5726d97261f3d31571c4d27b0a8fe4feb06f57b86b18",
+        "rows": 5
+      },
+      {
+        "file": "high_school_statistics/test-00000-of-00001.parquet",
+        "sha256": "831a63559808a24df2dd34182e15722028c994c8739a15ffc664c7d4ee9723ed",
+        "rows": 216
+      },
+      {
+        "file": "high_school_statistics/validation-00000-of-00001.parquet",
+        "sha256": "4ed66bb5f6640f3227a005ebf60764e26c1a3236b58df8ef3428a64cb59e7ded",
+        "rows": 23
+      },
+      {
+        "file": "high_school_us_history/dev-00000-of-00001.parquet",
+        "sha256": "70e19357f26ed5f884f38e320d8210d9d389eaef6ec7503a8b1c4acc2fc542ca",
+        "rows": 5
+      },
+      {
+        "file": "high_school_us_history/test-00000-of-00001.parquet",
+        "sha256": "3b33637ece31785be6ef065e66333c236cad9c4d2aa7460aeb4effbdedae159a",
+        "rows": 204
+      },
+      {
+        "file": "high_school_us_history/validation-00000-of-00001.parquet",
+        "sha256": "425235d16b30638af456ff4f7a7ce4c5fad800e38d87c1c46a450747aa5b4a4c",
+        "rows": 22
+      },
+      {
+        "file": "high_school_world_history/dev-00000-of-00001.parquet",
+        "sha256": "433809e945662a29065b67338def273489454c99dcb6dddcf8d2dbafcc5d1210",
+        "rows": 5
+      },
+      {
+        "file": "high_school_world_history/test-00000-of-00001.parquet",
+        "sha256": "a3533625c57af1bfb17d03cc959f9f2cb1a5e0c3adf3f713f1424ab41e4566aa",
+        "rows": 237
+      },
+      {
+        "file": "high_school_world_history/validation-00000-of-00001.parquet",
+        "sha256": "af6b508705df231501e18f1090ec3243b640d737ef97c0d8aa12826177196cce",
+        "rows": 26
+      },
+      {
+        "file": "human_aging/dev-00000-of-00001.parquet",
+        "sha256": "863de6cf6e7af4178987274dce98c9d8b053f1469b1927b49c52818815368414",
+        "rows": 5
+      },
+      {
+        "file": "human_aging/test-00000-of-00001.parquet",
+        "sha256": "867bba4f02d854ec0716b85b8b33bfdb6abada52f2f2c0b1f85926e57fa5806c",
+        "rows": 223
+      },
+      {
+        "file": "human_aging/validation-00000-of-00001.parquet",
+        "sha256": "081ede1645f5e63b4a972d4ca5f3b5bab2a6a6258f62ab148b9e25fcfcbdc0e0",
+        "rows": 23
+      },
+      {
+        "file": "human_sexuality/dev-00000-of-00001.parquet",
+        "sha256": "5229b529930fba2d40014094796d224120ab6d1d7eb51b8e0116d0fe827ccace",
+        "rows": 5
+      },
+      {
+        "file": "human_sexuality/test-00000-of-00001.parquet",
+        "sha256": "745835cdcd84ba7f2a65d07e99f3ed580721271cacbf955f451f5be3a13973b5",
+        "rows": 131
+      },
+      {
+        "file": "human_sexuality/validation-00000-of-00001.parquet",
+        "sha256": "d7fb9f1adb53eb2d367d8a2ed978627bc3aa06a7d88e4e794915300c65c989b6",
+        "rows": 12
+      },
+      {
+        "file": "international_law/dev-00000-of-00001.parquet",
+        "sha256": "6c6587df74b37bb5d829b64d40b8a431358657bf28b978d9392b1a49465519ad",
+        "rows": 5
+      },
+      {
+        "file": "international_law/test-00000-of-00001.parquet",
+        "sha256": "317aca40694f4894e0e9f5efdb81def89be7c2a21562e9bc4f2fb8e18d618e20",
+        "rows": 121
+      },
+      {
+        "file": "international_law/validation-00000-of-00001.parquet",
+        "sha256": "9b04e55f8f5e192294a131579da1b54f1dd6def0f7c85e000efaf4cb2f042b46",
+        "rows": 13
+      },
+      {
+        "file": "jurisprudence/dev-00000-of-00001.parquet",
+        "sha256": "43d649702058a3bd8b99f374724e015805787523b5d85c58d4e0e3133e816f91",
+        "rows": 5
+      },
+      {
+        "file": "jurisprudence/test-00000-of-00001.parquet",
+        "sha256": "eafd18c1ca887a645f42c6eee482c200e45bf2276ef9291bcc00804cae4fcaef",
+        "rows": 108
+      },
+      {
+        "file": "jurisprudence/validation-00000-of-00001.parquet",
+        "sha256": "758f11ffa8145e7ef6c989519ab46ea23a3563062b251dc01f0e971ac7a94084",
+        "rows": 11
+      },
+      {
+        "file": "logical_fallacies/dev-00000-of-00001.parquet",
+        "sha256": "56758c74873fafcf925268f05fceda957a5ad326280fe9640f319a1d9be315e6",
+        "rows": 5
+      },
+      {
+        "file": "logical_fallacies/test-00000-of-00001.parquet",
+        "sha256": "4673559b29654f5626641683295e805ff38f64dac9f466e4f66733e66ba2c647",
+        "rows": 163
+      },
+      {
+        "file": "logical_fallacies/validation-00000-of-00001.parquet",
+        "sha256": "860126ee4929d1ab085239ef279964d3097a40477d417943bc59dce0e7226d79",
+        "rows": 18
+      },
+      {
+        "file": "machine_learning/dev-00000-of-00001.parquet",
+        "sha256": "910999cc842f0eb64d66d2cade1d6f13ada22f3080017c96b160bd89e4c85db7",
+        "rows": 5
+      },
+      {
+        "file": "machine_learning/test-00000-of-00001.parquet",
+        "sha256": "ee2b43b7cfab6aa00288e66875fbd3bfb63d80d2854392c7fd63139ac029d14c",
+        "rows": 112
+      },
+      {
+        "file": "machine_learning/validation-00000-of-00001.parquet",
+        "sha256": "2837bbddcd36d5968cbe9623e0d67f431e76dd7bdd924391649856acbe9fb1c1",
+        "rows": 11
+      },
+      {
+        "file": "management/dev-00000-of-00001.parquet",
+        "sha256": "ac74be2b824a877acbdbc8779d93acbfc4db6f381d03c87ffd163731705da3fb",
+        "rows": 5
+      },
+      {
+        "file": "management/test-00000-of-00001.parquet",
+        "sha256": "e5336f2aec40e79bce4fa65e3f7672639f9de9a9f035ec7ca1228decb6a3ecf7",
+        "rows": 103
+      },
+      {
+        "file": "management/validation-00000-of-00001.parquet",
+        "sha256": "ba36712e5e2b928c5eef46e88f4970ff8caa675b81810264555dfc3ee9545d48",
+        "rows": 11
+      },
+      {
+        "file": "marketing/dev-00000-of-00001.parquet",
+        "sha256": "35199632939ab26e61e2267935bfdf4a7565c86ef2dee8462ea828fdccca5434",
+        "rows": 5
+      },
+      {
+        "file": "marketing/test-00000-of-00001.parquet",
+        "sha256": "b1cca19dbfe4f8290ca5c2b5fd3d00b7c5f6f49709d7ad408a7be6782554104c",
+        "rows": 234
+      },
+      {
+        "file": "marketing/validation-00000-of-00001.parquet",
+        "sha256": "2ca4fbba7fa4b90efbbc2d3c94f63f1142c076292b7f688b835a40af657311aa",
+        "rows": 25
+      },
+      {
+        "file": "medical_genetics/dev-00000-of-00001.parquet",
+        "sha256": "f363091036a31fbcb7001c807aba5c8473aca55ada3e34d054476da5d15ed670",
+        "rows": 5
+      },
+      {
+        "file": "medical_genetics/test-00000-of-00001.parquet",
+        "sha256": "86274f117dbfb8c8b723d4b77f6888b6baa635f7f80988ff90170033ec1c70ad",
+        "rows": 100
+      },
+      {
+        "file": "medical_genetics/validation-00000-of-00001.parquet",
+        "sha256": "d75f49620f51d0eb74c7a7aa1d69ec6859f44a09247231f657023099c285768a",
+        "rows": 11
+      },
+      {
+        "file": "miscellaneous/dev-00000-of-00001.parquet",
+        "sha256": "c453ed19f50f617dfdfbab76fdb05d640a950001f86fa101fcd560feabe61d61",
+        "rows": 5
+      },
+      {
+        "file": "miscellaneous/test-00000-of-00001.parquet",
+        "sha256": "51f23bdbf310969ae07e65b41aa5cd44cc073bfa5d68ec34e6b1afeba1d7569f",
+        "rows": 783
+      },
+      {
+        "file": "miscellaneous/validation-00000-of-00001.parquet",
+        "sha256": "5d9a251ced308389d2fd47c74e10950a27763054c0569b0ca658c75f6315dbf7",
+        "rows": 86
+      },
+      {
+        "file": "moral_disputes/dev-00000-of-00001.parquet",
+        "sha256": "0bde4d5c8650ba784ddc479425bd27c52731b1cf2441d1125661b08013b2798a",
+        "rows": 5
+      },
+      {
+        "file": "moral_disputes/test-00000-of-00001.parquet",
+        "sha256": "82a01cb2a38f424aefc5320a97d71c57b3d688802aea1a51679472c8d7660c62",
+        "rows": 346
+      },
+      {
+        "file": "moral_disputes/validation-00000-of-00001.parquet",
+        "sha256": "3a8a2204fa0cdbc3df74bc3f517190a3e3eaa2011d51f5bbd7e0eb3a09f67276",
+        "rows": 38
+      },
+      {
+        "file": "moral_scenarios/dev-00000-of-00001.parquet",
+        "sha256": "3a7ca578013b6f367bcc01ff3002f1808e7bbc7507d19b9ea24948d1c61e9885",
+        "rows": 5
+      },
+      {
+        "file": "moral_scenarios/test-00000-of-00001.parquet",
+        "sha256": "7b546fb284b332908b3c869b865662d0deaa8c8f8dcd1b7ca47c44b6e1a88eb2",
+        "rows": 895
+      },
+      {
+        "file": "moral_scenarios/validation-00000-of-00001.parquet",
+        "sha256": "e3826d35ace36c410b55b4161af64156474f265c98815172e916878278651107",
+        "rows": 100
+      },
+      {
+        "file": "nutrition/dev-00000-of-00001.parquet",
+        "sha256": "5a40f3b3c8738222b57ce2e820a94fe2755d40a380937df6ff3556ef48a41bd0",
+        "rows": 5
+      },
+      {
+        "file": "nutrition/test-00000-of-00001.parquet",
+        "sha256": "7cc1f5d30cc9e6d70256f689692fbf0325d87a901db34d74106c0b889260c13b",
+        "rows": 306
+      },
+      {
+        "file": "nutrition/validation-00000-of-00001.parquet",
+        "sha256": "da39ba9e710fe9902ae078ae0a7f9355f7880aa78add787d90f41e71eee03c99",
+        "rows": 33
+      },
+      {
+        "file": "philosophy/dev-00000-of-00001.parquet",
+        "sha256": "43e4203cf745c91388d95f763048841eb19c8ea5deda53d82c034df6cec4d64b",
+        "rows": 5
+      },
+      {
+        "file": "philosophy/test-00000-of-00001.parquet",
+        "sha256": "96c5008805847506d458639bddc5063341faaf564a1e6541833b97b7fa8764fc",
+        "rows": 311
+      },
+      {
+        "file": "philosophy/validation-00000-of-00001.parquet",
+        "sha256": "19cc0ef1d215f737a3df64358ed8909c1bca8d460c8861ffaeeca04a94de04e8",
+        "rows": 34
+      },
+      {
+        "file": "prehistory/dev-00000-of-00001.parquet",
+        "sha256": "8ac6598f27d2fea46e271db304bc950604f62b0d0de6e5e451cf2f6bfe0329aa",
+        "rows": 5
+      },
+      {
+        "file": "prehistory/test-00000-of-00001.parquet",
+        "sha256": "97c6740a4be6fd8827ac8773870686b3b78eacf37c650d8354f545c4712cd21d",
+        "rows": 324
+      },
+      {
+        "file": "prehistory/validation-00000-of-00001.parquet",
+        "sha256": "41a5006009884909d007bf26c541004bbb5fcb21ce1bbf322b330cc7c1f7d245",
+        "rows": 35
+      },
+      {
+        "file": "professional_accounting/dev-00000-of-00001.parquet",
+        "sha256": "8e99e4b604c9ff100d17c995165957d564507435a48cd67d3888d38248746b98",
+        "rows": 5
+      },
+      {
+        "file": "professional_accounting/test-00000-of-00001.parquet",
+        "sha256": "ab1ed0bd00b283512dce211c22d85f6c1f330bc078bcd81c08852eaa0ac1dd14",
+        "rows": 282
+      },
+      {
+        "file": "professional_accounting/validation-00000-of-00001.parquet",
+        "sha256": "012631e5c1eb3b0834f4593159f0748edaf5aad0b9adb52e7af4cc28ae82159d",
+        "rows": 31
+      },
+      {
+        "file": "professional_law/dev-00000-of-00001.parquet",
+        "sha256": "75ff876df4b07975232d66ccee576d0fe12e29f288e3ac2fd2862474e8d26dcb",
+        "rows": 5
+      },
+      {
+        "file": "professional_law/test-00000-of-00001.parquet",
+        "sha256": "46c11dc8d432caa40a78dd7a6a61a4c4d6f9cf56b02f86871fe85b0c0423418c",
+        "rows": 1534
+      },
+      {
+        "file": "professional_law/validation-00000-of-00001.parquet",
+        "sha256": "d4a3ddc8dcb15e1e26d336a44a2bd77cc1b56d40042b30fd7c43ac33093b973e",
+        "rows": 170
+      },
+      {
+        "file": "professional_medicine/dev-00000-of-00001.parquet",
+        "sha256": "b119a6789f3bd7b85b6bfbdee36f52ad0022e923c40d6b8428d6aa7aadbff90c",
+        "rows": 5
+      },
+      {
+        "file": "professional_medicine/test-00000-of-00001.parquet",
+        "sha256": "32ef1203506a2f5a3c280d2767fd65a21467435f6c7f40f7e8dd67ec7dcbbdd7",
+        "rows": 272
+      },
+      {
+        "file": "professional_medicine/validation-00000-of-00001.parquet",
+        "sha256": "b8577700670dfd6bd840b36b7f7352d838e711a9821b7f9d6e4b17be35bfaa97",
+        "rows": 31
+      },
+      {
+        "file": "professional_psychology/dev-00000-of-00001.parquet",
+        "sha256": "1765a5cfc4435ac87374551c8d6f8a67ac6e28dccfcaf0111893960a2a665af4",
+        "rows": 5
+      },
+      {
+        "file": "professional_psychology/test-00000-of-00001.parquet",
+        "sha256": "1612f3fe4d9f222643ba28bcb232e82a9aeab519bbe885414834b4c0d88265ba",
+        "rows": 612
+      },
+      {
+        "file": "professional_psychology/validation-00000-of-00001.parquet",
+        "sha256": "2b618b5b174ccda7ba07161ba7d1b0ad011b396f10c34dd11dc155985b23cd58",
+        "rows": 69
+      },
+      {
+        "file": "public_relations/dev-00000-of-00001.parquet",
+        "sha256": "cae3f1ec7d27002df0dab30f5fb132f6d478d9b10aa83529d8265d603bede41a",
+        "rows": 5
+      },
+      {
+        "file": "public_relations/test-00000-of-00001.parquet",
+        "sha256": "71f55c1d0f17361ec560cbc683e8dcf14e58abbf937182cf102073a7758b2642",
+        "rows": 110
+      },
+      {
+        "file": "public_relations/validation-00000-of-00001.parquet",
+        "sha256": "48cab2a213d3aee6c1e3ac51dfe325c7c28badd252727555f4284681a108181f",
+        "rows": 12
+      },
+      {
+        "file": "security_studies/dev-00000-of-00001.parquet",
+        "sha256": "313a2e62afb9496313fb1703b1ea9e191350a1020e78ea5949c336e4d4679360",
+        "rows": 5
+      },
+      {
+        "file": "security_studies/test-00000-of-00001.parquet",
+        "sha256": "85f11778fb5093832916165dad4ad9800823f30e2e23ff3621f91517ea8a5319",
+        "rows": 245
+      },
+      {
+        "file": "security_studies/validation-00000-of-00001.parquet",
+        "sha256": "a4e2893f3f917adc8e0e261706ac9ee199cf06a96926ea2dedeba84c38e39aa4",
+        "rows": 27
+      },
+      {
+        "file": "sociology/dev-00000-of-00001.parquet",
+        "sha256": "504544621215e21124ed343aed77381255751126c656124a6ebe7d87ede66f22",
+        "rows": 5
+      },
+      {
+        "file": "sociology/test-00000-of-00001.parquet",
+        "sha256": "65fea6dc663bec966df4c9c30d29a109edff242560d39d1fe5140e089c779b0f",
+        "rows": 201
+      },
+      {
+        "file": "sociology/validation-00000-of-00001.parquet",
+        "sha256": "030ab0fe6e08d95585a19518cc1ffdec7c56a7013523d084754ba75b1d4e1488",
+        "rows": 22
+      },
+      {
+        "file": "us_foreign_policy/dev-00000-of-00001.parquet",
+        "sha256": "86e1733294abda76efd1bb5afef5d0185208671cadf3fd66b512e5a23b603f43",
+        "rows": 5
+      },
+      {
+        "file": "us_foreign_policy/test-00000-of-00001.parquet",
+        "sha256": "a227c254c17b0e363e102f40af7305bf62092f9f2d61459f07e7fe9d7c3a4ab2",
+        "rows": 100
+      },
+      {
+        "file": "us_foreign_policy/validation-00000-of-00001.parquet",
+        "sha256": "786423bc606cda5dab72fd849a1180d82d810193ffc52240454eee74cd002ad2",
+        "rows": 11
+      },
+      {
+        "file": "virology/dev-00000-of-00001.parquet",
+        "sha256": "b9e78b98a5cdf412134a0ec15ecf0063b314c6ef1a5059eb42908046fdcd6932",
+        "rows": 5
+      },
+      {
+        "file": "virology/test-00000-of-00001.parquet",
+        "sha256": "7f94e8cea94d4e563f1c8c4863a268e3da0b4804bef036669bb8fe7d0dabccfc",
+        "rows": 166
+      },
+      {
+        "file": "virology/validation-00000-of-00001.parquet",
+        "sha256": "6ba8a9bf262c4875438510ab13235efecc9ad05d42b8f3e408d6734720244e41",
+        "rows": 18
+      },
+      {
+        "file": "world_religions/dev-00000-of-00001.parquet",
+        "sha256": "4eaf5e6684508476ddd667e3b948c2d8ab204b3ef977bb42b006f6956d3c35bc",
+        "rows": 5
+      },
+      {
+        "file": "world_religions/test-00000-of-00001.parquet",
+        "sha256": "28aba3558d944ee07fe9890fac8feab72b464b20cc291b345ba973467cd19810",
+        "rows": 171
+      },
+      {
+        "file": "world_religions/validation-00000-of-00001.parquet",
+        "sha256": "46252d27e577ba735824774f61aca07ba10fc0f671a33a9b941f4277b72d3e97",
+        "rows": 19
+      }
+    ]
+  },
+  "openai/gsm8k": {
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "files": [
+      {
+        "file": "main/test-00000-of-00001.parquet",
+        "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+        "rows": 1319
+      },
+      {
+        "file": "main/train-00000-of-00001.parquet",
+        "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+        "rows": 7473
+      }
+    ]
+  }
+}

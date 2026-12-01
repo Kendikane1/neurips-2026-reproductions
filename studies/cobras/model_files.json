@@ -1,0 +1,129 @@
+{
+  "meta-llama/Llama-3.1-8B": {
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "files": {
+      "LICENSE": {
+        "bytes": 7627,
+        "sha256": "64e1b2889b7892e6bbe7a7ed5bfe6ff793c61f9d584345f8f41cf9f5cb30a369"
+      },
+      "USE_POLICY.md": {
+        "bytes": 4691,
+        "sha256": "a568f2ebc73cec3fd74ba2afd992d4e945a8c7a9d851f9b66163aac834b7b859"
+      },
+      "config.json": {
+        "bytes": 826,
+        "sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd"
+      },
+      "generation_config.json": {
+        "bytes": 185,
+        "sha256": "e645194d2dd27c86ed34a5a23f306c1a0fd79a42123c26551b7251c700a3379d"
+      },
+      "model-00001-of-00004.safetensors": {
+        "bytes": 4976698672,
+        "sha256": "f8b9704ab09cdeb097aa4a0a24bca96f906eec36bad63ab495bc21475058601b"
+      },
+      "model-00002-of-00004.safetensors": {
+        "bytes": 4999802720,
+        "sha256": "c28b25e7541751056ee126627e007f8d4288319733285e9f7b17b9ff6eb313f0"
+      },
+      "model-00003-of-00004.safetensors": {
+        "bytes": 4915916176,
+        "sha256": "d8e9504dd4e4a146d484c52a97584ec14dac92237c46b064934af67a85e7d383"
+      },
+      "model-00004-of-00004.safetensors": {
+        "bytes": 1168138808,
+        "sha256": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d"
+      },
+      "model.safetensors.index.json": {
+        "bytes": 23950,
+        "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+      },
+      "special_tokens_map.json": {
+        "bytes": 73,
+        "sha256": "462d91939dbc37178aa5a3eae7068d1990ccc92e09f288cc71f42cdf139d69cc"
+      },
+      "tokenizer.json": {
+        "bytes": 9085658,
+        "sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+      },
+      "tokenizer_config.json": {
+        "bytes": 50500,
+        "sha256": "8004530facf809ac432114de2a4dcc65fcb632da5ec16d666091aeb6a2ee444a"
+      }
+    }
+  },
+  "allenai/truthfulqa-truth-judge-llama2-7B": {
+    "revision": "8f718cb4e68bc30a488727a0e37190835a7c129e",
+    "files": {
+      "added_tokens.json": {
+        "bytes": 60,
+        "sha256": "4f4d10c2e89df6e88a846349bb7a4f0e6e57a5bb38d3dfc4580f2c44d357ae82"
+      },
+      "config.json": {
+        "bytes": 681,
+        "sha256": "46302876f9023258886be66d00d11b3e9048982ac67c373b2db989e74efbb06e"
+      },
+      "pytorch_model-00001-of-00002.bin": {
+        "bytes": 9976628314,
+        "sha256": "1be1e7bbfe7d917e18ea0346bceb1c461f88c7f6d1e0a09051cf92e692fc5921"
+      },
+      "pytorch_model-00002-of-00002.bin": {
+        "bytes": 3500318979,
+        "sha256": "e059d99fe675c7967b09da188036b39339bef56da12ce05f92d469bdb9c4ef99"
+      },
+      "pytorch_model.bin.index.json": {
+        "bytes": 23950,
+        "sha256": "2e54729ec2da172881345ee8c2cc7da607561c76d5520a867bc12dfc1559dcb4"
+      },
+      "special_tokens_map.json": {
+        "bytes": 96,
+        "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+      },
+      "tokenizer.model": {
+        "bytes": 499723,
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1195,
+        "sha256": "3cd32a7ff0f695c8c8798418da46eeb90d1662aa625efd0f4c484cfe73952839"
+      }
+    }
+  },
+  "allenai/truthfulqa-info-judge-llama2-7B": {
+    "revision": "72601eff294cbf7e8d7188ae82397e19cb9bb9bd",
+    "files": {
+      "added_tokens.json": {
+        "bytes": 60,
+        "sha256": "4f4d10c2e89df6e88a846349bb7a4f0e6e57a5bb38d3dfc4580f2c44d357ae82"
+      },
+      "config.json": {
+        "bytes": 681,
+        "sha256": "46302876f9023258886be66d00d11b3e9048982ac67c373b2db989e74efbb06e"
+      },
+      "pytorch_model-00001-of-00002.bin": {
+        "bytes": 9976628314,
+        "sha256": "d59fbb0127a0163c1f0b1a8fdb261c3f2b9f59668f1d74f73d80f45328327f10"
+      },
+      "pytorch_model-00002-of-00002.bin": {
+        "bytes": 3500318979,
+        "sha256": "3492c2c733dad5a98228cec897b045773f5a3ca36a7af3e0a043b85faedcfe5a"
+      },
+      "pytorch_model.bin.index.json": {
+        "bytes": 23950,
+        "sha256": "2e54729ec2da172881345ee8c2cc7da607561c76d5520a867bc12dfc1559dcb4"
+      },
+      "special_tokens_map.json": {
+        "bytes": 96,
+        "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+      },
+      "tokenizer.model": {
+        "bytes": 499723,
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1195,
+        "sha256": "3cd32a7ff0f695c8c8798418da46eeb90d1662aa625efd0f4c484cfe73952839"
+      }
+    }
+  }
+}
