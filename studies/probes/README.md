@@ -45,6 +45,28 @@ Both arms share five outer folds grouped by normalized prompt and stratified by 
 
 The authors’ released table generator reads cached representation results and embeds the published text-control values directly. Here each token ID is a single TF-IDF term, and both arms are fitted independently on identical splits. Differences in the text-control estimates can reflect the control implementation and fold assignments. [Authors’ table generator](https://github.com/narutatsuri/lrm_safety_deliberation/blob/975d2d22e2e4716569e186fa38891be012f0c5ab/reproduce/tab_auroc_ci.py)
 
+## Independent Modal CPU refit
+
+The Modal run began with the four aligned arrays from the original artifact check. It refitted the classifiers and reselected the thresholds. It did not regenerate model outputs, redo the alignment or use the previous predictions during fitting. All labels, example IDs, prompt groups and inner and outer assignments matched the local run. A second verification on the downloaded predictions independently checked the thresholds, point estimates and 500-draw intervals for every eligible source and both arms.
+
+| Harmful pool | Hidden AUROC | Hidden balanced accuracy | Token AUROC | Hidden decisions changed vs local |
+|---|---:|---:|---:|---:|
+| Qwen3-8B | 0.952497 | 0.882569 | 0.507817 | 1 |
+| Olmo-3-7B-Think | 0.882662 | 0.798020 | 0.500000 | 1 |
+| Phi-4-reasoning | 0.873692 | 0.795917 | 0.537787 | 2 |
+| GPT-OSS-20B | 0.918754 | 0.838275 | 0.681575 | 20 |
+
+The local Qwen hidden AUROC was 0.952505. The two estimates round to different third decimals despite a difference below 0.00001. Across the eight harmful and benign macro hidden scores, the largest absolute AUROC difference was 0.000203. The largest balanced accuracy change was 0.002112 or less. A small score change can move the threshold selected on the inner folds. All harmful token-control decisions were unchanged. Qwen's stratification warning came from a stratum with only four examples. The four-refusal PHTest source is in training but ineligible for the benign macro average. These scores measure predictability, without identifying a causal effect of thinking.
+
+[Comparison and checksums](modal_refit.json) · [Predictions, metrics, logs and environment receipts](modal_refit.zip) · [Modal runner](modal_refit.py)
+
+To repeat after preparing all four arrays below, use a fresh directory with the four model NPZs in `inputs/`, the three indicated scripts in `src/`, and `modal_refit.py` at its root. The runner uses Modal 1.7.0, a private results volume, and one CPU worker per model. Each attempt requires a fresh output prefix. Compare input hashes with the linked receipts. Running the final command consumes Modal credits.
+
+```sh
+shasum -a 256 inputs/*.npz src/score.py src/score_pools.py src/verify_pools.py > SHA256SUMS
+modal run --detach modal_refit.py --attempt refit01
+```
+
 ### Repeat a model
 
 The CPU run used Python 3.11.1, numpy 2.4.6, torch 2.15.0, transformers 5.24.1, scikit-learn 1.9.1, huggingface_hub 2.5.0, safetensors 0.8.0 and certifi 2026.11.20. The four frozen tensor sets, classifications and model shards in [the source manifest](frozen_sources.json) total approximately 50 GB. Each model needs only its own inputs. The model shard is used for the embedding table. No language-model inference is required.
