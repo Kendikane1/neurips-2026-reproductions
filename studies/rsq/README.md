@@ -4,7 +4,7 @@ Table 2 reports WikiText-2 perplexity of 9.046 ± 0.01 for RSQ and 9.517 ± 0.11
 
 ## Evidence to date
 
-The [reduced H100 pilot](paired_pilot_result.json) completed all 224 projections for both methods using eight sequences of 512 tokens. The [initial CUDA build failure](pilot_failure.json) is retained. The [log excerpts](pilot_log_excerpts.zip) preserve the compiler diagnostic and every layer, projection and completion record used to verify the retry. Full-scale PPL and accuracy are pending.
+The [reduced H100 pilot](paired_pilot_result.json) completed all 224 projections for both methods using eight sequences of 512 tokens. The [initial CUDA build failure](pilot_failure.json) is retained. The [log excerpts](pilot_log_excerpts.zip) preserve the compiler diagnostic and every layer, projection and completion record used to verify the retry. The [first full-scale QuaRot seed-0 attempt](quarot_seed0_attempt1.json) stopped at the storage-quota check before the quantizer started. The [seed-0 retry](quarot_seed0_result.json) completed all 224 projections across 32 layers. Its WikiText-2 perplexity was **9.475** over 141 windows. This single baseline cannot establish an RSQ gain. The paired RSQ score, remaining seeds and ten-task accuracy are pending.
 
 The [calibration check](check_calibration.py) regenerated the authors’ 256 sequences of 4,096 tokens for seeds 0, 1 and 2. It compared each expanded RSQ row with its expected circular shift and hashed the ordered token IDs. The held-out WikiText-2 stream contains 289,077 tokens. At context length 2,048, the evaluator averages next-token losses over 141 complete windows and omits the final 309 tokens. [Token hashes](table2_calibration.json)
 

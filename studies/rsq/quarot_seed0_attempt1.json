@@ -1,0 +1,18 @@
+{
+  "job": 12486776,
+  "seed": 0,
+  "method": "quarot",
+  "scope": "full-scale Table 2 baseline",
+  "accounting_state": "FAILED",
+  "exit_code": "2:0",
+  "elapsed_seconds": 0,
+  "stage": "pre-quantization storage check",
+  "release_sha256": "cb2326d1558805f48c18ad477b9e7294292671d8e201c7a4969a4dac19f4ad54",
+  "stderr": [
+    "usage: quota [-h] [-u USER | -g GROUP] [-v]",
+    "quota: error: unrecognized arguments: -w"
+  ],
+  "stderr_sha256": "643a81de61253c2213501b85b24b519c70955ed6ace3cb8d395e23cb108df90e",
+  "perplexity": null,
+  "accuracy": null
+}

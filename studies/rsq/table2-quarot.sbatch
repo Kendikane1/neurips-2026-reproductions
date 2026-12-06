@@ -32,8 +32,10 @@ export PYTHONNOUSERSITE=1 TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=2
     printf '%s  SHA256SUMS\n' "$wheels_id" | sha256sum -c --strict
     sha256sum -c --strict SHA256SUMS
 ) > "$run/input-checks.log"
-quota -w > "$run/quota.txt"
-awk '$1 ~ /:\/apps$/ && $3-$2 >= 17*1024*1024 {enough=1} END {exit !enough}' "$run/quota.txt"
+# The compute-node site wrapper and Linux quota-tools accept different arguments.
+# The manifest pins an unprivileged copy of COSMA's native x86-64 quota client.
+LC_ALL=C "$release/quota-linux" -w -f /cosma/apps > "$run/quota.txt"
+awk '$1 ~ /:\/apps$/ && $2 ~ /^[0-9]+$/ && $3 ~ /^[0-9]+$/ && $3-$2 >= 17*1024*1024 {enough=1} END {exit !enough}' "$run/quota.txt"
 nvidia-smi --query-gpu=name,uuid,driver_version,memory.total --format=csv > "$run/device.csv"
 mapfile -t names < <(cut -d ' ' -f 3- "$wheels/SHA256SUMS")
 [[ ${#names[@]} == 2 ]]
