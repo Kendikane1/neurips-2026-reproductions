@@ -1,0 +1,127 @@
+{
+  "cifar10": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "standard": {
+      "per_seed": [
+        63.74,
+        63.45,
+        66.1
+      ],
+      "mean": 64.43,
+      "sample_sd": 1.453513
+    },
+    "residualpred": {
+      "per_seed": [
+        69.34,
+        67.41,
+        66.86
+      ],
+      "mean": 67.87,
+      "sample_sd": 1.302421
+    },
+    "gain_pp": {
+      "per_seed": [
+        5.6,
+        3.96,
+        0.76
+      ],
+      "mean": 3.44,
+      "sample_sd": 2.461544
+    },
+    "paper_gain_pp": 4.063333,
+    "gain_minus_paper_pp": -0.623333,
+    "positive_pairs": 3,
+    "mean_gain_exceeds_larger_arm_sd": true,
+    "arm_ranges_disjoint": true
+  },
+  "cifar100": {
+    "seeds": [
+      0,
+      7,
+      42,
+      123,
+      314
+    ],
+    "standard": {
+      "per_seed": [
+        38.7,
+        34.18,
+        36.79,
+        37.66,
+        38.04
+      ],
+      "mean": 37.074,
+      "sample_sd": 1.759
+    },
+    "residualpred": {
+      "per_seed": [
+        41.96,
+        39.32,
+        40.71,
+        40.38,
+        41.14
+      ],
+      "mean": 40.702,
+      "sample_sd": 0.97315
+    },
+    "gain_pp": {
+      "per_seed": [
+        3.26,
+        5.14,
+        3.92,
+        2.72,
+        3.1
+      ],
+      "mean": 3.628,
+      "sample_sd": 0.950011
+    },
+    "paper_gain_pp": 4.016,
+    "gain_minus_paper_pp": -0.388,
+    "positive_pairs": 5,
+    "mean_gain_exceeds_larger_arm_sd": true,
+    "arm_ranges_disjoint": true
+  },
+  "stl10": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "standard": {
+      "per_seed": [
+        72.4125,
+        71.725,
+        70.875
+      ],
+      "mean": 71.670833,
+      "sample_sd": 0.77018
+    },
+    "residualpred": {
+      "per_seed": [
+        78.525,
+        75.1,
+        76.925
+      ],
+      "mean": 76.85,
+      "sample_sd": 1.713731
+    },
+    "gain_pp": {
+      "per_seed": [
+        6.1125,
+        3.375,
+        6.05
+      ],
+      "mean": 5.179167,
+      "sample_sd": 1.562767
+    },
+    "paper_gain_pp": 4.058333,
+    "gain_minus_paper_pp": 1.120833,
+    "positive_pairs": 3,
+    "mean_gain_exceeds_larger_arm_sd": true,
+    "arm_ranges_disjoint": true
+  }
+}

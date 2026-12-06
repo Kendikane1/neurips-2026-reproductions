@@ -1,0 +1,46 @@
+{
+  "scope": "CIFAR-100 pipeline test only. One epoch per method, not a Table 4 estimate.",
+  "date": "2026-12-06",
+  "modal_sdk": "1.7.0",
+  "gpu_app_cost_usd": 0.21308426,
+  "source_archive_sha256": "7f3fd0d0b94e8e1e678ac5dd2e19d50ac204b9eaf1b3c61e6d1d53df2e190276",
+  "checks": "Independent comparison of paired configs, dependencies, dataset and metrics digests, epoch and final frozen probe.",
+  "runs": [
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epochs": 1,
+      "pilot": true,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.1793,
+        "train_acc": 0.18864
+      },
+      "train_seconds": 68.15938852299999,
+      "elapsed_seconds": 69.31336196699999,
+      "metrics_sha256": "9d859fdcb3e5b1ddd3ee7cd0d295fcab89060a0ded54c775de710fbead538d80",
+      "checkpoint_sha256": "a67677f021f59027deb4ae089a0e29285fbce3164790e57bd93ea2739e85958e",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epochs": 1,
+      "pilot": true,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.1741,
+        "train_acc": 0.18124
+      },
+      "train_seconds": 72.195386571,
+      "elapsed_seconds": 73.947808275,
+      "metrics_sha256": "3e17521aaff53cb2e66085fcdad02a528f5fe28a51958f6c76342a216704e385",
+      "checkpoint_sha256": "fdd19982562348ed494660d4d9a395737bd9685ea052a09b764a2d446e6ce5a4",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7"
+    }
+  ]
+}

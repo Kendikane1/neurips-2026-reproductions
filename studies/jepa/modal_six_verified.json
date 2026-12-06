@@ -1,0 +1,205 @@
+{
+  "scope": "Six Modal 100-epoch runs. CIFAR-10 summary combines COSMA seed 0 with Modal seeds 1 and 2. CIFAR-100 is partial.",
+  "date": "2026-12-06",
+  "verification": "Checks against logs, metrics and manifests. The training worker opened each final EMA checkpoint and compared SHA-256 before and after copying. Post-run audit checked remote sizes and receipts, without re-running probes.",
+  "cifar10_pct": {
+    "standard": {
+      "seeds_0_1_2": [
+        63.74,
+        63.45,
+        66.1
+      ],
+      "mean": 64.43,
+      "sample_sd": 1.4535
+    },
+    "residualpred": {
+      "seeds_0_1_2": [
+        69.34,
+        67.41,
+        66.86
+      ],
+      "mean": 67.87,
+      "sample_sd": 1.3024
+    },
+    "gain_pp": {
+      "seeds_0_1_2": [
+        5.6,
+        3.96,
+        0.76
+      ],
+      "mean": 3.44,
+      "sample_sd": 2.4615
+    }
+  },
+  "runs": [
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.6345,
+        "train_acc": 0.64602
+      },
+      "train_seconds": 1516.1126289259998,
+      "elapsed_seconds": 1518.952034707,
+      "metrics_sha256": "591cc08518d44ae134598ef410a60ad6995be8329c70e35b97dc34b2525f1e33",
+      "checkpoint_sha256": "0724bfe18288899dcf5d938174385deb9039b8f53e0d6a75e3620fb128e114a1",
+      "data_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "checkpoint_bytes": 430369015,
+      "train_log_sha256": "d86435fce14f0d9617fc052bede346a3b73d9c17d80ccc8ba65c00e35c723122",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0085 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 41.2570686340332,
+      "mask_size_sequence_sha256": "8242073fd01983f491e4abbb7a3b773931970aa6e5b43cac6864a77f604e1c2f"
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.6741,
+        "train_acc": 0.68928
+      },
+      "train_seconds": 1545.286399436,
+      "elapsed_seconds": 1548.149638832,
+      "metrics_sha256": "56c16bec0ea819762f75732e06a0bfbe623371f0ae43aa7e28241c35216303c5",
+      "checkpoint_sha256": "7d708ef02510803080d30a10e32d201d9efdbb7e88d70dbfa6765dfc040ad6e2",
+      "data_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "checkpoint_bytes": 430378115,
+      "train_log_sha256": "8840d52792489ae35d18ac8799f5d70105aabea944a4d5429f5a430f884bb98c",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0085 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 56.52948760986328,
+      "mask_size_sequence_sha256": "cefe2c2ce8d732a60c2b69377ba176bada6f4bc0edc01eb83c9f0ee5fd8f06c3"
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.661,
+        "train_acc": 0.67798
+      },
+      "train_seconds": 1721.625646835,
+      "elapsed_seconds": 1723.962119026,
+      "metrics_sha256": "2db4e5059510363de64534ff32151744fff509d595ccc8f33cd1750dc52e9a0b",
+      "checkpoint_sha256": "de0b552d5ab0d866d8bfac87928f57209fc669f30c0c092f882e765d6b1e4046",
+      "data_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "checkpoint_bytes": 430369015,
+      "train_log_sha256": "8e9f86a7242ad8ec6da701b26fd6018e6d78e9be2521dc9e59d25fcb824b3e6a",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0078 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 39.72980880737305,
+      "mask_size_sequence_sha256": "45589a1f03678fc7ca6c488329cd88ab5b7af8a42b720dde8fc191f88b5daf8b"
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.6686,
+        "train_acc": 0.68198
+      },
+      "train_seconds": 1464.8998532419998,
+      "elapsed_seconds": 1468.250280807,
+      "metrics_sha256": "286d61fa6c207d30df473a052af087c096b7994da4fc3645f60cee21d4471fb5",
+      "checkpoint_sha256": "0729070a3b1b42e8c29dfcafa8415edd52ebeca9824bfd62635e59aed82de491",
+      "data_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "checkpoint_bytes": 430378115,
+      "train_log_sha256": "bf293f9dc4e0057c6a3fc02d7c496c320ed21b9acbf53f344b3e390e2a0ca940",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0078 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 54.54100799560547,
+      "mask_size_sequence_sha256": "eb5764b33e4d1e198736cd057c9ec0276db214489fbf62dfe76558b4b2de502e"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.387,
+        "train_acc": 0.4281
+      },
+      "train_seconds": 1695.773447241,
+      "elapsed_seconds": 1698.265329805,
+      "metrics_sha256": "14882502ded21ba3daa9791f05764ee548e9ae4e73247279996fa0c8411c78f6",
+      "checkpoint_sha256": "69fd47dc275af409299451ab53c9dd34de74a26ae2b6424abd454db881cd7bfa",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430369982,
+      "train_log_sha256": "9d3917e0e7192c707275815edf129ee585a8cb052f7c03ba208a065fbc0b4c2b",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0080 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 35.16652297973633,
+      "mask_size_sequence_sha256": "550df8dd54229f250882c6c6f75220c5a37140ae5653de7af2969a80e8bc4bf5"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.4196,
+        "train_acc": 0.47992
+      },
+      "train_seconds": 1701.864398364,
+      "elapsed_seconds": 1704.2179065199998,
+      "metrics_sha256": "d089872a33ab5df13e088d7059f0e449499dbb605790be8b8b4da3100003588e",
+      "checkpoint_sha256": "0e3380a8edecfaeb144ec52d7e3d12bf74599a2b64e800d1cec73366bb2c8e99",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430379098,
+      "train_log_sha256": "708fdbb330c0a22e67f1e07f125a17a5e4c05c86f0354b97ebf6877e03e6c45b",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0080 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 47.28001403808594,
+      "mask_size_sequence_sha256": "bc3bec499fc07759266bd932f6dc748f6ff5ff9c5cf3ad7c1ae080e79a899ae0"
+    }
+  ],
+  "masking": "Same author code and mask settings. Realized mask sizes differ at some corresponding steps. Positions were not recorded. Step-level identical masks cannot be claimed.",
+  "paired_steps_with_different_mask_sizes": {
+    "c10-s1-01": 834,
+    "c10-s2-01": 888,
+    "c100-s0-01": 800
+  },
+  "diagnostics": "LOW_MU is based on initialization. All six final health records were COMPLETE, with effective ranks above 35."
+}

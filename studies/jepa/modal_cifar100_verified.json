@@ -1,0 +1,327 @@
+{
+  "dataset": "cifar100",
+  "seeds": [
+    0,
+    7,
+    42,
+    123,
+    314
+  ],
+  "units": "accuracy in percent and paired gain in percentage points",
+  "date": "2026-12-06",
+  "verification": "Checked saved logs, configurations, finite training losses, probe series, masks and receipts. Each worker checked the target checkpoint and its copied digest. Remote sizes checked separately, probes not rerun.",
+  "summary": {
+    "standard": {
+      "per_seed": [
+        38.7,
+        34.18,
+        36.79,
+        37.66,
+        38.04
+      ],
+      "mean": 37.074,
+      "sample_sd": 1.7589997157475612
+    },
+    "residualpred": {
+      "per_seed": [
+        41.959999999999994,
+        39.32,
+        40.71,
+        40.38,
+        41.14
+      ],
+      "mean": 40.702,
+      "sample_sd": 0.9731495260236197
+    },
+    "gain_pp": {
+      "per_seed": [
+        3.259999999999991,
+        5.140000000000001,
+        3.9200000000000017,
+        2.720000000000006,
+        3.1000000000000014
+      ],
+      "mean": 3.628,
+      "sample_sd": 0.9500105262574722
+    }
+  },
+  "steps_with_different_mask_sizes": {
+    "0": 800,
+    "7": 656,
+    "42": 838,
+    "123": 854,
+    "314": 738
+  },
+  "runs": [
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.387,
+        "train_acc": 0.4281
+      },
+      "train_seconds": 1695.773447241,
+      "elapsed_seconds": 1698.265329805,
+      "metrics_sha256": "14882502ded21ba3daa9791f05764ee548e9ae4e73247279996fa0c8411c78f6",
+      "checkpoint_sha256": "69fd47dc275af409299451ab53c9dd34de74a26ae2b6424abd454db881cd7bfa",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430369982,
+      "train_log_sha256": "9d3917e0e7192c707275815edf129ee585a8cb052f7c03ba208a065fbc0b4c2b",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0080 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 35.16652297973633,
+      "mask_size_sequence_sha256": "550df8dd54229f250882c6c6f75220c5a37140ae5653de7af2969a80e8bc4bf5"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.4196,
+        "train_acc": 0.47992
+      },
+      "train_seconds": 1701.864398364,
+      "elapsed_seconds": 1704.2179065199998,
+      "metrics_sha256": "d089872a33ab5df13e088d7059f0e449499dbb605790be8b8b4da3100003588e",
+      "checkpoint_sha256": "0e3380a8edecfaeb144ec52d7e3d12bf74599a2b64e800d1cec73366bb2c8e99",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430379098,
+      "train_log_sha256": "708fdbb330c0a22e67f1e07f125a17a5e4c05c86f0354b97ebf6877e03e6c45b",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0080 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 47.28001403808594,
+      "mask_size_sequence_sha256": "bc3bec499fc07759266bd932f6dc748f6ff5ff9c5cf3ad7c1ae080e79a899ae0"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.3418,
+        "train_acc": 0.38654
+      },
+      "train_seconds": 1490.625656252,
+      "elapsed_seconds": 1493.0195743059999,
+      "metrics_sha256": "ce1e9631e8357f3822a330cc7a70c79a0ee30a17b7295c24a6cdf6a241ab96eb",
+      "checkpoint_sha256": "8adea07a45c65655d30778358999a563f6ee958b95be5730e94a36600286175d",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430369982,
+      "train_log_sha256": "f3a27fda0f5ac78149703a4de39bb6bf4d275910cc2b71d067ae48cac4ebc448",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0085 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 29.38399314880371,
+      "mask_size_sequence_sha256": "0d1095c811d73464e03c6e7602cde7903ccc9547fbd6feb928ab3ebbf9938814"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.3932,
+        "train_acc": 0.4497
+      },
+      "train_seconds": 1510.7263510750001,
+      "elapsed_seconds": 1513.0911526399998,
+      "metrics_sha256": "eecb9b595e1c91aae7cdbedb7a5dfcd4eb823c831666dca2ec5347c220cb4d74",
+      "checkpoint_sha256": "fc2af88eb667f8dce5f1af0ca80cd0befc675a7c2d48b0bd060a617dbea7e27c",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430379098,
+      "train_log_sha256": "e782d572739736e3a9a129578f0035cdce32be773dba0f749c78d85dc7a31712",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0085 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 46.56843948364258,
+      "mask_size_sequence_sha256": "f8925b511dac863cdabedf4c7caf4ff81cb5bc06f2dea4846447fd60c90d36c7"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.3679,
+        "train_acc": 0.41322
+      },
+      "train_seconds": 1770.62974516,
+      "elapsed_seconds": 1772.660163225,
+      "metrics_sha256": "f265a7ed1896f2198990c32d6bef579db10a924cb4936b332dbfab21f712c3af",
+      "checkpoint_sha256": "e4447493e8e43ba632ab92e48afe467762c44c0482c1ef15d7d61c9ff4b1472d",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430370949,
+      "train_log_sha256": "21bd0e9b1d2fa16efcc0a397f6e09881cf455d88c2cb771738b49e5a16b07701",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0089 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 37.1865348815918,
+      "mask_size_sequence_sha256": "fb8117e9576d5ae853f773a3e208efdb7746fefe3aff0a8880ef200a0d653794"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.4071,
+        "train_acc": 0.47618
+      },
+      "train_seconds": 1748.4085323729998,
+      "elapsed_seconds": 1750.24153897,
+      "metrics_sha256": "539f7b89b0d30ad0eeb4b6deee2bbb2a0341dc39cc1cec30ae84692a0ddeb879",
+      "checkpoint_sha256": "6aa2f908e0c05f008ba89e5a280791038f1a9f013f574abfc9c3c4edab343aa4",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430380081,
+      "train_log_sha256": "4b8b40924cc369825a3fa1214b582d378371af5739c464b117dc2e5f73b6e96e",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0089 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 46.73357391357422,
+      "mask_size_sequence_sha256": "97eecc8dff8ff9847e2cfa807ea642c75b086e57946a48c0f72ac1e60876ea2e"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.3766,
+        "train_acc": 0.4196
+      },
+      "train_seconds": 1732.6437341189999,
+      "elapsed_seconds": 1734.629066893,
+      "metrics_sha256": "dbf85bc29e8e529172f7092d0404ef819d7c8ff3b523045030d9aace727dde78",
+      "checkpoint_sha256": "9e6f861f54ba784e83c78629482fac78eb76b41baadfa37667f67b06c3245fab",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430371916,
+      "train_log_sha256": "42b9f3561a0dc48542f262552e999821e95d99f3fa35bcdd0d14ee2a0760b772",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0084 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 33.93605422973633,
+      "mask_size_sequence_sha256": "bb4c97063692ac0930efa1d51e78f4daa0f2b22b5f4526c002bce99a5e1ffb78"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.4038,
+        "train_acc": 0.45992
+      },
+      "train_seconds": 1612.078533684,
+      "elapsed_seconds": 1614.549864521,
+      "metrics_sha256": "4eeb845d16aa3cc9e012b1b145ec301886e86810dd7d9912851be5b83e575f16",
+      "checkpoint_sha256": "db40973a0594963a05992b3711123d384b1454ff52c9d57871addb499b850528",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430381064,
+      "train_log_sha256": "1ac3ed80fbc7e64a3137a091158e2b4e0975e1777c72190d33426520001bf01f",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0084 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 41.5641975402832,
+      "mask_size_sequence_sha256": "575dde025a94f7c9b378572c4c558729eefa18898d644ba91cfb902364435a52"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.3804,
+        "train_acc": 0.42428
+      },
+      "train_seconds": 1668.2805397369998,
+      "elapsed_seconds": 1670.503392711,
+      "metrics_sha256": "1d2331566d31c043e5d840b9bca96605018671edf964f71c62e355a3cf9d5691",
+      "checkpoint_sha256": "8589d56468804ae0d3f269812689f0219a4dd671738688218770ca0383511727",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430371916,
+      "train_log_sha256": "78b5fb0081fad68f0d90353f4a4c078a973a5708cc75dbaadbaed882dde353cf",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0078 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 38.03883361816406,
+      "mask_size_sequence_sha256": "7938aed0333fc024c30708985ea163a33eedc676417631c1d2a3b036e05d5ccb"
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epochs": 100,
+      "pilot": false,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.4114,
+        "train_acc": 0.4765
+      },
+      "train_seconds": 1653.645484994,
+      "elapsed_seconds": 1656.033150702,
+      "metrics_sha256": "00a0932a4fa4282737957a64ebe1d492c47ff493f28fb42628fbcec6d7bba2f5",
+      "checkpoint_sha256": "3af4363f0c6feb78990c039470c2ed60f3af26806e12efb24393c7c6b6fabd96",
+      "data_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "checkpoint_bytes": 430381064,
+      "train_log_sha256": "11ab5bf0274eee1b766177c4510683dd19cbce6de1ced661011167d2564c6840",
+      "steps": 39000,
+      "probe_epochs": 10,
+      "alerts": [
+        "LOW_MU: mu_50=0.0078 < 0.5 (likely collapse)"
+      ],
+      "final_effective_rank": 44.56132507324219,
+      "mask_size_sequence_sha256": "322af04d54378b15adcbe75875ee167e227470afb0af56e61adc18347a3d4d4f"
+    }
+  ]
+}

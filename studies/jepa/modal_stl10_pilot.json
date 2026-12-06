@@ -1,0 +1,70 @@
+{
+  "purpose": "Timing only. Three warmup epochs per method. Excluded from the 100-epoch results.",
+  "attempt": "stl-pilot3-01",
+  "app": "ap-XfdHi0Alvctue8LmjSknWb",
+  "arms": {
+    "standard": {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epochs": 3,
+      "pilot": true,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.493875,
+        "train_acc": 0.5416
+      },
+      "train_seconds": 194.071963071,
+      "elapsed_seconds": 209.50066678899998,
+      "metrics_sha256": "1c11d4534a3f926353f8e3d4adfb7996296be7fa524f081e82c1c8a689b7ff35",
+      "checkpoint_sha256": "596d6ebcea504d25eb403d4f2d39c2dde7f72cb4607639bf64e1215e4c246439",
+      "data_sha256": "f31fd99273a1acb8609c8db427cebb1de3f71de77758cdc0e22956e1289b9866",
+      "steps_verified": 2460,
+      "regular_epoch_s": 33.26,
+      "extra_rank_s": 0.71,
+      "probe_s": 24.15,
+      "projected_seconds": 3667,
+      "initialization_alerts": [
+        "LOW_MU: mu_50=0.0255 < 0.5 (likely collapse)"
+      ],
+      "epoch3_effective_rank": 16.864355087280273
+    },
+    "residualpred": {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epochs": 3,
+      "pilot": true,
+      "revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "probe": {
+        "test_acc": 0.503125,
+        "train_acc": 0.5748
+      },
+      "train_seconds": 222.909820991,
+      "elapsed_seconds": 238.09024670600002,
+      "metrics_sha256": "4e40c3ef8c45ca7fd853bfa798b0f3d86474613c5d8ae87c0b8f1532eab5c61f",
+      "checkpoint_sha256": "196fd7ed5cf5e78916a38df1a38aee7a92f99297d088c7a92e4aff20550da1ea",
+      "data_sha256": "f31fd99273a1acb8609c8db427cebb1de3f71de77758cdc0e22956e1289b9866",
+      "steps_verified": 2460,
+      "regular_epoch_s": 34.28,
+      "extra_rank_s": 0.68,
+      "probe_s": 29.4,
+      "projected_seconds": 3841,
+      "initialization_alerts": [
+        "LOW_MU: mu_50=0.0255 < 0.5 (likely collapse)"
+      ],
+      "epoch3_effective_rank": 18.78778648376465
+    }
+  },
+  "forecast": "Pilot elapsed seconds plus 97 more regular epochs, 19 more effective rank checks, and 9 more frozen probes. Regular time uses epochs 2 and 3 with checkpoint overhead. No retries. Cost assumes $4.7352/hour per worker, excluding controllers and startup outside worker.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "projected_H100_hours": 6.257,
+  "projected_USD": 29.63,
+  "log_note": "Local client timed out waiting for final app log delivery after both receipts arrived. Both saved training logs and endpoints were checked independently."
+}

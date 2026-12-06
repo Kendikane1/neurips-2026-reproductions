@@ -1,0 +1,23 @@
+{
+  "scope": "one CIFAR-10 standard seed",
+  "seed": 0,
+  "epoch": 100,
+  "probe": {
+    "test_acc": 0.6374,
+    "train_acc": 0.64822
+  },
+  "metrics_sha256": "89a9a2a67dab297b37766cc5b89af4d07d2c2579d1cf1aea3e363d3c67a49868",
+  "checkpoint_sha256": "b8c749970621b0b57509cb8ecf2b75ceb93bcbee6b7878931fa439b86a2a4646",
+  "job": 12486781,
+  "device": "COSMA gn004, one H100",
+  "elapsed_seconds": 1738,
+  "accounting_state": "COMPLETED",
+  "source_revision": "3176215b2d1613fd56d7b7eb99f8126aad9bc9cb",
+  "predictor": "standard",
+  "target_encoder_state_dict_entries": 149,
+  "training_log_epochs": {
+    "first": 1,
+    "last": 100,
+    "consecutive_epochs": 100
+  }
+}
