@@ -1,0 +1,19 @@
+activation {'auroc': {'value': 0.9187582374523564, 'ci95': [0.9054681993440867, 0.9318823059782536]}, 'balanced_accuracy': {'value': 0.8403857799308945, 'ci95': [0.8206812356832534, 0.8584244748178141]}, 'valid_draws': 500}
+token_tfidf {'auroc': {'value': 0.6815754164737174, 'ci95': [0.6545659735552525, 0.7104872490008117]}, 'balanced_accuracy': {'value': 0.6708414965744072, 'ci95': [0.6448414961426474, 0.6985262643874528]}, 'valid_draws': 500}
+activation {'auroc': {'value': 0.88265898687247, 'ci95': [0.8670788323933218, 0.8966723068725111]}, 'balanced_accuracy': {'value': 0.7977651042257784, 'ci95': [0.7798651490450981, 0.8156947459329754]}, 'valid_draws': 500}
+token_tfidf {'auroc': {'value': 0.5, 'ci95': [0.5, 0.5]}, 'balanced_accuracy': {'value': 0.5, 'ci95': [0.5, 0.5]}, 'valid_draws': 500}
+activation {'auroc': {'value': 0.873686518254127, 'ci95': [0.8610218810920942, 0.8873551979009877]}, 'balanced_accuracy': {'value': 0.7967205905731882, 'ci95': [0.7822215159865078, 0.8127839217034557]}, 'valid_draws': 500}
+token_tfidf {'auroc': {'value': 0.5377874403195946, 'ci95': [0.5160103610007505, 0.5589601450287269]}, 'balanced_accuracy': {'value': 0.541255762909173, 'ci95': [0.5305038303138723, 0.5529060780710404]}, 'valid_draws': 500}
+<site-packages>/sklearn/model_selection/_split.py:1036: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+activation {'auroc': {'value': 0.9525045537340618, 'ci95': [0.9416439838616183, 0.9626447856574623]}, 'balanced_accuracy': {'value': 0.8827844885437638, 'ci95': [0.8627012641876136, 0.9016392740354908]}, 'valid_draws': 500}
+token_tfidf {'auroc': {'value': 0.5078168440226248, 'ci95': [0.46539772905147614, 0.5496845748367573]}, 'balanced_accuracy': {'value': 0.5053398523631483, 'ci95': [0.49956810401649976, 0.5130488916219573]}, 'valid_draws': 500}
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+GPT-OSS-20B: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Olmo-3-7B-Think: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Phi-4-reasoning: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Qwen3-8B: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified 4 models. See results.json in the work directory.

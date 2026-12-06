@@ -1,0 +1,10 @@
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+GPT-OSS-20B: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Olmo-3-7B-Think: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Phi-4-reasoning: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Qwen3-8B: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Checked all 2,498 display rows. Rebuild with aligned inputs to verify token identities.
+Verified 4 models. See results.json in the work directory.

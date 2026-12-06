@@ -2,7 +2,13 @@
 
 The selected claim compares the frozen linear-probe test accuracy of standard I-JEPA and ResidualPred after 100 epochs on three image datasets. [Paper](https://arxiv.org/abs/2610.02344v1) · [Pinned author implementation](https://github.com/jose-melo/drive-vs-decay/tree/3176215b2d1613fd56d7b7eb99f8126aad9bc9cb)
 
-## Fresh results
+## Complete Modal panel
+
+[Explore the 22 Modal runs](../../awards/jepa/README.md) · [Reusable measurements](../../awards/artifact/README.md)
+
+The additional CIFAR-10 seed-0 pair scored 63.85% → 68.06% on Modal. Using this pair gives a three-seed average of 64.47% → 67.44% (+2.98 points). The original comparison below used COSMA for this one pair. The other ten pairs are shared. The two panels therefore overlap and should be analysed separately.
+
+## Original mixed-platform results
 
 **ResidualPred improved frozen test accuracy in all 11 matched seed pairs.** The experiment covers all three Table 4 image datasets. The direction and approximate size of the effect reproduced. The point estimates differ, most visibly on STL-10 where the gain was 1.12 percentage points larger than the paper's.
 

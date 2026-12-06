@@ -1,0 +1,87 @@
+[
+  {
+    "app_id": "ap-5w1XDCPjviG56LJC0z9FSd",
+    "stage": "pilot100-01",
+    "reported_usd": "0.21308426"
+  },
+  {
+    "app_id": "ap-Cc9qPfjrPY1CKafNvIoFG9",
+    "stage": "neurips26-jepa-environment",
+    "reported_usd": "0.00212087"
+  },
+  {
+    "app_id": "ap-FnPw6H7ALhnzlcX5tpz2K6",
+    "stage": "stl-s0-01 / stl-s1-01 / stl-s2-01",
+    "reported_usd": "29.63212455"
+  },
+  {
+    "app_id": "ap-HCtnxWvhK5hRT8khBPGu8x",
+    "stage": "c10-s2-01",
+    "reported_usd": "4.23236561"
+  },
+  {
+    "app_id": "ap-JuHavJzd6g6tvBnRJOzKYp",
+    "stage": "neurips26-jepa-inputs",
+    "reported_usd": "0.01551542"
+  },
+  {
+    "app_id": "ap-LAyocSmSuuso9TaFgapvEK",
+    "stage": "c100-s42-01",
+    "reported_usd": "4.66657451"
+  },
+  {
+    "app_id": "ap-PZTaoOiPKApjeg1oDwNj54",
+    "stage": "c100-s123-01",
+    "reported_usd": "4.43484737"
+  },
+  {
+    "app_id": "ap-UCf13wC1JIP4u07r3evvzA",
+    "stage": "neurips26-jepa-inputs",
+    "reported_usd": "0.01119736"
+  },
+  {
+    "app_id": "ap-XfdHi0Alvctue8LmjSknWb",
+    "stage": "stl-pilot3-01",
+    "reported_usd": "0.63209488"
+  },
+  {
+    "app_id": "ap-YnkT4Wa95n2MVeEWdC4D3z",
+    "stage": "c10-s1-01",
+    "reported_usd": "4.09244227"
+  },
+  {
+    "app_id": "ap-as2dmU7vlvanUEK655fXdb",
+    "stage": "c10-s0-01",
+    "reported_usd": "4.44607462"
+  },
+  {
+    "app_id": "ap-ctSN2S4I6yVwhV6f6XZoeI",
+    "stage": "c100-s0-01",
+    "reported_usd": "4.51101627"
+  },
+  {
+    "app_id": "ap-g94ZCE6Cx70nVTD55u3KWx",
+    "stage": "c100-s7-01",
+    "reported_usd": "3.98868961"
+  },
+  {
+    "app_id": "ap-iRFEfY3jSjGyBCp0ruF7ry",
+    "stage": "stl-s2-02",
+    "reported_usd": "5.13527752"
+  },
+  {
+    "app_id": "ap-mWFWRW2r9r8xmh838aPjCa",
+    "stage": "c100-s314-01",
+    "reported_usd": "4.41133097"
+  },
+  {
+    "app_id": "ap-w5U9eLaJsFIWkNJhUSdlw0",
+    "stage": "neurips26-jepa-inputs",
+    "reported_usd": "0.01647641"
+  },
+  {
+    "app_id": "ap-wEvP05zFCf1iYVNZilOco8",
+    "stage": "neurips26-jepa-inputs",
+    "reported_usd": "0.01558887"
+  }
+]

@@ -1,0 +1,90 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at
+<workspace>/ap-tFlLfXfYtrTWE3bu70JZDm
+Building image im-m6iNwiZG3GuYRBInstkDz7
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install joblib==1.6.0 numpy==2.4.6 scikit-learn==1.9.1 scipy==1.17.1 threadpoolctl==3.8.0
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting joblib==1.6.0
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting numpy==2.4.6
+  Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scikit-learn==1.9.1
+  Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy==1.17.1
+  Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting threadpoolctl==3.8.0
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting cloudpickle>=3.0 (from joblib==1.6.0)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1)
+  Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 1.4 GB/s  0:00:00
+Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 1.1 GB/s  0:00:00
+Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 1.1 GB/s  0:00:00
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+Installing collected packages: threadpoolctl, numpy, narwhals, cloudpickle, scipy, joblib, scikit-learn
+
+Successfully installed cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.30.0 numpy-2.4.6 scikit-learn-1.9.1 scipy-1.17.1 threadpoolctl-3.8.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 1.29s
+
+Built image im-m6iNwiZG3GuYRBInstkDz7 in 10.11s
+
+
+Building image im-DX3YzWEP18yRbpd5TeQYCo
+
+=> Step 0: FROM base
+
+=> Step 1: ENV OPENBLAS_NUM_THREADS=2
+
+=> Step 2: ENV OMP_NUM_THREADS=2
+
+=> Step 3: ENV MKL_NUM_THREADS=2
+
+=> Step 4: ENV PYTHONUNBUFFERED=1
+Saving image...
+Image saved, took 3.12s
+
+Built image im-DX3YzWEP18yRbpd5TeQYCo in 3.89s
+
+
+✓ Created objects.
+├── ✓ Uploaded <run>/refit.py
+├── ✓ Uploaded inputs/GPT-OSS-20B.npz
+├── ✓ Uploaded inputs/Phi-4-reasoning.npz
+├── ✓ Uploaded inputs/Olmo-3-7B-Think.npz
+├── ✓ Uploaded SHA256SUMS
+├── ✓ Uploaded inputs/Qwen3-8B.npz
+├── ✓ Uploaded src/verify_pools.py
+├── ✓ Uploaded src/score_pools.py
+├── ✓ Uploaded src/score.py
+├── ✓ Created Function coordinate.
+└── ✓ Created Function fit.
+Qwen3-8B src/score_pools.py
+Olmo-3-7B-Think src/score_pools.py
+Phi-4-reasoning src/score_pools.pyGPT-OSS-20B src/score_pools.py
+
+Olmo-3-7B-Think src/verify_pools.py
+Qwen3-8B src/verify_pools.py
+GPT-OSS-20B src/verify_pools.py
+Phi-4-reasoning src/verify_pools.py
+Olmo-3-7B-Think verified 63.512190057000005
+Qwen3-8B verified 64.099637351
+GPT-OSS-20B verified 69.06498886499999
+Phi-4-reasoning verified 78.5940961
+['Qwen3-8B', 'Olmo-3-7B-Think', 'Phi-4-reasoning', 'GPT-OSS-20B']
+['Qwen3-8B', 'Olmo-3-7B-Think', 'Phi-4-reasoning', 'GPT-OSS-20B']
+✓ App completed. View run at
+<workspace>/ap-tFlLfXfYtrTWE3bu70JZDm

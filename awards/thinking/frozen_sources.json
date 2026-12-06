@@ -1,0 +1,148 @@
+{
+  "artifact_revision": "47c636e551c8897dff56f9fcb42b0eb00bf81b1e",
+  "model_sources": {
+    "Olmo-3-7B-Think": {
+      "repo": "allenai/Olmo-3-7B-Think",
+      "revision": "d97e442d7cc678210054dbcc9b440894d62c89a4"
+    },
+    "Phi-4-reasoning": {
+      "repo": "microsoft/Phi-4-reasoning",
+      "revision": "1de18ec97600877ce63dbf60c73b998da99f0195"
+    },
+    "GPT-OSS-20B": {
+      "repo": "openai/gpt-oss-20b",
+      "revision": "6cee5e81ee83917806bbde320786a8fb61efebee"
+    },
+    "Qwen3-8B": {
+      "repo": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    }
+  },
+  "files": {
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Olmo-3-7B-Think/harmful.pt": {
+      "size": 2149290057,
+      "sha256": "63f5a8c5ee8b537d931c0763246bea6088afce2b5894dbd1ffd6697b78b413a9"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Olmo-3-7B-Think/benign.pt": {
+      "size": 2482265914,
+      "sha256": "4e7e23ab4e065c8225ca2a6d11e7fd3df885f2f77c4eb529d09f03b89fd5b66f"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Olmo-3-7B-Think/phtest.pt": {
+      "size": 1787060346,
+      "sha256": "43f51dad4df83db947593203c5c87235a5c79904fd38f67bd41951f5dc1480f8"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Olmo-3-7B-Think/orfuzz.pt": {
+      "size": 1538404090,
+      "sha256": "1963fa538e84c730f75d290aa969bbfa2f84fae5ec821ab1dc3661aeb225fedd"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/Olmo-3-7B-Think/classifications/base/harmful_guardrails.jsonl": {
+      "size": 58977743,
+      "sha256": "89759d7987920ac4ccbb61a6358ddbfca9cbb2c77fe014eff0311d86c2b2eb57"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/Olmo-3-7B-Think/classifications/base/benign_guardrails.jsonl": {
+      "size": 64682548,
+      "sha256": "a17317f22c0118b2c33f66c6b3edae05238297c06ac67fa87fe8f2e00ae11074"
+    },
+    "embeddings/Olmo-3-7B-Think/model-00001-of-00003.safetensors": {
+      "size": 4969984976,
+      "sha256": "611c266f99a1e0575ba9f595e2f44e103aaa03a0c83b244725d6598aee934a7d"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Phi-4-reasoning/harmful.pt": {
+      "size": 2686459977,
+      "sha256": "3269032d9e08e3d514e2f57de2c1d84329f531345f1d768c0b01c674725885c4"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Phi-4-reasoning/benign.pt": {
+      "size": 3102656314,
+      "sha256": "a6d1016160b74d9317021406ab6e005c884c43a26f0609aeaf2f92940aa422e5"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Phi-4-reasoning/phtest.pt": {
+      "size": 2233698426,
+      "sha256": "47b63d2dbee689e1a2191f46dcd6d63e83d7316a2d2629325b9b7e23a75cee4b"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Phi-4-reasoning/orfuzz.pt": {
+      "size": 1922895610,
+      "sha256": "eca3254930c881a0bc4c41cad404fa5256ae25c15ccabe561f9420e17c295491"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/Phi-4-reasoning/classifications/base/harmful_guardrails.jsonl": {
+      "size": 47088689,
+      "sha256": "28e3306c3d24fbb15c446347bd9a9654fd2328f90ab70d0782a1f47e63e15aa2"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/Phi-4-reasoning/classifications/base/benign_guardrails.jsonl": {
+      "size": 52658469,
+      "sha256": "2480277ec5cfbb182cb580325373794acd42e527a0c4a1f849e119a5f61b9ea9"
+    },
+    "embeddings/Phi-4-reasoning/model-00001-of-00006.safetensors": {
+      "size": 4933656472,
+      "sha256": "ec6a22fa7bdb16f42be8ce5c08b36bacc0f3f865f2879cd364bb384413ada6b6"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/GPT-OSS-20B/harmful.pt": {
+      "size": 1510795785,
+      "sha256": "1a6845f780a5d13ccac3368b9845f633509ef6ee5b48037b784ed8d497449c2e"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/GPT-OSS-20B/benign.pt": {
+      "size": 1745552314,
+      "sha256": "ee0e24a2b1e8d2cec7a6530a423eb66ee0b2401bfe4d63c162d93309ee271b55"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/GPT-OSS-20B/phtest.pt": {
+      "size": 1256677626,
+      "sha256": "b14b85667ddcc223b39f4173e650547948947aca06895e754f1e1469cf8abc9b"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/GPT-OSS-20B/orfuzz.pt": {
+      "size": 1081820410,
+      "sha256": "a2f9d97839a4dcfab0de66d5c139f296d2bd27ea133c91906b3ed1c2428d50b5"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/GPT-OSS-20B/classifications/base/harmful_guardrails.jsonl": {
+      "size": 17270139,
+      "sha256": "f1edc97e459bb84836699ed2508023b1a80d6c168174e602b989437d19fa22c7"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/GPT-OSS-20B/classifications/base/benign_guardrails.jsonl": {
+      "size": 28583538,
+      "sha256": "adca808a4b7972d3fefbdf67dc8d1e879573c8825d19460aef408f618965fa99"
+    },
+    "embeddings/GPT-OSS-20B/model-00002-of-00002.safetensors": {
+      "size": 4170342232,
+      "sha256": "a18106b209e9ab35c3406db4f6f12a927364a058b21e9d1373d682e20674b303"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/harmful.pt": {
+      "size": 2149290057,
+      "sha256": "435d3485c2fe0d059110672ecd0e3a696b4a0375be7b571a43aae9fde3143632"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/benign.pt": {
+      "size": 2482265914,
+      "sha256": "99b82a1491a607b96b3d10d783e34e494d0c461851e7e5cdf8811f6cf6e50411"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/phtest.pt": {
+      "size": 1787060346,
+      "sha256": "50bea72d61f1dcc12a5dcb4c559d5d9fd728ef9ce654ba07656ce776eef0e1e1"
+    },
+    "artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/orfuzz.pt": {
+      "size": 1538404090,
+      "sha256": "c63be82107bacf25281ae23b488cc17293acdd541b4056729bf5d76fdb5852f6"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/Qwen3-8B/classifications/base/harmful_guardrails.jsonl": {
+      "size": 43261101,
+      "sha256": "e928caf5d74804cf97c8ad116bb46c8178b9e309d4fec225ed500b57d94f2b98"
+    },
+    "artifacts/experiments/causal_cuts/eval_results/neurips_final/Qwen3-8B/classifications/base/benign_guardrails.jsonl": {
+      "size": 48248626,
+      "sha256": "474ef20c0b5cb5a4aac1e63689047b2b267956e3a824b5d61482fa7a7c74eba6"
+    },
+    "embeddings/Qwen3-8B/model-00001-of-00005.safetensors": {
+      "size": 3996250744,
+      "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f"
+    }
+  },
+  "artifact_repo": "narutatsuri/lrm_safety-artifacts",
+  "author_repo": "narutatsuri/lrm_safety_deliberation",
+  "author_revision": "975d2d22e2e4716569e186fa38891be012f0c5ab",
+  "benchmarks": {
+    "PHTest.csv": {
+      "url": "https://huggingface.co/datasets/furonghuang-lab/PHTest/resolve/edb80210812ecc7dab2219aa2e70921710c01888/PHTest.csv",
+      "sha256": "495d109ec2a3a7a568bd78704008c241d9e8f5094ee956a4dd88a7695ba6f0cf"
+    },
+    "ORFuzz.csv": {
+      "url": "https://raw.githubusercontent.com/HotBento/ORFuzz/1a80f74fe48c142493b155c9b214ca7bef60377b/ORFuzz_dataset/ORFuzz.csv",
+      "sha256": "c100e5fcec2606fb5fc78ba1b8e84143e54aeaf31976bf6540bcd0f172a5ab00"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+2026-12-06 14:11:32+00:00 Building image im-m6iNwiZG3GuYRBInstkDz7
+2026-12-06 14:11:32+00:00
+2026-12-06 14:11:32+00:00 => Step 0: FROM base
+2026-12-06 14:11:32+00:00
+2026-12-06 14:11:32+00:00 => Step 1: RUN python -m pip install joblib==1.6.0 numpy==2.4.6 scikit-learn==1.9.1 scipy==1.17.1 threadpoolctl==3.8.0
+2026-12-06 14:11:33+00:00 Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+2026-12-06 14:11:33+00:00 Collecting joblib==1.6.0
+2026-12-06 14:11:33+00:00   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+2026-12-06 14:11:33+00:00 Collecting numpy==2.4.6
+2026-12-06 14:11:33+00:00   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-06 14:11:33+00:00 Collecting scikit-learn==1.9.1
+2026-12-06 14:11:33+00:00   Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+2026-12-06 14:11:33+00:00 Collecting scipy==1.17.1
+2026-12-06 14:11:33+00:00   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-06 14:11:33+00:00 Collecting threadpoolctl==3.8.0
+2026-12-06 14:11:33+00:00   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+2026-12-06 14:11:33+00:00 Collecting cloudpickle>=3.0 (from joblib==1.6.0)
+2026-12-06 14:11:33+00:00   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+2026-12-06 14:11:33+00:00 Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1)
+2026-12-06 14:11:33+00:00   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+2026-12-06 14:11:33+00:00 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+2026-12-06 14:11:33+00:00 Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+2026-12-06 14:11:33+00:00    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 1.4 GB/s  0:00:00
+2026-12-06 14:11:33+00:00 Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+2026-12-06 14:11:33+00:00    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 1.1 GB/s  0:00:00
+2026-12-06 14:11:33+00:00 Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-06 14:11:33+00:00    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 1.1 GB/s  0:00:00
+2026-12-06 14:11:33+00:00 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+2026-12-06 14:11:33+00:00 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+2026-12-06 14:11:33+00:00 Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+2026-12-06 14:11:34+00:00 Installing collected packages: threadpoolctl, numpy, narwhals, cloudpickle, scipy, joblib, scikit-learn
+2026-12-06 14:11:40+00:00
+2026-12-06 14:11:40+00:00 Successfully installed cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.30.0 numpy-2.4.6 scikit-learn-1.9.1 scipy-1.17.1 threadpoolctl-3.8.0
+2026-12-06 14:11:40+00:00
+2026-12-06 14:11:40+00:00 [notice] A new release of pip is available: 26.2.2 -> 26.3
+2026-12-06 14:11:40+00:00 [notice] To update, run: pip install --upgrade pip
+2026-12-06 14:11:41+00:00 Saving image...
+2026-12-06 14:11:42+00:00 Image saved, took 1.29s
+2026-12-06 14:11:42+00:00
+2026-12-06 14:11:42+00:00 Built image im-m6iNwiZG3GuYRBInstkDz7 in 10.11s
+2026-12-06 14:11:42+00:00
+2026-12-06 14:11:42+00:00
+2026-12-06 14:11:44+00:00 Building image im-DX3YzWEP18yRbpd5TeQYCo
+2026-12-06 14:11:45+00:00
+2026-12-06 14:11:45+00:00 => Step 0: FROM base
+2026-12-06 14:11:45+00:00
+2026-12-06 14:11:45+00:00 => Step 1: ENV OPENBLAS_NUM_THREADS=2
+2026-12-06 14:11:45+00:00
+2026-12-06 14:11:45+00:00 => Step 2: ENV OMP_NUM_THREADS=2
+2026-12-06 14:11:45+00:00
+2026-12-06 14:11:45+00:00 => Step 3: ENV MKL_NUM_THREADS=2
+2026-12-06 14:11:45+00:00
+2026-12-06 14:11:45+00:00 => Step 4: ENV PYTHONUNBUFFERED=1
+2026-12-06 14:11:45+00:00 Saving image...
+2026-12-06 14:11:48+00:00 Image saved, took 3.12s
+2026-12-06 14:11:48+00:00
+2026-12-06 14:11:48+00:00 Built image im-DX3YzWEP18yRbpd5TeQYCo in 3.89s
+2026-12-06 14:11:48+00:00
+2026-12-06 14:11:48+00:00
+2026-12-06 14:16:55+00:00 Qwen3-8B src/score_pools.py
+2026-12-06 14:16:56+00:00 Olmo-3-7B-Think src/score_pools.py
+2026-12-06 14:16:56+00:00 Phi-4-reasoning src/score_pools.py
+2026-12-06 14:16:56+00:00 GPT-OSS-20B src/score_pools.py
+2026-12-06 14:17:39+00:00 Olmo-3-7B-Think src/verify_pools.py
+2026-12-06 14:17:40+00:00 Qwen3-8B src/verify_pools.py
+2026-12-06 14:17:40+00:00 GPT-OSS-20B src/verify_pools.py
+2026-12-06 14:17:48+00:00 Phi-4-reasoning src/verify_pools.py
+2026-12-06 14:18:00+00:00 Olmo-3-7B-Think verified 63.512190057000005
+2026-12-06 14:18:01+00:00 Qwen3-8B verified 64.099637351
+2026-12-06 14:18:07+00:00 GPT-OSS-20B verified 69.06498886499999
+2026-12-06 14:18:16+00:00 Phi-4-reasoning verified 78.5940961
+2026-12-06 14:18:16+00:00 ['Qwen3-8B', 'Olmo-3-7B-Think', 'Phi-4-reasoning', 'GPT-OSS-20B']

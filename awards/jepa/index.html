@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Drive vs. Decay · 11 matched experiments</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <strong
+          ><svg width="35" height="26" viewBox="0 0 35 26" aria-hidden="true">
+            <path
+              d="M1 22 11 15 19 17 34 3"
+              fill="none"
+              stroke="#b4e9ac"
+              stroke-width="3"
+            />
+            <path
+              d="M1 24 11 20 19 21 34 13"
+              stroke="#91baf7"
+              stroke-width="3"
+              fill="none"
+            /></svg
+          >Drive vs. Decay</strong
+        >
+        <nav>
+          <a
+            href="https://arxiv.org/abs/2610.02344v1"
+            rel="noopener"
+            target="_blank"
+            >Paper ↗</a
+          ><button id="how">Methods</button
+          ><a href="pairs.csv" download class="download">Pairs.csv ↓</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <div>
+          <div class="kicker">
+            I-JEPA &nbsp; / &nbsp; TABLE 4 &nbsp; / &nbsp; MODAL H100
+          </div>
+          <h1>Does ResidualPred improve <br />what the encoder learns?</h1>
+        </div>
+        <aside>
+          <strong id="count"></strong>
+          <p>
+            matched seeds favour ResidualPred after 100 epochs. Each pair uses
+            the same encoder architecture, mask policy and schedule.
+          </p>
+        </aside>
+      </div>
+      <div id="tabs" aria-label="Select dataset"></div>
+      <div class="panes">
+        <section>
+          <div class="heading">
+            <h2>Frozen probe accuracy</h2>
+            <span class="kicker" id="seed"></span>
+          </div>
+          <p>Test accuracy (%) · higher is better</p>
+          <div class="key">
+            <span>Standard</span><span>ResidualPred</span
+            ><label><input type="checkbox" id="all" /> Show every seed</label>
+          </div>
+          <svg id="lines" role="img" viewBox="0 0 660 265"></svg>
+          <div class="scrub">
+            <label for="epoch">Epoch <b id="epochLabel">100</b></label
+            ><input
+              id="epoch"
+              type="range"
+              min="10"
+              max="100"
+              step="10"
+              value="100"
+            /><button id="reset">Final ↦</button>
+          </div>
+          <div id="readout" role="status"></div>
+        </section>
+        <section>
+          <div class="heading">
+            <h2>What changed?</h2>
+            <span class="kicker">EPOCH 100</span>
+          </div>
+          <p>Mean ± sample SD across seeds · accuracy in %</p>
+          <div id="comparison"></div>
+          <div class="heading seeds">
+            <h3>Follow a seed</h3>
+            <button id="mean">Show mean</button>
+          </div>
+          <div id="pairs"></div>
+          <p class="note" id="note"></p>
+        </section>
+      </div>
+      <footer>
+        <div>
+          <b>Check the result yourself</b>
+          <p>
+            Rebuild the tables from training logs, including the interrupted
+            attempt.
+          </p>
+        </div>
+        <a href="evidence.zip" download>Execution logs ↓</a
+        ><a href="curves.csv" download>Probe series ↓</a
+        ><button id="replay">Reproduce ↗</button>
+      </footer>
+    </main>
+    <dialog id="notes">
+      <button id="close">Close ×</button>
+      <div id="body"></div>
+    </dialog>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

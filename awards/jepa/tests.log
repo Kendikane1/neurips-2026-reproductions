@@ -1,0 +1,9 @@
+test_duplicate_flag (test_audit.TestEvidence.test_duplicate_flag) ... ok
+test_missing_epoch (test_audit.TestEvidence.test_missing_epoch) ... ok
+test_modified_metrics (test_audit.TestEvidence.test_modified_metrics) ... ok
+test_partial_panel (test_audit.TestEvidence.test_partial_panel) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.168s
+
+OK

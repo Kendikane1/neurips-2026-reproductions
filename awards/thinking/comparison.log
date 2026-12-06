@@ -1,0 +1,12 @@
+GPT-OSS-20B ['y', 'outer_fold', 'inner_fold', 'group', 'pool', 'frozen_id'] 0.04047977924346924 [('activation/harmful/auroc', 0.9187540816205371, 0.9187582374523564), ('activation/benign_macro/auroc', 0.8771482486299177, 0.8771584619605278), ('token_tfidf/harmful/auroc', 0.6815754164737174, 0.6815754164737174), ('token_tfidf/benign_macro/auroc', 0.5752860074847952, 0.5752860074847952)]
+Olmo-3-7B-Think ['y', 'outer_fold', 'inner_fold', 'group', 'pool', 'frozen_id'] 0.11374896764755249 [('activation/harmful/auroc', 0.882661824234858, 0.88265898687247), ('activation/benign_macro/auroc', 0.8896539472205456, 0.8896594999997114), ('token_tfidf/harmful/auroc', 0.5, 0.5), ('token_tfidf/benign_macro/auroc', 0.5, 0.5)]
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Olmo-3-7B-Think: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Phi-4-reasoning ['y', 'outer_fold', 'inner_fold', 'group', 'pool', 'frozen_id'] 0.0184137225151062 [('activation/harmful/auroc', 0.873692287573655, 0.873686518254127), ('activation/benign_macro/auroc', 0.8446863800843211, 0.8447101974895957), ('token_tfidf/harmful/auroc', 0.5377874403195946, 0.5377874403195946), ('token_tfidf/benign_macro/auroc', 0.5150658662613815, 0.5150658662613815)]
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+GPT-OSS-20B: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Qwen3-8B ['y', 'outer_fold', 'inner_fold', 'group', 'pool', 'frozen_id'] 0.012095257639884949 [('activation/harmful/auroc', 0.9524973636276484, 0.9525045537340618), ('activation/benign_macro/auroc', 0.8811589690327691, 0.8809562918686903), ('token_tfidf/harmful/auroc', 0.5078168440226248, 0.5078168440226248), ('token_tfidf/benign_macro/auroc', 0.5083060966934438, 0.5083060966934438)]
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Qwen3-8B: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.
+Verified AUROC and balanced accuracy intervals for both arms and every reported pool.
+Phi-4-reasoning: verified 5 outer and 15 inner group splits, thresholds, and both arms' point estimates.

@@ -1,0 +1,3 @@
+cifar10 3 pairs {'mean': 2.976667, 'sd': 1.923755}
+cifar100 5 pairs {'mean': 3.628, 'sd': 0.950011}
+stl10 3 pairs {'mean': 5.179167, 'sd': 1.562767}

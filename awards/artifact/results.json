@@ -1,0 +1,1942 @@
+{
+  "summary": {
+    "cifar10": {
+      "standard": {
+        "mean": 64.466667,
+        "sd": 1.428577
+      },
+      "residualpred": {
+        "mean": 67.443333,
+        "sd": 0.600694
+      },
+      "gain_pp": {
+        "mean": 2.976667,
+        "sd": 1.923755
+      },
+      "leave_one_out": [
+        2.36,
+        4.085
+      ],
+      "positives": 3,
+      "n": 3,
+      "paper": {
+        "standard": 64.54666666666667,
+        "residualpred": 68.61
+      }
+    },
+    "cifar100": {
+      "standard": {
+        "mean": 37.074,
+        "sd": 1.759
+      },
+      "residualpred": {
+        "mean": 40.702,
+        "sd": 0.97315
+      },
+      "gain_pp": {
+        "mean": 3.628,
+        "sd": 0.950011
+      },
+      "leave_one_out": [
+        3.25,
+        3.855
+      ],
+      "positives": 5,
+      "n": 5,
+      "paper": {
+        "standard": 36.834,
+        "residualpred": 40.85
+      }
+    },
+    "stl10": {
+      "standard": {
+        "mean": 71.670833,
+        "sd": 0.77018
+      },
+      "residualpred": {
+        "mean": 76.85,
+        "sd": 1.713731
+      },
+      "gain_pp": {
+        "mean": 5.179167,
+        "sd": 1.562767
+      },
+      "leave_one_out": [
+        4.7125,
+        6.08125
+      ],
+      "positives": 3,
+      "n": 3,
+      "paper": {
+        "standard": 71.25,
+        "residualpred": 75.30833333333334
+      }
+    }
+  },
+  "pairs": [
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "standard": 63.85,
+      "residualpred": 68.06,
+      "gain_pp": 4.21,
+      "different_mask_sizes": 850,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "standard": 63.45,
+      "residualpred": 67.41,
+      "gain_pp": 3.96,
+      "different_mask_sizes": 834,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "standard": 66.1,
+      "residualpred": 66.86,
+      "gain_pp": 0.76,
+      "different_mask_sizes": 888,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "standard": 38.7,
+      "residualpred": 41.96,
+      "gain_pp": 3.26,
+      "different_mask_sizes": 800,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "standard": 34.18,
+      "residualpred": 39.32,
+      "gain_pp": 5.14,
+      "different_mask_sizes": 656,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "standard": 36.79,
+      "residualpred": 40.71,
+      "gain_pp": 3.92,
+      "different_mask_sizes": 838,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "standard": 37.66,
+      "residualpred": 40.38,
+      "gain_pp": 2.72,
+      "different_mask_sizes": 854,
+      "steps": 39000
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "standard": 38.04,
+      "residualpred": 41.14,
+      "gain_pp": 3.1,
+      "different_mask_sizes": 738,
+      "steps": 39000
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "standard": 72.4125,
+      "residualpred": 78.525,
+      "gain_pp": 6.1125,
+      "different_mask_sizes": 1763,
+      "steps": 82000
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "standard": 71.725,
+      "residualpred": 75.1,
+      "gain_pp": 3.375,
+      "different_mask_sizes": 2324,
+      "steps": 82000
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "standard": 70.875,
+      "residualpred": 76.925,
+      "gain_pp": 6.05,
+      "different_mask_sizes": 2051,
+      "steps": 82000
+    }
+  ],
+  "curves": [
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 50.06,
+      "train_pct": 51.13
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 53.13,
+      "train_pct": 53.758
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 53.98,
+      "train_pct": 55.38
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 56.01,
+      "train_pct": 56.774
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 57.19,
+      "train_pct": 58.724
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 59.98,
+      "train_pct": 60.882
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 61.7,
+      "train_pct": 62.746
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 62.78,
+      "train_pct": 64.112
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 63.31,
+      "train_pct": 64.746
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 63.85,
+      "train_pct": 65.198
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 53.32,
+      "train_pct": 54.498
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 56.81,
+      "train_pct": 58.352
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 58.9,
+      "train_pct": 60.46
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 59.39,
+      "train_pct": 60.794
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 61.27,
+      "train_pct": 62.754
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 63.56,
+      "train_pct": 64.858
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 65.03,
+      "train_pct": 66.85
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 66.71,
+      "train_pct": 68.526
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 67.95,
+      "train_pct": 69.242
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 68.06,
+      "train_pct": 69.48
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 51.15,
+      "train_pct": 51.636
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 52.85,
+      "train_pct": 53.682
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 54.48,
+      "train_pct": 55.458
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 55.94,
+      "train_pct": 57.218
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 57.09,
+      "train_pct": 58.57
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 59.4,
+      "train_pct": 60.584
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 61.25,
+      "train_pct": 62.544
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 62.64,
+      "train_pct": 63.584
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 63.3,
+      "train_pct": 64.58
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 63.45,
+      "train_pct": 64.602
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 52.98,
+      "train_pct": 54.806
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 55.84,
+      "train_pct": 57.154
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 57.12,
+      "train_pct": 59.248
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 58.4,
+      "train_pct": 60.506
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 59.45,
+      "train_pct": 61.792
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 62.52,
+      "train_pct": 64.332
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 64.84,
+      "train_pct": 66.316
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 66.21,
+      "train_pct": 67.976
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 67.26,
+      "train_pct": 68.82
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 67.41,
+      "train_pct": 68.928
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 50.9,
+      "train_pct": 52.004
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 53.96,
+      "train_pct": 55.18
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 55.75,
+      "train_pct": 57.284
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 57.21,
+      "train_pct": 59.126
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 59.78,
+      "train_pct": 61.246
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 62.52,
+      "train_pct": 63.576
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 64.13,
+      "train_pct": 65.36
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 65.18,
+      "train_pct": 66.832
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 65.91,
+      "train_pct": 67.564
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 66.1,
+      "train_pct": 67.798
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 52.81,
+      "train_pct": 54.318
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 55.92,
+      "train_pct": 56.94
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 57.63,
+      "train_pct": 58.728
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 57.95,
+      "train_pct": 59.666
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 59.5,
+      "train_pct": 61.758
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 62.1,
+      "train_pct": 63.854
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 64.94,
+      "train_pct": 65.652
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 66.16,
+      "train_pct": 67.218
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 66.63,
+      "train_pct": 67.824
+    },
+    {
+      "dataset": "cifar10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 66.86,
+      "train_pct": 68.198
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 23.2,
+      "train_pct": 24.906
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 26.35,
+      "train_pct": 28.838
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 28.9,
+      "train_pct": 31.55
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 31.31,
+      "train_pct": 33.762
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 32.6,
+      "train_pct": 36.004
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 33.93,
+      "train_pct": 38.284
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 36.1,
+      "train_pct": 40.176
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 37.49,
+      "train_pct": 41.614
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 38.52,
+      "train_pct": 42.794
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 38.7,
+      "train_pct": 42.81
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 25.82,
+      "train_pct": 28.36
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 28.77,
+      "train_pct": 31.514
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 30.92,
+      "train_pct": 34.064
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 32.95,
+      "train_pct": 36.65
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 35.59,
+      "train_pct": 40.276
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 37.98,
+      "train_pct": 42.498
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 39.47,
+      "train_pct": 44.686
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 41.35,
+      "train_pct": 46.582
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 42.06,
+      "train_pct": 47.654
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 41.96,
+      "train_pct": 47.992
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 23.08,
+      "train_pct": 24.866
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 21.85,
+      "train_pct": 24.436
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 24.6,
+      "train_pct": 26.886
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 26.0,
+      "train_pct": 29.034
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 27.69,
+      "train_pct": 31.116
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 29.88,
+      "train_pct": 33.07
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 31.62,
+      "train_pct": 35.374
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 33.51,
+      "train_pct": 37.27
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 33.72,
+      "train_pct": 38.454
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 34.18,
+      "train_pct": 38.654
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 25.93,
+      "train_pct": 28.078
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 28.34,
+      "train_pct": 31.246
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 29.84,
+      "train_pct": 32.99
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 31.53,
+      "train_pct": 35.302
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 33.01,
+      "train_pct": 36.9
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 35.64,
+      "train_pct": 40.04
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 36.66,
+      "train_pct": 41.884
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 38.42,
+      "train_pct": 43.864
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 39.54,
+      "train_pct": 44.596
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 7,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 39.32,
+      "train_pct": 44.97
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 22.8,
+      "train_pct": 24.39
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 25.76,
+      "train_pct": 27.436
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 27.62,
+      "train_pct": 29.814
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 29.42,
+      "train_pct": 31.696
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 31.49,
+      "train_pct": 34.282
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 33.06,
+      "train_pct": 36.394
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 34.84,
+      "train_pct": 38.478
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 35.94,
+      "train_pct": 40.258
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 36.62,
+      "train_pct": 40.99
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 36.79,
+      "train_pct": 41.322
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 25.61,
+      "train_pct": 28.168
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 29.47,
+      "train_pct": 31.878
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 31.1,
+      "train_pct": 34.448
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 33.01,
+      "train_pct": 36.9
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 34.7,
+      "train_pct": 39.272
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 37.17,
+      "train_pct": 42.484
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 39.39,
+      "train_pct": 44.506
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 40.29,
+      "train_pct": 46.442
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 40.66,
+      "train_pct": 47.226
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 42,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 40.71,
+      "train_pct": 47.618
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 22.95,
+      "train_pct": 24.138
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 25.41,
+      "train_pct": 27.458
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 26.83,
+      "train_pct": 29.21
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 29.13,
+      "train_pct": 31.678
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 31.48,
+      "train_pct": 34.646
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 33.48,
+      "train_pct": 37.01
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 35.35,
+      "train_pct": 39.164
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 36.75,
+      "train_pct": 40.832
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 37.13,
+      "train_pct": 41.76
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 37.66,
+      "train_pct": 41.96
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 24.09,
+      "train_pct": 26.21
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 27.45,
+      "train_pct": 30.088
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 28.51,
+      "train_pct": 31.298
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 31.83,
+      "train_pct": 35.212
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 34.5,
+      "train_pct": 37.984
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 36.35,
+      "train_pct": 40.756
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 38.5,
+      "train_pct": 43.206
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 39.58,
+      "train_pct": 44.884
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 40.51,
+      "train_pct": 45.726
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 123,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 40.38,
+      "train_pct": 45.992
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 24.15,
+      "train_pct": 25.818
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 26.6,
+      "train_pct": 28.776
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 28.67,
+      "train_pct": 31.008
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 30.91,
+      "train_pct": 33.136
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 32.13,
+      "train_pct": 35.002
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 34.4,
+      "train_pct": 37.64
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 36.06,
+      "train_pct": 39.562
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 36.82,
+      "train_pct": 41.224
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 37.98,
+      "train_pct": 42.252
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 38.04,
+      "train_pct": 42.428
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 25.26,
+      "train_pct": 28.292
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 28.72,
+      "train_pct": 32.154
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 31.2,
+      "train_pct": 34.408
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 32.99,
+      "train_pct": 36.908
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 35.31,
+      "train_pct": 39.468
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 37.66,
+      "train_pct": 42.022
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 39.4,
+      "train_pct": 44.508
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 40.48,
+      "train_pct": 46.308
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 41.12,
+      "train_pct": 47.346
+    },
+    {
+      "dataset": "cifar100",
+      "seed": 314,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 41.14,
+      "train_pct": 47.65
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 54.8125,
+      "train_pct": 61.88
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 61.6375,
+      "train_pct": 69.3
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 64.9625,
+      "train_pct": 73.68
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 67.0875,
+      "train_pct": 76.66
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 68.6625,
+      "train_pct": 78.88
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 69.85,
+      "train_pct": 80.0
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 70.1625,
+      "train_pct": 81.62
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 71.2625,
+      "train_pct": 83.54
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 72.0625,
+      "train_pct": 85.38
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 72.4125,
+      "train_pct": 85.04
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 61.375,
+      "train_pct": 68.5
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 66.95,
+      "train_pct": 74.74
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 70.625,
+      "train_pct": 79.22
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 71.825,
+      "train_pct": 81.44
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 74.175,
+      "train_pct": 84.14
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 75.3625,
+      "train_pct": 86.06
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 76.975,
+      "train_pct": 88.2
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 77.6,
+      "train_pct": 89.78
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 78.075,
+      "train_pct": 90.6
+    },
+    {
+      "dataset": "stl10",
+      "seed": 0,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 78.525,
+      "train_pct": 90.58
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 55.525,
+      "train_pct": 62.7
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 61.975,
+      "train_pct": 69.96
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 64.775,
+      "train_pct": 73.32
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 65.5375,
+      "train_pct": 76.12
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 67.8,
+      "train_pct": 78.48
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 68.825,
+      "train_pct": 79.86
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 69.725,
+      "train_pct": 81.5
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 71.075,
+      "train_pct": 83.08
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 71.5375,
+      "train_pct": 83.88
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 71.725,
+      "train_pct": 84.4
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 60.8375,
+      "train_pct": 69.7
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 66.7,
+      "train_pct": 76.14
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 70.2375,
+      "train_pct": 79.92
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 71.375,
+      "train_pct": 82.28
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 73.0,
+      "train_pct": 82.78
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 74.45,
+      "train_pct": 84.7
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 74.475,
+      "train_pct": 86.72
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 74.75,
+      "train_pct": 87.76
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 75.1125,
+      "train_pct": 88.92
+    },
+    {
+      "dataset": "stl10",
+      "seed": 1,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 75.1,
+      "train_pct": 89.78
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 10,
+      "test_pct": 51.3,
+      "train_pct": 57.48
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 20,
+      "test_pct": 55.4,
+      "train_pct": 63.4
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 30,
+      "test_pct": 61.3125,
+      "train_pct": 68.52
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 40,
+      "test_pct": 64.2,
+      "train_pct": 71.8
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 50,
+      "test_pct": 66.0375,
+      "train_pct": 75.28
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 60,
+      "test_pct": 67.5625,
+      "train_pct": 77.44
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 70,
+      "test_pct": 68.75,
+      "train_pct": 79.84
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 80,
+      "test_pct": 69.4,
+      "train_pct": 81.14
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 90,
+      "test_pct": 70.775,
+      "train_pct": 83.18
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "standard",
+      "epoch": 100,
+      "test_pct": 70.875,
+      "train_pct": 83.26
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 10,
+      "test_pct": 60.1625,
+      "train_pct": 66.52
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 20,
+      "test_pct": 65.6375,
+      "train_pct": 73.38
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 30,
+      "test_pct": 69.8625,
+      "train_pct": 78.0
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 40,
+      "test_pct": 72.0375,
+      "train_pct": 80.88
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 50,
+      "test_pct": 73.5125,
+      "train_pct": 83.96
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 60,
+      "test_pct": 74.25,
+      "train_pct": 84.56
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 70,
+      "test_pct": 75.075,
+      "train_pct": 86.76
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 80,
+      "test_pct": 76.7875,
+      "train_pct": 88.14
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 90,
+      "test_pct": 77.2875,
+      "train_pct": 89.8
+    },
+    {
+      "dataset": "stl10",
+      "seed": 2,
+      "arm": "residualpred",
+      "epoch": 100,
+      "test_pct": 76.925,
+      "train_pct": 89.64
+    }
+  ],
+  "excluded": [
+    "stl-s2-01/stl10_residualpred_d4_seed2/"
+  ]
+}

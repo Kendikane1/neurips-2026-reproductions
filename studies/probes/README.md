@@ -2,6 +2,8 @@
 
 [Read the explainer](EXPLAINER.md) for the matched Qwen predictions, what happened when the first token was “Okay”, and the limits of a causal interpretation.
 
+[Try the interactive explainer](../../awards/thinking/README.md) to compare the two scores on the same held-out cases, explore an error and replay the four Modal fits.
+
 ## Results from frozen artifacts
 
 Each cell gives the independently refitted estimate followed by the value in Table 1. The benign column averages eligible sources within each model. [Published Table 1](https://arxiv.org/html/2606.25013v1)

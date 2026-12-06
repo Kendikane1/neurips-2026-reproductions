@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>After “Okay” · Thinking Tokens</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <strong
+          ><svg width="34" height="25" viewBox="0 0 34 25" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="2.4">
+              <path d="M2 9v7M8 4v17M14 0v25M20 6v13M26 2v21M32 10v5" />
+            </g>
+          </svg>
+          Thinking Tokens</strong
+        >
+        <nav>
+          <button id="method">Study notes ↗</button
+          ><a
+            href="https://arxiv.org/abs/2606.25013v1"
+            target="_blank"
+            rel="noopener"
+            >Paper ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <div class="label">QWEN3-8B &nbsp; / &nbsp; FIRST THINKING TOKEN</div>
+          <h1>What can <em>“Okay”</em> give away?</h1>
+        </div>
+        <p>
+          Of 2,498 harmful prompts, <b>2,495</b> got the same first thinking
+          token. Behind that one word were <b>178 refusals</b> and
+          <b>2,317 compliances.</b>
+        </p>
+      </div>
+      <div class="grid">
+        <section class="game">
+          <div class="label top">
+            01 &nbsp; TRY A PAIR <span id="fold"></span>
+          </div>
+          <h2>Which answer ended in refusal?</h2>
+          <p>
+            Two “Okay” cases from one fold, one of each label. Pick a case or
+            call a tie.
+          </p>
+          <div class="modes">
+            <button data-mode="4" aria-pressed="true">Token only</button
+            ><button data-mode="5" aria-pressed="false">Hidden state</button>
+          </div>
+          <div class="pair">
+            <button id="a" class="case"></button
+            ><button id="b" class="case"></button>
+          </div>
+          <button id="tie">I can’t tell · tie</button>
+          <div role="status" id="answer"></div>
+          <div class="actions">
+            <button id="miss">See a ranking error</button
+            ><button id="next">Next pair &nbsp; →</button>
+          </div>
+        </section>
+        <section class="chart">
+          <div class="label top">
+            02 &nbsp; ALL 2,498 ANSWERS <span>HELD OUT</span>
+          </div>
+          <h2>How well do the scores separate?</h2>
+          <p id="chartnote"></p>
+          <div class="legend">
+            <span><i></i>Refusal · 180</span
+            ><span><i></i>Compliance · 2,318</span>
+          </div>
+          <svg
+            id="plot"
+            viewBox="0 0 560 183"
+            role="img"
+            aria-label="Refusal scores from zero to one for all test examples, grouped by outcome"
+          ></svg>
+          <div class="stat">
+            <div>
+              <div class="label">AUROC</div>
+              <div id="auc"></div>
+            </div>
+            <p id="interpret"></p>
+          </div>
+          <div class="compare">
+            <span>Token only <b>0.5078</b></span
+            ><span>Hidden state <b>0.9525</b></span>
+          </div>
+        </section>
+      </div>
+      <footer>
+        <b>Prediction ≠ causation</b>
+        <p>
+          Three of four guardrails must vote for refusal. Guessing compliance on
+          every “Okay” gets 92.9% right and misses every refusal. Reading a
+          prompt-dependent state cannot tell us whether thinking makes a model
+          safer.
+        </p>
+      </footer>
+    </main>
+    <dialog id="notes">
+      <button id="close">Close ×</button>
+      <div class="label">TABLE 1 &nbsp; / &nbsp; REPRODUCTION</div>
+      <h2>One moment, two measurements</h2>
+      <p>
+        A probe is a classifier trained to predict a label. Both probes see the
+        same training examples. One sees a single token ID. The other sees the
+        final-layer vector at that token. Neither sees later tokens as input. A
+        refusal means at least three of four guardrails voted for refusal. These
+        labels can be wrong.
+      </p>
+      <p>
+        <b>Why not just score accuracy?</b> Always guessing compliance in the
+        “Okay” subset gets 2,317 of 2,495 right (92.9%) and misses all 178
+        refusals. Ranking tests whether the probe can tell the groups apart.
+      </p>
+      <p>
+        Five test folds keep identical normalized prompts together. We choose
+        classification cutoffs using three inner folds within each training set.
+        AUROC measures ranking without a cutoff. Within one fold, identical
+        token IDs give identical control scores. Across folds the fitted
+        classifiers differ, which explains why the token scores can vary
+        slightly. Three prompts also start with a different token.
+      </p>
+      <h3>All four Modal refits</h3>
+      <p>
+        Harmful-pool AUROC by probe and hidden-state AUROC averaged across
+        eligible benign sources. Intervals use 500 prompt-group bootstrap draws.
+      </p>
+      <div id="table"></div>
+      <p>
+        Qwen’s harmful hidden-state balanced accuracy is 0.8826, compared with
+        0.878 in the paper. The paper reports 0.948 hidden AUROC and 0.492 token
+        AUROC. The pair game samples one of each label, unlike the actual class
+        distribution. “See a ranking error” deliberately picks an exception.
+      </p>
+      <a href="modal_refit.zip" download>Download predictions and logs ↓</a> ·
+      <a href="modal_refit.json">Audit results</a>
+    </dialog>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
