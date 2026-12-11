@@ -8,10 +8,11 @@ import json
 import hashlib
 import math
 from pathlib import Path
+import re
 import statistics
 
 from benchmark_tasks import MANIFEST_SHA, TASKS
-from pilot import MODEL_SHA, SOURCE
+from pilot import MODEL, MODEL_SHA, SOURCE
 
 METRICS = {
     "arc_easy": "acc_norm,none", "arc_challenge": "acc_norm,none", "hellaswag": "acc_norm,none",
@@ -36,6 +37,16 @@ def read_arm(directory):
     if (manifest["model_revision"], manifest["source"], manifest["method"], manifest["seed"]) != (
             MODEL_SHA, SOURCE, method, seed):
         raise ValueError(f"Inconsistent run manifest: {directory}")
+    expected = load(Path(__file__).with_name("table2_calibration.json"))
+    if method not in ("rsq", "quarot") or type(seed) is not int or str(seed) not in expected["seeds"]:
+        raise ValueError(f"Unexpected method or seed in {directory}")
+    if (manifest["model"], manifest["calibration"], manifest["test_sha256"], manifest["evaluation_windows"]) != (
+            MODEL, expected["seeds"][str(seed)], expected["test_sha256"], expected["evaluation_windows"]):
+        raise ValueError(f"Model, calibration or evaluation windows differ in {directory}")
+    if (arm["layers"], arm["three_bit_projections"]) != (32, 224):
+        raise ValueError(f"Incomplete Llama-3-8B quantization in {directory}")
+    if not re.fullmatch(r"[0-9a-f]{64}", arm["checkpoint_sha256"]) or arm["checkpoint_bytes"] <= 0:
+        raise ValueError(f"Missing checkpoint identity in {directory}")
     accuracy = {}
     for group, tasks in GROUP_TASKS.items():
         receipt = load(directory / group / "completed.json")
@@ -80,10 +91,6 @@ def aggregate(paths):
     keys = {(m,s) for m in ["rsq","quarot"] for s in range(3)}
     if len(records) != 6 or set(arms) != keys:
         raise ValueError("Expected exactly one complete run for each method and seed")
-    calibration = load(Path(__file__).with_name("table2_calibration.json"))
-    for (_, seed), arm in arms.items():
-        if arm["calibration"] != calibration["seeds"][str(seed)] or arm["test_sha256"] != calibration["test_sha256"]:
-            raise ValueError(f"Input mismatch in seed {seed}")
     metrics = ["ppl", "accuracy_pct", "author_rounded_accuracy_pct"]
     summaries = {}
     for method in ["quarot", "rsq", "rsq_minus_quarot"]:
