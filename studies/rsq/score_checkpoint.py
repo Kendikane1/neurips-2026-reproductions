@@ -8,6 +8,7 @@ import runpy
 import subprocess
 import sys
 import tempfile
+from unittest.mock import patch
 
 from benchmark_tasks import MANIFEST_SHA, prepare
 from pilot import MODEL, MODEL_SHA, SOURCE
@@ -43,7 +44,7 @@ def evaluate(source, run, datasets, output, group):
 
     output.mkdir(exist_ok=False, parents=True)
     flags = ["--model", MODEL, "--w_bits", "16", "--w_clip", "--rotate", "--load_qmodel_path",
-             str(checkpoint), "--lm_eval", "--skip_wiki_eval", "--save_name", f"{run.name}_{output.name}_{group}", *GROUPS[group]]
+             str(checkpoint), "--lm_eval", "--skip_wiki_eval", "--save_name", str(output / "author"), *GROUPS[group]]
     receipt = dict(method=result["method"], seed=result["seed"], group=group, model=MODEL_SHA,
                    source=SOURCE, checkpoint_sha256=digest, data_manifest_sha256=MANIFEST_SHA, argv=flags)
     (output / "config.json").write_text(json.dumps(receipt, indent=2) + "\n")
@@ -60,14 +61,14 @@ def evaluate(source, run, datasets, output, group):
             (output / "metrics.json").write_text(json.dumps(metrics, indent=2, allow_nan=False) + "\n")
             return raw
 
-        lm_eval.simple_evaluate = evaluate_locally
         os.chdir(source)
         sys.path.insert(0, str(source / "fake_quant"))
         sys.argv = [str(source / "fake_quant/main.py"), *flags]
-        try:
+        # The upstream argument parser constructs its own TaskManager before
+        # loading the model. Both lookups must see the same pinned local tasks.
+        with patch.object(lm_eval.tasks, "TaskManager", return_value=tasks), \
+                patch.object(lm_eval, "simple_evaluate", evaluate_locally):
             runpy.run_path(sys.argv[0], run_name="__main__")
-        finally:
-            lm_eval.simple_evaluate = original
     if not (output / "metrics.json").is_file():
         raise RuntimeError("Harness returned without metrics")
     receipt["metrics_sha256"] = hashlib.sha256((output / "metrics.json").read_bytes()).hexdigest()

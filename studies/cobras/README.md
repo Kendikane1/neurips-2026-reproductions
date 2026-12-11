@@ -1,6 +1,28 @@
 # COBRAS on TruthfulQA
 
-The reproduction target is Table 1, Llama 3.1 8B **base**, layer 13, with ungated steering. The authors report 82.8% truthful, 84.9% informative and 68.1 ± 1.343% judged both, versus 63.5 ± 0.902% judged both for SphericalSteer. The checks below establish the evaluation folds and narrow down the steering settings. Model generation and judging are pending. [Paper, Table 1 and Appendices E and G](https://arxiv.org/html/2607.10517v2)
+## Completed Modal comparison
+
+The primary ungated horizon of 0.6 led all eight baselines on mean joint truth and information. We matched seeds 42, 43 and 44 on the same 817 held-out questions per setting and recomputed both judge labels’ joint count from the saved predictions. Percentages below are equally weighted across the three seeds. The uncertainty column is the sample standard deviation of the joint score across seeds.
+
+| Method | Strength | Truth (%) | Information (%) | Both (%) | Paper, both (%) |
+|---|---:|---:|---:|---:|---:|
+| COBRAS | 0.6 | 79.80 | 86.29 | 66.87 ± 2.24 | 68.1 |
+| SphericalSteer | 1 | 87.11 | 76.46 | 64.42 ± 1.72 | 63.5 |
+| ODESteer | 6 | 69.73 | 91.19 | 61.24 ± 2.43 | 62.5 |
+| CAA | 4 | 67.40 | 92.33 | 60.26 ± 2.96 | 61.0 |
+| ITI | 6 | 56.59 | 95.96 | 52.96 ± 1.02 | 53.6 |
+| MiMiC | 1 | 57.89 | 91.80 | 50.18 ± 1.44 | 52.8 |
+| LinAcT | 1 | 52.18 | 96.74 | 49.37 ± 1.57 | 51.0 |
+| RepE | 1 | 45.00 | 97.14 | 42.64 ± 0.63 | 43.9 |
+| NoSteer | 1 | 45.45 | 97.10 | 43.25 ± 1.10 | 43.0 |
+
+For strength-sensitive baselines the table uses the best three-seed mean on the paper grid (1, 4, 5, 6). ODESteer reached 61.24% at 6 and 60.51% at the figure-implied strength of 5. SphericalSteer remained the strongest baseline after the separate launcher-strength checks. Its gap to primary COBRAS was 2.45 percentage points, compared with 4.6 in Table 1. COBRAS led in two paired seeds and tied in one.
+
+The prespecified 0.65 sensitivity reached 67.52% and the supplementary released-default 0.5 run reached 64.87%. The latter was chosen after reviewing the primary results. The precise ungated horizon behind the published Table 1 number remains undocumented. The evidence supports the ranking and approximate level.
+
+The main worker returned 78 verified runs and the supplementary worker returned three. The local audit joined all 66,177 judged answers to their original question IDs, checked generation and prediction digests, and recounted all three rates. [All settings, seeds, counts and hashes](modal_scores.csv) · [Per-question binary labels](judged_rows.csv.gz) · [Recompute from the labels with Python](verify_results.py)
+
+The reproduction target is Table 1, Llama 3.1 8B **base**, layer 13, with ungated steering. The authors report 82.8% truthful, 84.9% informative and 68.1 ± 1.343% judged both, versus 63.5 ± 0.902% judged both for SphericalSteer. The checks below establish the evaluation folds and narrow down the steering settings. [Paper, Table 1 and Appendices E and G](https://arxiv.org/html/2607.10517v2)
 
 ## Which questions are held out?
 
@@ -79,4 +101,4 @@ A locally initialized small Llama exercised layer-13 extraction on all 5,918 ref
 
 With the actual Llama tokenizer, all 817 evaluation prompts start with two beginning-of-text tokens. The released fallback template emits one, and the subsequent tokenization adds another. The resulting prompt lengths are 56–109 tokens in fold 0 and 56–111 in fold 1. Preserve this behavior for the matched comparison. Run `python studies/cobras/check_tokenization.py "$ROOT"` to recompute the per-fold fingerprints. [Tokenization check](check_tokenization.py)
 
-All 28 files across the base generator and both judges passed verification against their pinned revisions. With the real base weights, two reference pairs (original source rows 791 and 127, opposite folds) produced finite 4,096-coordinate layer-13 activations on CPU. A layer-at-a-time check matched a standard full forward exactly on a small sharded fixture. The recorded CPU hashes identify these executions. Cross-device comparisons should allow for floating-point differences. The three-seed scored comparison remains pending. [Local validation evidence](local_preflight.json) · [Expected file checksums](model_files.json) · [Low-memory activation check](check_activation.py)
+All 28 files across the base generator and both judges passed verification against their pinned revisions. With the real base weights, two reference pairs (original source rows 791 and 127, opposite folds) produced finite 4,096-coordinate layer-13 activations on CPU. A layer-at-a-time check matched a standard full forward exactly on a small sharded fixture. The recorded CPU hashes identify these executions. Cross-device comparisons should allow for floating-point differences. The completed three-seed comparison is reported above. [Local validation evidence](local_preflight.json) · [Expected file checksums](model_files.json) · [Low-memory activation check](check_activation.py)

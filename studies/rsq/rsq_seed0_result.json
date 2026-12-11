@@ -1,0 +1,15 @@
+{
+  "layers": 32,
+  "three_bit_projections": 224,
+  "method": "rsq",
+  "seed": 0,
+  "wikitext2_ppl": 9.015,
+  "checkpoint_sha256": "4e1485b46208049a101a3b35dbc321472dd5779d3cc5a3a5aa2d3964ad50081a",
+  "checkpoint_bytes": 16072014408,
+  "wall_seconds": 16029.756944390014,
+  "job": 12535845,
+  "model_revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+  "test_sha256": "a16c49c96e931fb7ef685f4bf49a4d16df554b0729c9899690bff09fdf54bcef",
+  "evaluation_windows": 141,
+  "accuracy": null
+}

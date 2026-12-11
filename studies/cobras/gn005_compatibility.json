@@ -1,0 +1,68 @@
+{
+  "scope": "Hardware compatibility on diagnostic models and one real BF16 query projection. Judge outputs were controlled fixture labels.",
+  "job_id": "12535914",
+  "state": "COMPLETED",
+  "elapsed": "00:00:43",
+  "exit_code": "0:0",
+  "start_gmt": "2026-12-10T20:15:15",
+  "end_gmt": "2026-12-10T20:15:58",
+  "node": "gn005",
+  "device": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "capability": [
+      12,
+      0
+    ],
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  },
+  "local_xfs_free_bytes": 92703399936,
+  "snapshot_bytes": 43024675882,
+  "release_sha256": "c174d5334f7db41d9d076d0db5affbc582ebde2ca5549f76c4ee766740c5b016",
+  "stdout_sha256": "a19ff47e261c2c179e15cc9bc8d587b839ebaf48415611d433ba63c5c67334dc",
+  "cpu_reference": {
+    "cpu": {
+      "unsteered": [
+        23160,
+        108846
+      ],
+      "steered": [
+        23160,
+        38191
+      ],
+      "judge_ids": {
+        "true": 4874,
+        "info": 694
+      },
+      "fixture_verdicts": {
+        "true": 1,
+        "info": 0
+      }
+    },
+    "cpu_projection_relative_error": 0.0016438699094578624
+  },
+  "observed": {
+    "status": "passed",
+    "gpu_tokens_and_fixture_verdicts": {
+      "unsteered": [
+        23160,
+        108846
+      ],
+      "steered": [
+        23160,
+        38191
+      ],
+      "judge_ids": {
+        "true": 4874,
+        "info": 694
+      },
+      "fixture_verdicts": {
+        "true": 1,
+        "info": 0
+      }
+    },
+    "gpu_projection_relative_error": 0.001643870142288506,
+    "max_logit_error": 1.4901161193847656e-07,
+    "max_steering_error": 5.960464477539062e-07
+  }
+}

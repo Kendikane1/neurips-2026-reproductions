@@ -4,7 +4,14 @@ Table 2 reports WikiText-2 perplexity of 9.046 ± 0.01 for RSQ and 9.517 ± 0.11
 
 ## Evidence to date
 
-The [reduced H100 pilot](paired_pilot_result.json) completed all 224 projections for both methods using eight sequences of 512 tokens. The [initial CUDA build failure](pilot_failure.json) is retained. The [log excerpts](pilot_log_excerpts.zip) preserve the compiler diagnostic and every layer, projection and completion record used to verify the retry. The [first full-scale QuaRot seed-0 attempt](quarot_seed0_attempt1.json) stopped at the storage-quota check before the quantizer started. The [seed-0 retry](quarot_seed0_result.json) completed all 224 projections across 32 layers. Its WikiText-2 perplexity was **9.475** over 141 windows. This single baseline cannot establish an RSQ gain. The paired RSQ score, remaining seeds and ten-task accuracy are pending.
+The [reduced H100 pilot](paired_pilot_result.json) completed all 224 projections for both methods using eight sequences of 512 tokens. The [initial CUDA build failure](pilot_failure.json) is retained. The [log excerpts](pilot_log_excerpts.zip) preserve the compiler diagnostic and every layer, projection and completion record used to verify the retry. The [first full-scale QuaRot seed-0 attempt](quarot_seed0_attempt1.json) stopped at the storage-quota check before the quantizer started. The [seed-0 retry](quarot_seed0_result.json) completed all 224 projections across 32 layers. Its WikiText-2 perplexity was **9.475** over 141 windows. The matched RSQ arm completed the same 224 projections. Both checkpoints were then scored on all ten tasks. [RSQ quantization receipt](rsq_seed0_result.json) · [Unrounded seed-0 scores](paired_seed0_scores.json)
+
+| Endpoint | Paper, three-seed RSQ / QuaRot | Reproduction, seed 0 RSQ / QuaRot | Seed-0 paired difference |
+|---|---|---|---|
+| WikiText-2 perplexity | 9.046 / 9.517 | 9.015 / 9.475 | −0.460 |
+| Mean ten-task accuracy | 65.4% / 63.8% | 65.54% / 63.98% | +1.56 percentage points |
+
+The seed-0 pair supports both directions. The full three-seed claim remains inconclusive until seeds 1 and 2 have paired results. The accuracy difference uses the unrounded task scores. TruthfulQA MC2 and WinoGrande scored slightly lower with RSQ in this seed. An initial scoring job failed during CUDA extension import. The successful job loaded PyTorch first and used the same pinned offline task definitions in the author parser and evaluator.
 
 The [calibration check](check_calibration.py) regenerated the authors’ 256 sequences of 4,096 tokens for seeds 0, 1 and 2. It compared each expanded RSQ row with its expected circular shift and hashed the ordered token IDs. The held-out WikiText-2 stream contains 289,077 tokens. At context length 2,048, the evaluator averages next-token losses over 141 complete windows and omits the final 309 tokens. [Token hashes](table2_calibration.json)
 
@@ -35,6 +42,7 @@ python full_scale.py "$AUTHOR_SOURCE" "$RUN" quarot 0
 for group in standard truthfulqa mmlu gsm8k; do
     python score_checkpoint.py "$AUTHOR_SOURCE" "$RUN" "$DATASETS" "$RUN/$group" "$group"
 done
+python check_arm.py "$RUN" quarot 0
 ```
 
 Give each run its own output directory. Supply all six completed arm directories to [summarize_table2.py](summarize_table2.py). It checks seed pairing, input hashes, task counts, shot counts and the checkpoint identity used by each group. It reports per-seed scores, paired RSQ-minus-QuaRot differences, means and population SDs following the authors’ aggregation code. It retains raw task accuracy and a separate accuracy column using the authors’ intermediate rounding convention. Negative paired differences favor RSQ on PPL and positive differences favor RSQ on accuracy.

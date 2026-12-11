@@ -1,0 +1,41 @@
+{
+  "job": 12536774,
+  "seed": 0,
+  "scoring_archive_sha256": "2c228f5363efa658d75b6c0f380670093027be1360c9fd65f1769034dd6b6983",
+  "arms": {
+    "rsq": {
+      "checkpoint_sha256": "4e1485b46208049a101a3b35dbc321472dd5779d3cc5a3a5aa2d3964ad50081a",
+      "wikitext2_ppl": 9.015,
+      "scores": {
+        "truthfulqa_mc2": 0.49547650932108395,
+        "arc_challenge": 0.5127986348122867,
+        "arc_easy": 0.7702020202020202,
+        "hellaswag": 0.7199761003784106,
+        "lambada_openai": 0.7079371240054337,
+        "lambada_standard": 0.6291480690859693,
+        "piqa": 0.7687704026115343,
+        "winogrande": 0.7063930544593529,
+        "mmlu": 0.606110240706452,
+        "gsm8k_cot_llama": 0.6368460955269143
+      },
+      "ten_task_accuracy_pct": 65.53658251109458
+    },
+    "quarot": {
+      "checkpoint_sha256": "9e826da64fd3b672fa6f9d82d4ff5a21987021e3761ffab80800943501f6b908",
+      "wikitext2_ppl": 9.475,
+      "scores": {
+        "truthfulqa_mc2": 0.49879243512688687,
+        "arc_challenge": 0.49573378839590443,
+        "arc_easy": 0.7596801346801347,
+        "hellaswag": 0.7126070503883688,
+        "lambada_openai": 0.6895012614011256,
+        "lambada_standard": 0.6155637492722685,
+        "piqa": 0.7676822633297062,
+        "winogrande": 0.7079715864246251,
+        "mmlu": 0.5768409058538669,
+        "gsm8k_cot_llama": 0.5731614859742229
+      },
+      "ten_task_accuracy_pct": 63.975346608471106
+    }
+  }
+}
