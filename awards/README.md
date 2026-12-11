@@ -19,11 +19,14 @@ python awards/thinking/reproduce.py audit --work check-thinking
 
 The [dataset card](artifact/README.md) includes a standard-library example for a leave-one-seed-out analysis. The [tracker](../TRACKER.md) records the original study sequence, failed attempts and compute use.
 
-## Competition preparation
+## Public reproduction materials
 
-| Paper | Proposed build entry | Modal scope |
-|---|---|---|
-| Drive vs. Decay | Open Artifact — [paired probe dataset](artifact/) | Full 100-epoch panel, 22 H100 runs across 11 pairs |
-| Thinking Tokens | Best Explainer — [After Okay](thinking/) | Four CPU refits of both probes using pre-aligned frozen inputs |
+| Paper | Reproduction Space | Build entry | Compute |
+|---|---|---|---|
+| Drive vs. Decay | [Eleven matched pairs](https://huggingface.co/spaces/arizakml/neurips26-drive-vs-decay) | [Paired probes and training curves](https://huggingface.co/datasets/arizakml/neurips26-drive-vs-decay-paired-probes) | All 22 final runs on Modal H100s |
+| Thinking Tokens | [After Okay](https://huggingface.co/spaces/arizakml/neurips26-thinking-tokens) | Interactive explainer in the reproduction Space | Four frozen-input CPU refits on Modal |
+| Prompt-Specific Circuits | [Eight matched settings](https://huggingface.co/spaces/arizakml/neurips26-prompt-specific-circuits) | [Graphs, prompt IDs and reference evidence](https://huggingface.co/datasets/arizakml/neurips26-matched-prompt-circuits) | Local CPU and COSMA H100 |
+| COBRAS | [TruthfulQA generation and judging](https://huggingface.co/spaces/arizakml/neurips26-cobras-truthfulqa) | [Paired truth and information labels](https://huggingface.co/datasets/arizakml/neurips26-cobras-judge-labels) | All 81 full-model settings on Modal A100s |
+| RSQ | [One complete paired seed](https://huggingface.co/spaces/arizakml/neurips26-rsq-quarot) | [Checkpoint and scoring receipts](https://huggingface.co/datasets/arizakml/neurips26-rsq-paired-scores) | COSMA H100 |
 
-Both packages target [Best Reproduction on Modal](https://huggingface.co/Neurips-2026-MLIntern-Repro). The folders contain candidate static Spaces and a dataset, with no claim of submission or award eligibility yet. Each Space needs its own public Hub link and a reviewed public agent trace. The dataset needs a public Hub record. The participant supplies the personal explainer section and both takeaways before submission. The competition form must identify the agents, build entries and actual Modal scope.
+Each Space includes a paper-versus-reproduction comparison, audit instructions, run evidence and a link to reviewed research sessions. The RSQ three-seed claim remains open. The [competition form](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form) records entries separately from publication on the Hub. As of 11 December, these five Spaces are public and formal entry receipts are pending.
